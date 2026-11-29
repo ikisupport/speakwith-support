@@ -4,8 +4,9 @@
  */
 
 import { reactRouter } from '@react-router/dev/vite';
+import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
-import { defineConfig, searchForWorkspaceRoot } from 'vite';
+import { type Plugin, defineConfig, searchForWorkspaceRoot } from 'vite';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import { CONTENT_DIR, PUBLIC_DIR, SUPPORT_SITE_DIR, assertSupportSite } from './scripts/lib/site-content.mjs';
 
@@ -13,8 +14,44 @@ import { CONTENT_DIR, PUBLIC_DIR, SUPPORT_SITE_DIR, assertSupportSite } from './
 // SUPPORT_SITE_DIR says, rather than as a module-not-found deeper in the build.
 assertSupportSite();
 
+/**
+ * Dev server only: `GET /__local/branch` answers which git branch and commit
+ * this checkout is on, for the "LOCAL ONLY" label (app/components/LocalOnlyBadge.tsx).
+ *
+ * `apply: 'serve'` keeps it out of `vite build` entirely, so the endpoint does
+ * not exist on the published site. Git is asked on every request rather than
+ * once at startup, because a `git checkout` under a running server is the case
+ * the label is for.
+ */
+function localBranchEndpoint(): Plugin {
+  const git = (...args: string[]) =>
+    execFileSync('git', args, { cwd: process.cwd(), encoding: 'utf8' }).trim();
+
+  return {
+    name: 'speakwith-local-branch',
+    apply: 'serve',
+    configureServer(server) {
+      server.middlewares.use('/__local/branch', (_request, response) => {
+        let body: { branch: string; commit: string };
+        try {
+          body = {
+            // Empty on a detached HEAD, which is worth saying rather than hiding.
+            branch: git('branch', '--show-current') || 'detached',
+            commit: git('rev-parse', '--short', 'HEAD'),
+          };
+        } catch {
+          body = { branch: 'unknown', commit: '' };
+        }
+        response.setHeader('content-type', 'application/json');
+        response.setHeader('cache-control', 'no-store');
+        response.end(JSON.stringify(body));
+      });
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [reactRouter(), tsconfigPaths()],
+  plugins: [reactRouter(), tsconfigPaths(), localBranchEndpoint()],
 
   // Favicons, screenshots, videos and the og-image, served at the site root.
   publicDir: PUBLIC_DIR,

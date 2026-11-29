@@ -40,6 +40,7 @@ const MODULES: Record<string, string> = {
   privacy: 'routes/privacy.tsx',
   terms: 'routes/terms.tsx',
   contact: 'routes/contact.tsx',
+  'contact/privacy': 'routes/contact.privacy.tsx',
 };
 
 export default (async () => {

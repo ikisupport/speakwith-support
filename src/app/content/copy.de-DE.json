@@ -107,7 +107,11 @@
       "description": "The terms of service for SpeakWith, the local-first voice recorder and transcription app for Mac and iOS."
     },
     "contact": {
-      "title": "Contact IKI Systems | SpeakWith",
+      "title": "Contact support | SpeakWith",
+      "description": "Ask in the SpeakWith Community, or write to us privately. A private message is mailed straight to us; the service that sends it stores nothing and does not record your IP address."
+    },
+    "contactPrivacy": {
+      "title": "Privacy requests | SpeakWith",
       "description": "Send a privacy question, or ask for your records to be deleted. The form goes straight to our mailbox; the service that carries it stores nothing and does not record your IP address."
     },
     "notFound": {

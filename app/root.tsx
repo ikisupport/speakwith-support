@@ -24,6 +24,7 @@ import { useLocaleApi } from './lib/locale';
 import { cx } from './lib/cx';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { LocalOnlyBadge } from './components/LocalOnlyBadge';
 import '@site/styles.css';
 import shell from './root.module.css';
 import err from './root-error.module.css';
@@ -88,6 +89,9 @@ export default function App() {
           <Outlet />
         </main>
         <Footer />
+        {/* Dev server only: `import.meta.env.DEV` is `false` in a build, which
+            drops the component and its module from the published bundle. */}
+        {import.meta.env.DEV && <LocalOnlyBadge />}
       </app-root>
     </ThemeProvider>
   );

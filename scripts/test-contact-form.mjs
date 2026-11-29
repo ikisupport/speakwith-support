@@ -81,6 +81,30 @@ check('a message at the bound is fine', localProblem(draft({ message: 'a'.repeat
 check('a message over the bound', localProblem(draft({ message: 'a'.repeat(MAX_MESSAGE_CHARS + 1) })), 'tooLong');
 check('an unknown topic', localProblem(draft({ topic: 'billing' })), 'unknownTopic');
 check('a blank reply address is allowed', localProblem(draft({ replyTo: '' })), null);
+// The support form's one rule. The service refuses this too (`missing_reply_to`);
+// a star on the input is not what holds it.
+check('support with a reply address is fine', localProblem(draft({ topic: 'support' })), null);
+check('support with no reply address', localProblem(draft({ topic: 'support', replyTo: '' })), 'missingReplyTo');
+check('support with a blank reply address', localProblem(draft({ topic: 'support', replyTo: '   ' })), 'missingReplyTo');
+for (const topic of ['privacy_delete', 'privacy_question', 'other']) {
+  check(`${topic} needs no reply address`, localProblem(draft({ topic, replyTo: '' })), null);
+}
+// `other` is offered by neither form now, and still has to pass: a cached copy
+// of the old page posts it, and the service still parses it.
+check('other is still a known topic', localProblem(draft({ topic: 'other' })), null);
+// Ordering, as the service has it: the message first, then the address.
+check(
+  'the message is judged before the missing address',
+  localProblem(draft({ topic: 'support', message: '', replyTo: '' })),
+  'missingMessage',
+);
+check('the support body carries the topic and the address', buildPayload(draft({ topic: 'support' })), {
+  topic: 'support',
+  message: 'Please tell me what you hold about my purchase.',
+  elapsed_ms: 42_000,
+  reply_to: 'someone@example.com',
+  website: '',
+});
 check('a malformed reply address', localProblem(draft({ replyTo: 'someone@example' })), 'badReplyTo');
 // The header-injection shape, refused on this side too so it never leaves the
 // browser. The service refuses it again; this is the nicer message.
@@ -140,6 +164,10 @@ check('400 message_too_long', stateForResponse(400, { status: 'message_too_long'
 check('400 missing_message', stateForResponse(400, { status: 'missing_message' }), {
   kind: 'invalid',
   reason: 'missingMessage',
+});
+check('400 missing_reply_to', stateForResponse(400, { status: 'missing_reply_to' }), {
+  kind: 'invalid',
+  reason: 'missingReplyTo',
 });
 check('400 reply_to_not_an_address', stateForResponse(400, { status: 'reply_to_not_an_address' }), {
   kind: 'invalid',

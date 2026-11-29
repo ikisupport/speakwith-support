@@ -1,0 +1,53 @@
+/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
+/* The dev server's "LOCAL ONLY" label. Never in a published build: see
+   LocalOnlyBadge.tsx. Fixed to a corner and click-through, so it cannot cover
+   a control or change the layout being checked. */
+
+.badge {
+  align-items: center;
+  background: var(--surface-2);
+  border: 1px solid var(--shot-edge);
+  border-radius: 999px;
+  bottom: 12px;
+  box-shadow: var(--shadow);
+  color: var(--text);
+  display: flex;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+  gap: 0.5rem;
+  left: 12px;
+  line-height: 1;
+  padding: 0.4rem 0.7rem;
+  pointer-events: none;
+  position: fixed;
+  z-index: 1000;
+}
+
+.badge__tag {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.badge__branch {
+  background: var(--text);
+  border-radius: 999px;
+  color: var(--bg);
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+}
+
+/* `main` is private work in progress: the accent colour. Any other branch,
+   `mirror` included, keeps the neutral pill. */
+.badge[data-branch='main'] .badge__branch {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.badge__commit {
+  color: var(--text-dim);
+}

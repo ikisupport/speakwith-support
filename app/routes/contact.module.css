@@ -3,9 +3,15 @@
  * SPDX-License-Identifier: LicenseRef-Proprietary
  */
 
-/* The privacy contact form. Same prose column as Privacy and Terms, with the
-   form controls styled here rather than globally — this is the only page on the
-   site with a form, so a global rule would be a rule with one user. */
+/* The two contact pages: /contact/ (Community first, support form under it)
+   and /contact/privacy/. Same prose column as Privacy and Terms, with the form
+   controls styled here rather than globally — one form component is the only
+   user, so a global rule would be a rule with one user.
+
+   Every colour is a token theme-tokens.css really defines. There is no
+   `--border` there: a `var()` naming it makes the whole declaration invalid, so
+   the border is silently dropped — which is how the fields here once had no
+   visible edge at all. */
 
 .meta {
   color: var(--text-dim);
@@ -14,7 +20,7 @@
 }
 
 .privacyNote {
-  border-left: 3px solid var(--border);
+  border-left: 3px solid var(--rule);
   color: var(--text-dim);
   font-size: 0.95rem;
   margin: 1.4rem 0;
@@ -22,8 +28,8 @@
 }
 
 .notice {
-  background: var(--surface-2, rgba(127, 127, 127, 0.08));
-  border: 1px solid var(--border);
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
   border-radius: 10px;
   margin: 1.6rem 0;
   padding: 1rem 1.2rem;
@@ -56,8 +62,10 @@
 }
 
 .control {
-  background: var(--bg);
-  border: 1px solid var(--border);
+  /* A lifted fill and an edge that reads on the page: with `--bg` and no
+     border the message field was indistinguishable from the page around it. */
+  background: var(--surface);
+  border: 1px solid var(--shot-edge);
   border-radius: 8px;
   color: var(--text);
   font: inherit;
@@ -69,7 +77,7 @@
 }
 
 .control:focus-visible {
-  outline: 2px solid var(--accent, currentColor);
+  outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
 
@@ -109,11 +117,12 @@ textarea.control {
   gap: 0.8rem;
 }
 
-.submit {
-  background: var(--accent, var(--text));
+.submit,
+.primary {
+  background: var(--accent);
   border: 1px solid transparent;
   border-radius: 8px;
-  color: var(--accent-contrast, var(--bg));
+  color: var(--on-accent);
   cursor: pointer;
   font: inherit;
   font-weight: 600;
@@ -125,6 +134,48 @@ textarea.control {
   opacity: 0.6;
 }
 
+/* The Community button is a link wearing the same clothes. `.prose a` would
+   otherwise recolour and underline it. */
+a.primary,
+a.primary:hover {
+  color: var(--on-accent);
+  display: inline-block;
+  text-decoration: none;
+}
+
+a.primary:hover {
+  background: var(--accent-strong);
+}
+
+/* The support form's Send: outlined, so the Community button stays the one
+   filled control on /contact/. */
+.submitQuiet {
+  background: var(--surface);
+  border-color: var(--shot-edge);
+  color: var(--text);
+}
+
+.community {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  margin: 1.6rem 0 2.4rem;
+  padding: 1.2rem 1.4rem 1.4rem;
+}
+
+.community h2 {
+  margin-top: 0;
+}
+
+.community p:last-child {
+  margin-bottom: 0;
+}
+
+.private h2 {
+  font-size: 1.15rem;
+}
+
+.primary:focus-visible,
 .submit:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;

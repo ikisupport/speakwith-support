@@ -32,9 +32,10 @@ export function Footer() {
           <Link to={locale.path('guides')}>{copy.app.footer.links.guides}</Link>
           <Link to={locale.path('privacy')}>{copy.app.footer.links.privacy}</Link>
           <Link to={locale.path('terms')}>{copy.app.footer.links.terms}</Link>
-          <a href={copy.links.supportContactUrl} target="_blank" rel="noopener noreferrer">
-            {copy.app.footer.links.contact}
-          </a>
+          {/* On-site, not straight to the Community: its sign-in gate is a dead
+              end on a phone, and /contact/ offers it first with a private form
+              underneath. */}
+          <Link to={locale.path('contact')}>{copy.app.footer.links.contact}</Link>
         </nav>
         <p>{copy.app.footer.tagline}</p>
 

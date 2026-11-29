@@ -22,10 +22,23 @@
  * is rendered.
  */
 
-/** The closed vocabulary the service accepts. A fourth value is a `400`. */
-export type ContactTopic = 'privacy_delete' | 'privacy_question' | 'other';
+/**
+ * The closed vocabulary the service accepts. A fifth value is a `400`.
+ *
+ * `other` is no longer offered by either form. It stays in the list because the
+ * service still parses it, and a cached copy of the old page can still post it.
+ */
+export type ContactTopic = 'support' | 'privacy_delete' | 'privacy_question' | 'other';
 
-export const TOPICS: readonly ContactTopic[] = ['privacy_delete', 'privacy_question', 'other'];
+export const TOPICS: readonly ContactTopic[] = ['support', 'privacy_delete', 'privacy_question', 'other'];
+
+/**
+ * Topics the service refuses without a reply address (`400 missing_reply_to`).
+ *
+ * `support` is a question that wants an answer, so an address is the point of
+ * it. The privacy topics stay optional: a deletion request needs no reply.
+ */
+export const REPLY_REQUIRED_TOPICS: readonly ContactTopic[] = ['support'];
 
 /** Characters, not bytes, exactly as the service counts them. */
 export const MAX_MESSAGE_CHARS = 4000;
@@ -94,6 +107,7 @@ export function buildPayload(draft: ContactDraft): ContactPayload {
 export type LocalProblem =
   | 'missingMessage'
   | 'tooLong'
+  | 'missingReplyTo'
   | 'badReplyTo'
   | 'longLicenseKey'
   | 'tooFast'
@@ -121,6 +135,9 @@ export function localProblem(draft: ContactDraft): LocalProblem | null {
     return 'tooLong';
   }
   const replyTo = draft.replyTo.trim();
+  if (!replyTo && REPLY_REQUIRED_TOPICS.includes(draft.topic as ContactTopic)) {
+    return 'missingReplyTo';
+  }
   if (replyTo && (countChars(replyTo) > MAX_REPLY_TO_CHARS || !looksLikeAddress(replyTo))) {
     return 'badReplyTo';
   }
@@ -181,7 +198,12 @@ export type Outcome =
   /** The sender can fix this one; `reason` picks the line to show. */
   | { kind: 'invalid'; reason: InvalidReason };
 
-export type InvalidReason = 'tooLong' | 'missingMessage' | 'badReplyTo' | 'longLicenseKey';
+export type InvalidReason =
+  | 'tooLong'
+  | 'missingMessage'
+  | 'missingReplyTo'
+  | 'badReplyTo'
+  | 'longLicenseKey';
 
 /**
  * Turn the service's answer into what the page shows.
@@ -190,7 +212,7 @@ export type InvalidReason = 'tooLong' | 'missingMessage' | 'badReplyTo' | 'longL
  *
  * Both `503`s are real states with different copy — `contact_busy` means "try
  * tomorrow or use the Community", `contact_not_configured` means "the form is
- * off" — and they are told apart only by the token. The `400`s likewise: four
+ * off" — and they are told apart only by the token. The `400`s likewise: five
  * of them name a field the sender can fix, and the rest (`invalid_json`,
  * `unknown_topic`, `expected_application_json`) are bugs in **this page**,
  * which a sender can do nothing about, so they render as a plain failure
@@ -227,6 +249,8 @@ export function stateForResponse(status: number, body: unknown): Outcome {
         return { kind: 'invalid', reason: 'tooLong' };
       case 'missing_message':
         return { kind: 'invalid', reason: 'missingMessage' };
+      case 'missing_reply_to':
+        return { kind: 'invalid', reason: 'missingReplyTo' };
       case 'reply_to_not_an_address':
       case 'reply_to_too_long':
         return { kind: 'invalid', reason: 'badReplyTo' };
