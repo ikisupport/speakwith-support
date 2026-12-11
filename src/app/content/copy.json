@@ -109,7 +109,7 @@
     },
     "privacy": {
       "title": "Privacy Policy | SpeakWith",
-      "description": "Your words are yours. SpeakWith keeps recordings, transcripts, and documents on your device, with no tracking in the app. Optional AI features send transcript text only when you turn them on, and the included service on a monthly membership keeps only token totals. This website counts anonymous visits only."
+      "description": "Your words are yours. SpeakWith keeps recordings, transcripts, and documents on your device, with no tracking in the app. Optional AI features send transcript text only when you turn them on, and the included service on a monthly membership keeps usage totals, never the text. This website counts anonymous visits only."
     },
     "terms": {
       "title": "Terms of Service | SpeakWith",
@@ -1688,9 +1688,9 @@
       "eyebrow": "Guides",
       "heading": "Viewing your AI usage",
       "intro": "AI Usage is the window that shows how much of the included AI a monthly membership has used, and what this Mac spent it on. The figures in the diagram were invented for this guide. On the Mac, open the app menu and choose AI Usage…. On iPhone and iPad that reading sits under Settings, Session AI. You can also press and hold the meter row on the live panel.",
-      "diagramDark": "assets/guides/ai-usage-annotated.svg?v=20261118a",
-      "diagramLight": "assets/guides/ai-usage-annotated-light.svg?v=20261118a",
-      "diagramAlt": "Annotated example of the AI Usage window. The chrome reads Example. A gauge shows 38 percent beside the words this month, over the line 912,000 of 2,400,000 tokens, resets 3 Dec, checked 2 hours ago. A box lists 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests, plus 17 calls on your own key, and a note that the counts are this Mac's. A bar chart for 4 to 13 November has a grey earlier column, with By feature selected beside By model, and a legend for Polish, Regenerate, Titles, Related sessions, Related feedback, and Feedback. A footnote explains the grey column, and a closing box is headed Included with every plan. Eight callouts name the period, the all-device gauge, counts rather than tokens, this Mac, the feature or model switch, the grey column, the colour families, and the note every plan carries.",
+      "diagramDark": "assets/guides/ai-usage-annotated.svg?v=20261210a",
+      "diagramLight": "assets/guides/ai-usage-annotated-light.svg?v=20261210a",
+      "diagramAlt": "Annotated example of the AI Usage window. The chrome reads Example. A gauge shows 38 percent beside the words this month, over the line resets 3 Dec, checked 2 hours ago. A box lists 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests, plus 17 calls on your own key, and a note that the counts are this Mac's. A bar chart for 4 to 13 November has an axis in percent and a grey earlier column, with By feature selected beside By model, and a legend for Polish, Regenerate, Titles, Related sessions, Related feedback, and Feedback. A footnote explains the grey column, and a closing box is headed Included with every membership. Eight callouts name the period, the all-device gauge, the counts, this Mac, the feature or model switch, the grey column that adds up to the bar with the days, the colour families, and the note every membership carries.",
       "sections": [
         {
           "heading": "The gauge is every device",
@@ -1702,7 +1702,7 @@
               "text": "The percentage is the service's figure for the whole membership, every Mac and every iPhone on it. A polish on the phone and a title on the Mac move the same bar."
             },
             {
-              "text": "Under the bar, one line gives the same figure in tokens: how many are used, out of how many the period includes. Then it gives the date the period resets and how long ago the service was asked. A trial week leaves the reset date out. The ceiling in the diagram is a sample. The terms guarantee no particular allowance."
+              "text": "Under the bar, one line gives the date the period resets and how old the figure is. It reads checked, with a time, when this device asked the service, and synced from iCloud, with a time, when the figure came through iCloud. A trial week leaves the reset date out. The window names no token count and no ceiling, and the terms guarantee no particular allowance."
             }
           ]
         },
@@ -1710,7 +1710,7 @@
           "heading": "What you did with it",
           "paragraphs": [
             {
-              "text": "Under the gauge, a box names the work the allowance paid for on this Mac. The line counts calls, and in the diagram it reads 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests. Tokens are the unit on the chart below."
+              "text": "Under the gauge, a box names the work the allowance paid for on this Mac. The line counts calls, and in the diagram it reads 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests. These are counts. The chart below uses the gauge's unit, a share of the allowance."
             },
             {
               "text": "Related work is counted in passes. One pass reads however many earlier sessions were retrieved, so the number says how many times the pass ran. It is not a number of sessions found."
@@ -1730,10 +1730,13 @@
               "text": "The columns use the same scope as those counts, and the chart says so under its heading: Measured on this Mac. Each column is one day in the period, stacked by the kind of work. By feature colours them Polish, Regenerate, Titles, Related sessions, Related feedback, and Feedback. By model recolours those days by which model answered. That pair is the only picker."
             },
             {
+              "text": "A column's height is a share of the included allowance, and the axis is labelled in percent, the same unit as the gauge. The share follows what the work cost the service to run. A stronger model draws a taller column on the same kind of work."
+            },
+            {
               "text": "Colours come in families. Regenerate is a darker blue beside Polish, and Related feedback is a darker green beside Related sessions, because each pair is one kind of work. A thin border in the window's own colour separates the slices. A slice too short to hold a border is drawn without one."
             },
             {
-              "text": "The grey column, marked earlier, is the part of the service's figure that this Mac cannot split into a day, a feature, or a model. It is usage from before this view existed, or from another device, and a footnote under the legend says so. The grey column and the dated columns together add up to the tokens used on the line under the gauge."
+              "text": "The grey column, marked earlier, is the part of the service's figure that this Mac cannot split into a day, a feature, or a model. It is usage from before this view existed, or from another device, and a footnote under the legend says so. The grey column and the dated columns together add up to the percentage on the bar. When this Mac has itemised all of it, there is no grey column, and the footnote reads: Everything counted for this period is itemised above."
             }
           ]
         },
@@ -1741,7 +1744,7 @@
           "heading": "Before any usage",
           "paragraphs": [
             {
-              "text": "Until the membership has used the service, the gauge stays off the page, and so does the chart. What remains is the standing note that the service comes with every plan. The diagram shows that note at the foot of the window, headed Included with every plan."
+              "text": "Until the membership has used the service, the gauge stays off the page, and so does the chart. What remains is the standing note that the service comes with every plan. The diagram shows that note at the foot of the window, headed Included with every membership."
             },
             {
               "text": "Development builds can show a row for the cost of the service. That row is absent from the window everyone else sees, and this guide leaves it undescribed."
@@ -1771,7 +1774,7 @@
           "heading": "These figures are an example",
           "paragraphs": [
             {
-              "text": "The gauge at 38 percent, the line of 912,000 out of 2,400,000 tokens, the reset on 3 December, the counts 214, 143, 96, 61, 9, 3, and 17, the days from 4 November through 13 November, and the grey column at 186,000 were drawn for this page. They are a sample. They record no real membership, and they state no size for the allowance."
+              "text": "The gauge at 38 percent, the reset on 3 December, the counts 214, 143, 96, 61, 9, 3, and 17, the days from 4 November through 13 November, and the height of every column, the grey one included, were drawn for this page. They are a sample. They record no real membership, and they state no size for the allowance."
             }
           ]
         }
@@ -2117,7 +2120,7 @@
   },
   "privacy": {
     "heading": "Privacy Policy",
-    "meta": "Last updated: November 2026",
+    "meta": "Last updated: December 2026",
     "intro": "SpeakWith is built around a simple principle: your words are yours. This policy explains what SpeakWith does and does not do with the recordings, transcripts, and documents you create. November 2026 changes: a new section describes the AI service included with a monthly membership, which sends transcript text to IKI Systems and then to OpenAI. That section now says IKI Systems never reads the text the included service carries, and that training is disabled on the OpenAI account that receives it. The policy also now covers Related sessions on the Mac, which matches on your device and can send excerpts from earlier days to a language model for a short summary. It now also lists the records the service keeps when a licence key is used on a Mac, says what happens to IP addresses, names the companies involved, and explains how to ask for your records to be deleted. The membership section now states what the service keeps and why, and leaves out the internal layout of those records. The policy also now states the legal grounds we rely on, the rights you have over your records, and that the records are handled in the United States. It now also describes the record the service keeps when you press Community in the app.",
     "sections": [
       {
@@ -2149,7 +2152,7 @@
             "isHtml": false
           },
           {
-            "text": "To confirm that your membership is current, the app sends your purchase credential over an encrypted connection, and the service checks it with the store that sold it. What the service keeps is an identifier for that membership, which cannot be used to buy or unlock anything, along with a short-lived session identifier, your membership tier, the time of first and most recent use, and the version of macOS or iOS the app last reported. It does not store your name or your email address, and it does not record your IP address. So on its own, the identifier does not say who you are. It keeps a monthly total of the tokens each membership has used, so it can apply the allowance, and it records which feature the tokens went to and whether the call came from a Mac or from an iPhone or iPad. The ledger also holds the totals the app reports for calls made with your own OpenAI API key: token counts, the feature, and the model, never the text and never the key. If you use a licence key bought through Gumroad, the service also keeps a record for each Mac the key is used on, which is how one key is held to a limited number of Macs. That record belongs to the licence. The same Mac cannot be recognised from these records under a different licence. These records are stored by Amazon Web Services in the US West (Oregon) region.",
+            "text": "To confirm that your membership is current, the app sends your purchase credential over an encrypted connection, and the service checks it with the store that sold it. What the service keeps is an identifier for that membership, which cannot be used to buy or unlock anything, along with a short-lived session identifier, your membership tier, the time of first and most recent use, and the version of macOS or iOS the app last reported. It does not store your name or your email address, and it does not record your IP address. So on its own, the identifier does not say who you are. It keeps a monthly total of the tokens each membership has used, and it applies the allowance to what those calls cost the service to run. It records which feature the tokens went to and whether the call came from a Mac or from an iPhone or iPad. The ledger also holds the totals the app reports for calls made with your own OpenAI API key: token counts, the feature, and the model, never the text and never the key. If you use a licence key bought through Gumroad, the service also keeps a record for each Mac the key is used on, which is how one key is held to a limited number of Macs. That record belongs to the licence. The same Mac cannot be recognised from these records under a different licence. These records are stored by Amazon Web Services in the US West (Oregon) region.",
             "isHtml": false
           },
           {
@@ -2169,7 +2172,7 @@
             "isHtml": false
           },
           {
-            "text": "The allowance is a monthly ceiling on how much text the service will process for one membership. If it runs out, or the service is unavailable, the app offers to use an OpenAI API key you provide instead, and nothing is sent until you choose. A one-time purchase and the 14-day free trial do not include the service; they use your own key or, on the Mac, a local Ollama model.",
+            "text": "The allowance is a monthly limit on how much the service will do for one membership, measured by what its calls cost to run. If it runs out, or the service is unavailable, the app offers to use an OpenAI API key you provide instead, and nothing is sent until you choose. A one-time purchase and the 14-day free trial do not include the service; they use your own key or, on the Mac, a local Ollama model.",
             "isHtml": false
           },
           {
