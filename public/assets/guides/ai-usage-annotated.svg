@@ -29,7 +29,7 @@
       .pin-num { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
     </style>
   </defs>
-  <rect width="1600" height="1321" fill="#1C1C1E"/>
+  <rect x="1.5" y="1.5" width="1597" height="1318" rx="26" fill="#1C1C1E"/>
   <rect x="1.5" y="1.5" width="1597" height="1318" rx="26" fill="none" stroke="#54545A" stroke-width="3"/>
   <text class="title" x="56" y="78">Viewing your AI usage</text>
   <text class="subtitle" x="56" y="116">Example figures, drawn for this guide. Not a reading from a real membership.</text>

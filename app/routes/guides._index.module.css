@@ -48,3 +48,37 @@
 .guide-card:hover h2 {
   color: var(--accent);
 }
+
+/* Featured guides ---------------------------------------------------------
+ * The two guides that already ship an annotated poster run the full width of
+ * the grid with the poster beside the copy. Card chrome (surface, border,
+ * radius, padding) still comes from the shared `.card` class; only the
+ * footprint and the inner layout change. Under 40rem the image stacks above
+ * the text — it is first in the DOM, so the single-column fallback needs no
+ * reordering. */
+.guide-card--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.guide-card__preview {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.guide-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+@media (max-width: 40rem) {
+  .guide-card--featured {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

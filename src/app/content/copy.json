@@ -1074,8 +1074,8 @@
       "eyebrow": "Guides",
       "heading": "The floating status monitor",
       "intro": "While the live-direct mic is held, SpeakWith can float a small pill above every other window. It shows one colored dot and one or two words: the mode you are in right now. It can also carry a small live waveform, so the same glance tells you the mic is still hearing you. You read it from across the room, or from the corner of your eye while you type in another app, without bringing SpeakWith forward. The diagram below shows the pill, its five modes, and the one thing it cannot replace.",
-      "diagramDark": "assets/guides/status-monitor-annotated.svg?v=20261027a",
-      "diagramLight": "assets/guides/status-monitor-annotated-light.svg?v=20261027a",
+      "diagramDark": "assets/guides/status-monitor-annotated.svg?v=20261220a",
+      "diagramLight": "assets/guides/status-monitor-annotated-light.svg?v=20261220a",
       "diagramAlt": "Annotated diagram of the SpeakWith floating status monitor: a small rounded badge sitting over another app's window. Its top row carries the SpeakWith mark, a blue dot, the words Type into app, and a smaller detail line reading Into open field. Under that row runs a live waveform strip, its bars rising and falling with speech and flattening to a line across a quiet stretch in the middle. Five numbered callouts name the mark, the mode color, the mode word, the detail line, and the waveform. Below the badge, five smaller pills show the five modes with their colors: Recording in red, Type into app in blue, Voice pull in indigo, Listening in orange, and Monitoring in green, with a note that Listening is level mode and a hardware mute switch pauses and resumes it. A row of check marks reads Menu bar hidden, Dock hidden, SpeakWith in the background. At the bottom, three app icons carry small red Dock badges reading REC, TYPE, and a pause mark, captioned as the fallback.",
       "sections": [
         {
@@ -1688,8 +1688,8 @@
       "eyebrow": "Guides",
       "heading": "Viewing your AI usage",
       "intro": "AI Usage is the window that shows how much of the included AI a monthly membership has used, and what this Mac spent it on. The figures in the diagram were invented for this guide. On the Mac, open the app menu and choose AI Usage…. On iPhone and iPad that reading sits under Settings, Session AI. You can also press and hold the meter row on the live panel.",
-      "diagramDark": "assets/guides/ai-usage-annotated.svg?v=20261210a",
-      "diagramLight": "assets/guides/ai-usage-annotated-light.svg?v=20261210a",
+      "diagramDark": "assets/guides/ai-usage-annotated.svg?v=20261220a",
+      "diagramLight": "assets/guides/ai-usage-annotated-light.svg?v=20261220a",
       "diagramAlt": "Annotated example of the AI Usage window. The chrome reads Example. A gauge shows 38 percent beside the words this month, over the line resets 3 Dec, checked 2 hours ago. A box lists 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests, plus 17 calls on your own key, and a note that the counts are this Mac's. A bar chart for 4 to 13 November has an axis in percent and a grey earlier column, with By feature selected beside By model, and a legend for Polish, Regenerate, Titles, Related sessions, Related feedback, and Feedback. A footnote explains the grey column, and a closing box is headed Included with every membership. Eight callouts name the period, the all-device gauge, the counts, this Mac, the feature or model switch, the grey column that adds up to the bar with the days, the colour families, and the note every membership carries.",
       "sections": [
         {
