@@ -94,6 +94,10 @@
       "title": "Ollama auf deinem Mac einrichten | SpeakWith",
       "description": "Installiere Ollama, lade ein Chat-Modell herunter und tippe genau dieses Tag für Sitzungstitel und Feinschliff in SpeakWith ein. Der Name muss mit ollama list übereinstimmen, Doppelpunkt inklusive. Nur auf dem Mac."
     },
+    "guidesChat": {
+      "title": "Stelle deinen eigenen Sitzungen eine Frage | SpeakWith",
+      "description": "Chat beantwortet eine Frage anhand dessen, was du diktiert hast, in einem Projekt oder über eine Vereinigung von Projekten hinweg, und listet unter jeder Antwort die Sitzungen auf, die es verwendet hat. Was es liest und was es auslässt."
+    },
     "technicalAgentLists": {
       "title": "Projekt- und Modelllisten | SpeakWith",
       "description": "Wie ein Programm auf deinem Mac das Projektmenü und das Modellmenü im Agent-Tab von SpeakWith von Gumroad füllt: ein lokaler Aufruf für die Ordner und zwei Wege, die Modelle zu übergeben."
@@ -124,6 +128,7 @@
       "headline": "Untertitel für deine Gedanken.",
       "lead": "Sprich deinen Tag in eine saubere Markdown-Datei auf deinem Mac. Lies sie, bearbeite sie, teile sie. Sie funktioniert für sich allein und öffnet sich in VS Code, Obsidian oder jedem anderen Werkzeug, auf das du sie richtest.",
       "leadSecondary": "Diktiere in jede App oder lies deine Worte in einer anderen Sprache. Feinschliff bereinigt, was du sagst, ohne es umzuschreiben. Generierte Titel helfen dir, organisiert zu bleiben. Verwandte Themen frischen dein Gedächtnis auf.",
+      "leadSecondaryChat": "Chat beantwortet eine Frage anhand dessen, was du diktiert hast, und listet die verwendeten Sitzungen auf.",
       "ctaPrimary": "SpeakWith kostenlos testen",
       "ctaGhost": "So funktioniert es",
       "ctaIos": "Sieh dir die iPhone-App an",
@@ -155,8 +160,8 @@
           "body": "Er räumt die fertige Aufnahme auf, damit sie leichter zu lesen ist, und zeigt, was er geändert hat, bevor du ihn anwendest. Du behältst eine saubere Kopie, bereit zum Archivieren oder Teilen."
         },
         {
-          "label": "Verwandte Sitzungen",
-          "body": "Bezieht deine früheren Sitzungen zum gleichen Thema ein, während du sprichst, damit du weißt, worüber du schon gesprochen hast. Der KI-Dienst ergänzt sie im direkten Mac-Build um eine kurze Zusammenfassung."
+          "label": "Verwandte Sitzungen und Chat",
+          "body": "Verwandte Sitzungen holt deine früheren Sitzungen zum gleichen Thema heran, während du sprichst, damit du weißt, worüber du schon gesprochen hast. Chat beantwortet eine Frage daraus und listet die auf, die es verwendet hat."
         }
       ],
       "heroPointsCta": "Sieh, was eine Mitgliedschaft enthält"
@@ -306,7 +311,7 @@
       "items": [
         {
           "label": "Lokal.",
-          "body": "Deine Aufnahmen verlassen deinen Mac nie. Der Abgleich auch nicht: Verwandte Sitzungen vergleicht, was du gerade sagst, mit deinen früheren Tagen und nutzt dafür ein Modell und einen Index, die beide auf deinem Mac liegen. Optionale Sitzungstitel, Feinschliff und die kurze Zusammenfassung über der Liste verwandter Sitzungen senden den Transkripttext, nie Audio, und nur, wenn du sie einschaltest. Eine monatliche Mitgliedschaft enthält einen KI-Dienst für diesen Text; sonst läuft das über ein lokales Ollama-Modell oder einen OpenAI-API-Schlüssel, den du angibst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff.",
+          "body": "Deine Aufnahmen verlassen deinen Mac nie. Der Abgleich auch nicht: Verwandte Sitzungen und Chat finden deine früheren Sitzungen mit einem Modell und einem Index, die beide auf deinem Mac liegen. Optionale Sitzungstitel, Feinschliff, die kurze Zusammenfassung über der Liste Verwandte Sitzungen und eine Chat-Antwort senden Transkripttext, niemals Audio. Die ersten drei tun das nur, wenn du sie einschaltest, und Chat nur, wenn du eine Frage stellst. Eine monatliche Mitgliedschaft enthält einen KI-Dienst für diesen Text; sonst kann er auf einem lokalen Ollama-Modell oder einem OpenAI-API-Schlüssel laufen, den du bereitstellst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff.",
           "isHtml": false
         },
         {
@@ -334,6 +339,34 @@
       "moreLabel": "So funktioniert An den Agenten senden",
       "morePath": "guides/send-to-agent"
     },
+    "chat": {
+      "id": "chat",
+      "eyebrow": "Über deine Projekte hinweg",
+      "heading": "Halte Projekte getrennt. Frag sie als Vereinigung.",
+      "lead": "Jedes Projekt hat seinen eigenen Ordner und sein eigenes Thema. Eine Vereinigung ist eine benannte Gruppe von Projekten, die SpeakWith gemeinsam liest, wo auch immer diese Ordner liegen. Wenn du dich erinnerst, etwas durchgesprochen zu haben, die Einzelheiten aber fehlen, frag den Chat-Tab. Er antwortet aus dem, was du diktiert hast, und zeigt, wo du es gesagt hast.",
+      "points": [
+        {
+          "title": "Eine Gliederung für die ganze Vereinigung",
+          "body": "Find durchsucht jedes Projekt der Vereinigung gleichzeitig, und ein Tag-Filter reicht ebenso weit. Markiere eine Sitzung in irgendeinem davon als TODO, und Last 30 days fasst die offenen zu einer einzigen Liste zusammen."
+        },
+        {
+          "title": "Verwandte Sitzungen und Chat folgen dem",
+          "body": "Während du sprichst, greift die Liste Verwandte Sitzungen auf all diese Projekte zurück, sodass ein Gedanke aus dem einen neben der Arbeit im anderen auftaucht. Eine Frage in Chat durchsucht dieselbe Menge."
+        },
+        {
+          "title": "Deine Worte, mit ihrer Quelle",
+          "body": "Jede Antwort endet mit den Sitzungen, aus denen sie entstanden ist, jeweils mit Projekt, Tag und Uhrzeit. Klicke auf eine Zeile, um diesen Tag zu öffnen. Liegt nichts Gesagtes nah genug, sagt Chat das und rät nicht."
+        }
+      ],
+      "figureDark": "assets/guides/chat-ask.png?v=20261222c",
+      "figureLight": "assets/guides/chat-ask.png?v=20261222c",
+      "figureWidth": 700,
+      "figureHeight": 1194,
+      "figureAlt": "Der Chat-Tab von SpeakWith für Mac. Eine Beschriftung lautet Vereinigung: Autumn launch über drei farbigen Projektquadraten. Eine Frage will wissen, was der Workshop versprechen soll und ob die Studie das stützt. Die Antwort sagt, der Workshop verspreche einen Entwurf und die Studie weise in dieselbe Richtung. Darunter liegen drei Quellzeilen, jede mit einem Projektquadrat, einem Projektnamen, einem Tag und einer Sitzungsüberschrift samt Uhrzeit. Ein Feld unten lautet Frag diese Vereinigung.",
+      "caption": "Eine Frage an eine Vereinigung aus drei Projekten: Workshop, Onboarding Study und Newsletter. Unter der Antwort stehen die drei Sitzungen, die sie genutzt hat, je eine aus jedem.",
+      "moreLabel": "So funktioniert Chat",
+      "morePath": "guides/chat"
+    },
     "inclusive": {
       "eyebrow": "Auch für KI-Skeptiker",
       "heading": "Du behältst die Kontrolle über deine Worte und darüber, wie du sie mit KI teilst.",
@@ -355,8 +388,8 @@
           "wide": false
         },
         {
-          "title": "Verwandte Sitzungen, abgeglichen auf deinem Mac",
-          "body": "Während du sprichst, vergleicht SpeakWith, was du sagst, mit deinen früheren Tagen und listet die Sitzungen zum selben Thema in der KI-Seitenleiste auf. Klicke eine Zeile an, um den Tag zu öffnen, aus dem sie stammt. Der Abgleich läuft auf deinem Mac nach einem einmaligen Download des Modells. In der direkten (Gumroad) Version kann eine kurze Zusammenfassung über der Liste stehen, geschrieben vom KI-Dienst, der in einer monatlichen Mitgliedschaft enthalten ist, von einem OpenAI-API-Schlüssel, den du angibst, oder von einem lokalen Ollama-Modell. Nur auf dem Mac, und aus, bis du sie unter Einstellungen, Verwandt einschaltest.",
+          "title": "Verwandte Sitzungen und Chat, abgeglichen auf deinem Mac",
+          "body": "Während du sprichst, vergleicht SpeakWith, was du sagst, mit deinen früheren Tagen und listet die Sitzungen zum gleichen Thema in der KI-Seitenleiste auf. Klicke auf eine Zeile, um den Tag zu öffnen, aus dem sie stammt. Chat durchsucht denselben Index, wenn du eine Frage stellst. Der Abgleich läuft auf deinem Mac, nach einem einmaligen Modelldownload. Im direkten (Gumroad-)Build kann eine kurze Zusammenfassung über der Liste stehen, geschrieben vom KI-Dienst, der in einer monatlichen Mitgliedschaft enthalten ist, von einem OpenAI-API-Schlüssel, den du bereitstellst, oder von einem lokalen Ollama-Modell. Nur Mac, und aus, bis du es unter Settings, Related einschaltest.",
           "wide": false
         },
         {
@@ -446,11 +479,11 @@
       "items": [
         {
           "q": "Braucht SpeakWith eine Internetverbindung?",
-          "a": "Nein. Aufnahme, Transkription, das Organisieren deines Tagesdokuments und die Suche in seinem Text laufen alle auf deinem Mac. SpeakWith erledigt seine Kernarbeit offline. Verwandte Sitzungen auf dem Mac gleichen ebenfalls offline ab, sobald das Abgleichsmodell auf deinem Mac liegt: Das ist ein einmaliger Download unter Einstellungen, Pipeline, KI-Modelle. Nur die optionalen KI-Funktionen brauchen eine Verbindung, und nur dann, wenn du sie einschaltest."
+          "a": "Nein. Aufnahme, Transkription, das Ordnen deines Tagesdokuments und die Suche in seinem Text geschehen alle auf deinem Mac. SpeakWith erledigt seine Kernarbeit offline. Verwandte Sitzungen und Chat auf dem Mac finden deine früheren Sitzungen ebenfalls offline, sobald das Abgleichsmodell auf deinem Mac ist: das ist ein einmaliger Download unter Settings, Pipeline, AI Models. Eine Chat-Antwort zu schreiben ist eine der optionalen KI-Funktionen. Nur die optionalen KI-Funktionen brauchen eine Verbindung, und nur wenn du sie einschaltest."
         },
         {
           "q": "Können die optionalen KI-Funktionen lokal laufen?",
-          "a": "Auf dem Mac, ja. Verwandte Sitzungen gleichen immer lokal ab: Das Modell und der Index, den sie durchsuchen, liegen beide auf deinem Mac, und keine Einstellung sendet diesen Schritt irgendwohin. Sitzungstitel bleiben lokal, wenn du unter Einstellungen, Sitzungs-KI Ollama wählst, und ebenso die kurze Zusammenfassung über der Liste verwandter Sitzungen, wenn du unter Einstellungen, Verwandt Auf diesem Mac wählst. Diese Zusammenfassung gibt es in der direkten (Gumroad) Mac-Version. Eine monatliche Mitgliedschaft enthält stattdessen einen Cloud-KI-Dienst für Titel, Feinschliff und die Zusammenfassung von Verwandt, und du kannst auch einen OpenAI-API-Schlüssel nutzen, den du angibst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff. Sie sind optional, und sie sind nicht lokal. Die Kernfunktionen Aufnahme und Transkription brauchen nie das Netzwerk."
+          "a": "Auf dem Mac, ja. Verwandte Sitzungen und Chat gleichen immer lokal ab: das Modell und der Index, den sie durchsuchen, liegen beide auf deinem Mac, und keine Einstellung sendet diesen Schritt irgendwohin. Sitzungstitel bleiben lokal, wenn du Ollama unter Settings, Session AI wählst, und ebenso die kurze Zusammenfassung über der Liste Verwandte Sitzungen und eine Chat-Antwort, wenn du On this Mac unter Settings, Related wählst. Diese Zusammenfassung gibt es im direkten (Gumroad-)Mac-Build. Eine monatliche Mitgliedschaft enthält stattdessen einen Cloud-KI-Dienst für Titel, Feinschliff, die Zusammenfassung zu Verwandte Sitzungen und Chat-Antworten, und du kannst auch einen OpenAI-API-Schlüssel verwenden, den du bereitstellst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff. Sie sind optional, und sie sind nicht lokal. Kernaufnahme und Transkription brauchen das Netz nie."
         },
         {
           "q": "Wo werden meine Aufnahmen und Dokumente gespeichert?",
@@ -597,8 +630,8 @@
           "subtitle": "Dateien transkribieren, die du schon hast, mit zeitgestempeltem SRT und Klartext"
         },
         "relatedSessions": {
-          "feature": "Verwandte Sitzungen",
-          "subtitle": "Frühere Sitzungen zum selben Thema, abgeglichen auf deinem Mac"
+          "feature": "Verwandte Sitzungen und Chat",
+          "subtitle": "Frühere Sitzungen zum gleichen Thema und an sie gestellte Fragen, abgeglichen auf deinem Mac"
         },
         "translate": {
           "feature": "Eine Aufnahme übersetzen",

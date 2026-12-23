@@ -36,6 +36,7 @@ const MODULES: Record<string, string> = {
   'guides/language-learning': 'routes/guides.language-learning.tsx',
   'guides/ai-usage': 'routes/guides.ai-usage.tsx',
   'guides/ollama-setup': 'routes/guides.ollama-setup.tsx',
+  'guides/chat': 'routes/guides.chat.tsx',
   'technical/agent-lists': 'routes/technical.agent-lists.tsx',
   privacy: 'routes/privacy.tsx',
   terms: 'routes/terms.tsx',

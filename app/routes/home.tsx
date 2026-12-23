@@ -12,6 +12,7 @@ import { useLocaleApi } from '../lib/locale';
 import { signal } from '../lib/telemetry';
 import { withGumroadUtm } from '../lib/gumroad-utm';
 import { cx } from '../lib/cx';
+import { ROUTE_DEFS } from '../../src/content/copy';
 import { FlowLoop } from '../components/FlowLoop';
 import { SoundLoop } from '../components/SoundLoop';
 import css from './home.module.css';
@@ -69,6 +70,15 @@ export default function Home() {
     </>
   );
 
+  /**
+   * Chat on the homepage follows its guide. The homepage has no draft flag of
+   * its own, so the hero sentence and the Chat band both hang on the
+   * `guides/chat` route: mark that route `enabled: false` in locales.json and
+   * a production build renders neither, which also keeps the band's link from
+   * pointing at a 404. The route is live as of 2026-12-22.
+   */
+  const chatLive = ROUTE_DEFS.some(def => def.path === copy.home.chat.morePath);
+
   /** Mocha for a dark page, Latte when the iOS card has a light twin. */
   const platformImageSrc = (item: { src: string; srcLight?: string }): string =>
     siteIsLight && item.srcLight ? item.srcLight : item.src;
@@ -88,7 +98,10 @@ export default function Home() {
               <h1>{copy.home.hero.headline}</h1>
               <p className={css.hero__lead}>{copy.home.hero.lead}</p>
               {copy.home.hero.leadSecondary && (<>
-                <p className={cx(css.hero__lead, css['hero__lead--secondary'])}>{copy.home.hero.leadSecondary}</p>
+                <p className={cx(css.hero__lead, css['hero__lead--secondary'])}>
+                  {copy.home.hero.leadSecondary}
+                  {chatLive && <> {copy.home.hero.leadSecondaryChat}</>}
+                </p>
               </>)}
               <div className={css.hero__actions}>
                 <Link className="button button--primary" to={locale.path('pricing')}
@@ -214,6 +227,42 @@ export default function Home() {
               </p>
             </div>
           </section>
+
+          {/* Chat: ask what you dictated. After Send to agent, because both are a
+              later use of words already spoken. Gated: see `chatLive`. */}
+          {chatLive && (
+            <section id={copy.home.chat.id} className={css.typedemo}>
+              <div className={`container home-band ${css.chatband}`}>
+                <div className={css.chatband__head}>
+                  <p className="eyebrow eyebrow--accent">{copy.home.chat.eyebrow}</p>
+                  <h2 className={css.chatband__title}>{copy.home.chat.heading}</h2>
+                  <p className={css.chatband__lead}>{copy.home.chat.lead}</p>
+                  <ul className={css.chatband__points}>
+                    {copy.home.chat.points.map((point) => (
+                      <li key={point.title} className={css.chatband__point}>
+                        <h3 className={css['chatband__point-title']}>{point.title}</h3>
+                        <p className={css['chatband__point-body']}>{point.body}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <figure className={css.chatshot}>
+                  <img
+                    className={css.chatshot__image}
+                    src={asset(siteIsLight ? copy.home.chat.figureLight : copy.home.chat.figureDark)}
+                    alt={copy.home.chat.figureAlt}
+                    width={copy.home.chat.figureWidth}
+                    height={copy.home.chat.figureHeight}
+                    loading="lazy"
+                    decoding="async" />
+                  <figcaption className={css.chatshot__caption}>{copy.home.chat.caption}</figcaption>
+                </figure>
+                <p className={css.chatband__more}>
+                  <Link to={locale.path(copy.home.chat.morePath)}>{copy.home.chat.moreLabel}</Link>
+                </p>
+              </div>
+            </section>
+          )}
 
           {/* Live edit: fix or remove lines while recording */}
           <section id={copy.home.liveEdit.id} className={css.liveedit}>

@@ -69,6 +69,19 @@ SPEAKWITH_LOCALES=de-DE npm start     # or `all`
 an `enabled` flag to `true` as part of an unrelated change — that is what makes
 a locale go live.
 
+A route can be parked the same way. A route in `locales.json` that carries
+`"enabled": false` is a draft: a production build registers no page for it,
+prerenders nothing, leaves it out of the sitemap, and hides its card on the
+guides index. Switch it on for your own build with its route path:
+
+```bash
+SPEAKWITH_ROUTES=guides/chat npm start     # comma list, or `all`
+```
+
+Its copy and images are still committed, so they ride along in the bundle and
+in `public/`. The flag keeps the page unreachable, not secret.
+`check:publish` fails if a draft page is in the artifact.
+
 ## Things that are easy to get wrong
 
 - **`ssr: true`, not `false`.** React Router 7 reads `ssr: false` as SPA mode,

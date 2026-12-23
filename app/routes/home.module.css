@@ -276,6 +276,108 @@ app-home so the Mac card is not
   aspect-ratio: 16 / 9;
 }
 
+/* Chat band: copy beside one crop of the Chat column. The still is a tall,
+   narrow sidebar (700 x 1194), so it takes a narrow column of its own, held to 20rem so it stands about as
+   tall as the 16:9 demos in the bands around it, and the
+   copy fills the rest of the band. The figure is `display: contents` so its
+   image sits in the right column while its caption reads with the copy; under
+   820px everything stacks as copy, image, caption, link. */
+.chatband {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+  grid-template-rows: 1fr auto auto auto 1fr;
+  grid-template-areas:
+    ". shot"
+    "head shot"
+    "caption shot"
+    "more shot"
+    ". shot";
+  column-gap: 3rem;
+  text-align: left;
+}
+.chatband__head {
+  grid-area: head;
+}
+.chatband__title {
+  margin-bottom: 1rem;
+}
+.chatband__lead {
+  color: var(--text-dim);
+  font-size: 1.06rem;
+  margin: 0;
+  max-width: 42rem;
+}
+.chatband__points {
+  display: grid;
+  gap: 1.1rem;
+  margin: 1.6rem 0 0;
+  padding: 0;
+  max-width: 42rem;
+  list-style: none;
+}
+.chatband__point {
+  padding-left: 1rem;
+  border-left: 2px solid var(--rule);
+}
+.chatband__point-title {
+  margin: 0 0 0.25rem;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.chatband__point-body {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+.chatband__more {
+  grid-area: more;
+  margin: 1.4rem 0 0;
+  font-weight: 600;
+}
+.chatshot {
+  display: contents;
+}
+.chatshot__image {
+  grid-area: shot;
+  align-self: center;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+}
+.chatshot__caption {
+  grid-area: caption;
+  margin-top: 1.2rem;
+  max-width: 42rem;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  text-wrap: pretty;
+}
+@media (max-width: 820px) {
+  .chatband {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas:
+      "head"
+      "shot"
+      "caption"
+      "more";
+  }
+  .chatshot__image {
+    justify-self: center;
+    max-width: 20rem;
+    margin-top: 1.6rem;
+  }
+  .chatshot__caption {
+    margin-top: 0.9rem;
+  }
+}
+
 /* Live edit band: two annotated frames side by side */
 .liveedit {
   background: var(--surface);

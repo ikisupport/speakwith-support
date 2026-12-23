@@ -10,6 +10,7 @@ import { asset } from '../lib/asset';
 import { useTheme } from '../lib/theme';
 import { useLocaleApi } from '../lib/locale';
 import { cx } from '../lib/cx';
+import { ROUTE_DEFS } from '../../src/content/copy';
 import css from './guides._index.module.css';
 
 /**
@@ -58,6 +59,10 @@ export default function GuidesIndex() {
     },
   };
 
+  // A card for a draft route (locales.json `enabled: false`) has no page in a
+  // production build, so it is dropped here instead of linking to the 404.
+  const liveRoutes = new Set(ROUTE_DEFS.map(def => def.path));
+
   return (
     <app-guides-index>
       <article className="container prose">
@@ -65,7 +70,7 @@ export default function GuidesIndex() {
             <h1>{copy.guides.index.heading}</h1>
             <p>{copy.guides.index.intro}</p>
             <div className={css['guide-grid']}>
-              {copy.guides.index.cards.map(card => {
+              {copy.guides.index.cards.filter(card => liveRoutes.has(card.path)).map(card => {
                 const preview = featured[card.path];
                 return (
       <Fragment key={card.path}>

@@ -1,5 +1,5 @@
 {
-  "$comment": "Single source of truth for the locale x route matrix. Read by scripts/resolve-locales.mjs, which writes the generated, git-ignored locales.active.ts that app.routes.ts / copy.ts / locale.service.ts import, and by scripts/generate-sitemap.mjs. FEATURE FLAGS: every non-default locale carries `enabled`, and the committed value is false, so a production build (GitHub Actions) ships English only: no /<prefix>/ routes, no switcher, no hreflang, no locale copy in the bundle. To work on a locale locally, set SPEAKWITH_LOCALES=de-DE (comma list, or `all`) in the environment or in the git-ignored .env; that override never reaches CI. Flip `enabled` to true here only when a locale is signed off for production. `prefix` is the URL segment ('' = unprefixed canonical English). Routes with `localized: false` (legal pages) ship English-canonical in every locale.",
+  "$comment": "Single source of truth for the locale x route matrix. Read by scripts/resolve-locales.mjs, which writes the generated, git-ignored locales.active.ts that app.routes.ts / copy.ts / locale.service.ts import, and by scripts/generate-sitemap.mjs. FEATURE FLAGS: every non-default locale carries `enabled`, and the committed value is false, so a production build (GitHub Actions) ships English only: no /<prefix>/ routes, no switcher, no hreflang, no locale copy in the bundle. To work on a locale locally, set SPEAKWITH_LOCALES=de-DE (comma list, or `all`) in the environment or in the git-ignored .env; that override never reaches CI. Flip `enabled` to true here only when a locale is signed off for production. `prefix` is the URL segment ('' = unprefixed canonical English). Routes with `localized: false` (legal pages) ship English-canonical in every locale. DRAFT ROUTES: a route carrying `enabled: false` is a draft. A production build registers no page for it, prerenders nothing, leaves it out of the sitemap and hides its card on the guides index. SPEAKWITH_ROUTES=guides/chat (comma list of route paths, or `all`), from the environment or the git-ignored .env, switches a draft on locally. Remove the flag only when the page is signed off for production.",
   "origin": "https://speakwith.ikisystems.com",
   "defaultLocale": "en",
   "locales": [
@@ -20,6 +20,7 @@
     { "path": "guides/language-learning", "seoKey": "guidesLanguageLearning", "localized": true, "priority": "0.5" },
     { "path": "guides/ai-usage", "seoKey": "guidesAiUsage", "localized": true, "priority": "0.5" },
     { "path": "guides/ollama-setup", "seoKey": "guidesOllamaSetup", "localized": true, "priority": "0.5" },
+    { "path": "guides/chat", "seoKey": "guidesChat", "localized": true, "priority": "0.5" },
     { "path": "technical/agent-lists", "seoKey": "technicalAgentLists", "localized": true, "priority": "0.4" },
     { "path": "privacy", "seoKey": "privacy", "localized": false, "priority": "0.3" },
     { "path": "terms", "seoKey": "terms", "localized": false, "priority": "0.3" },

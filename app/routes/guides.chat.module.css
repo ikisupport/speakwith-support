@@ -1,0 +1,60 @@
+/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
+/* Eyebrow, figure frame and see-also match guides.outline.module.css. */
+.eyebrow {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* The two crops are tall, narrow sidebar columns (540 x 1646). Side by side
+   they read as one before/after pair; stacked full width each would be more
+   than two screens tall. */
+.figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+  align-items: start;
+  margin: 1.6rem 0 2rem;
+}
+
+.figure {
+  margin: 0;
+}
+
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+}
+
+.figure figcaption {
+  margin-top: 0.9rem;
+  color: var(--muted, #6b7280);
+  font-size: 0.95rem;
+}
+
+.figure figcaption p {
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .figures {
+    grid-template-columns: minmax(0, 22rem);
+    justify-content: center;
+  }
+}
+
+.see-also {
+  margin-top: 2rem;
+  font-weight: 600;
+}

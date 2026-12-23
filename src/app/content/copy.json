@@ -103,6 +103,10 @@
       "title": "Set up Ollama on your Mac | SpeakWith",
       "description": "Install Ollama, pull a chat model, and type that exact tag into SpeakWith for session titles and polish. The name has to match ollama list, colon included. Mac only."
     },
+    "guidesChat": {
+      "title": "Ask your own sessions a question | SpeakWith",
+      "description": "Chat answers a question from what you dictated, in one project or across a union of projects, and lists the sessions it used under every answer. What it reads, and what it leaves out."
+    },
     "technicalAgentLists": {
       "title": "Project and model lists | SpeakWith",
       "description": "How a program on your Mac fills the Project menu and the Model menu on the Agent tab of SpeakWith from Gumroad: one local call for the folders, and two ways to hand over the models."
@@ -133,6 +137,7 @@
       "headline": "Subtitles for your thoughts.",
       "lead": "Speak your day into a clean markdown file on your Mac. Read it, edit it, share it. Each day is automatically created and opens in VS Code, Obsidian, or any tool you point at it.",
       "leadSecondary": "Dictate into any app or read your words in another language. Polish tidies what you said and keeps your wording. Generated titles keep you organized. Related topics refresh your memory.",
+      "leadSecondaryChat": "Chat answers a question from what you dictated and lists the sessions it used.",
       "ctaPrimary": "Try SpeakWith free",
       "ctaGhost": "See how it works",
       "ctaIos": "See the iPhone app",
@@ -164,8 +169,8 @@
           "body": "It tidies the finished take so it is easier to read, and shows what it touched before you apply it. You keep a clean copy, ready to archive or share."
         },
         {
-          "label": "Related sessions",
-          "body": "Brings in your previous sessions on the same subject while you talk, so you know what you have talked about before. The AI service adds a short summary of them, in the direct Mac build."
+          "label": "Related sessions and Chat",
+          "body": "Related sessions brings in your previous sessions on the same subject while you talk, so you know what you have talked about before. Chat answers a question from them and lists the ones it used."
         }
       ],
       "heroPointsCta": "See what a membership includes"
@@ -315,7 +320,7 @@
       "items": [
         {
           "label": "Local",
-          "body": "Your recordings never leave your Mac. Neither does matching: Related sessions compares what you are saying with your earlier days using a model and an index that both live on your Mac. Optional session titles, polish, and the short summary above the Related list send transcript text, never audio, and only when you switch them on. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
+          "body": "Your recordings never leave your Mac. Neither does matching: Related sessions and Chat find your earlier sessions using a model and an index that both live on your Mac. Optional session titles, polish, the short summary above the Related list, and a Chat answer send transcript text, never audio. The first three do so only when you switch them on, and Chat only when you ask a question. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
           "isHtml": false
         },
         {
@@ -343,6 +348,34 @@
       "moreLabel": "How Send to agent works",
       "morePath": "guides/send-to-agent"
     },
+    "chat": {
+      "id": "chat",
+      "eyebrow": "Across your projects",
+      "heading": "Keep projects apart. Ask them as a union.",
+      "lead": "Each project has its own folder and its own subject. A union is a named group of projects that SpeakWith reads together, wherever those folders live. So when you remember talking something through but not the details, ask the Chat tab. It answers from what you dictated and points to where you said it.",
+      "points": [
+        {
+          "title": "One outline for the whole union",
+          "body": "Find searches every project in the union at once, and a tag filter reaches just as far. Mark a session TODO in any of them, and Last 30 days gathers the open ones into a single list."
+        },
+        {
+          "title": "Related sessions and Chat follow it",
+          "body": "While you talk, the Related list draws on all of those projects, so a thought from one turns up beside the work in another. A question in Chat searches the same set."
+        },
+        {
+          "title": "Your words, with their source",
+          "body": "Every answer ends with the sessions it was written from, each with its project, its day, and its time. Click a row to open that day. If nothing you said is close enough, Chat says so and does not guess."
+        }
+      ],
+      "figureDark": "assets/guides/chat-ask.png?v=20261222c",
+      "figureLight": "assets/guides/chat-ask.png?v=20261222c",
+      "figureWidth": 700,
+      "figureHeight": 1194,
+      "figureAlt": "The Chat tab of SpeakWith for Mac. A caption reads Union: Autumn launch over three colored project squares. A question asks what the workshop should promise and whether the study backs that up. The answer says the workshop promises a draft and that the study points the same way. Under it are three source rows, each with a project square, a project name, a day, and a session heading with its time. A field at the bottom reads Ask this union.",
+      "caption": "One question put to a union of three projects: Workshop, Onboarding Study, and Newsletter. Under the answer sit the three sessions it used, one from each.",
+      "moreLabel": "How Chat works",
+      "morePath": "guides/chat"
+    },
     "inclusive": {
       "eyebrow": "For the AI-skeptical, too",
       "heading": "You're in control of your words and how you share them with AI.",
@@ -364,8 +397,8 @@
           "wide": false
         },
         {
-          "title": "Related sessions, matched on your Mac",
-          "body": "While you talk, SpeakWith compares what you are saying with your earlier days and lists the sessions on the same subject in the AI sidebar. Click a row to open the day it came from. Matching runs on your Mac, after a one-time model download. In the direct (Gumroad) build, a short summary can sit above the list, written by the AI service included with a monthly membership, an OpenAI API key you provide, or a local Ollama model. Mac only, and off until you turn it on under Settings, Related.",
+          "title": "Related sessions and Chat, matched on your Mac",
+          "body": "While you talk, SpeakWith compares what you are saying with your earlier days and lists the sessions on the same subject in the AI sidebar. Click a row to open the day it came from. Chat searches the same index when you ask a question. Matching runs on your Mac, after a one-time model download. In the direct (Gumroad) build, a short summary can sit above the list, written by the AI service included with a monthly membership, an OpenAI API key you provide, or a local Ollama model. Mac only, and off until you turn it on under Settings, Related.",
           "wide": false
         },
         {
@@ -455,11 +488,11 @@
       "items": [
         {
           "q": "Does SpeakWith need an internet connection?",
-          "a": "No. Recording, transcription, organising your daily document, and searching its text all happen on your Mac. SpeakWith does its core work offline. Related sessions on the Mac matches offline too, once its matching model is on your Mac: that is a one-time download under Settings, Pipeline, AI Models. Only the optional AI features need a connection, and only when you turn them on."
+          "a": "No. Recording, transcription, organising your daily document, and searching its text all happen on your Mac. SpeakWith does its core work offline. Related sessions and Chat on the Mac find your earlier sessions offline too, once the matching model is on your Mac: that is a one-time download under Settings, Pipeline, AI Models. Writing a Chat answer is one of the optional AI features. Only the optional AI features need a connection, and only when you turn them on."
         },
         {
           "q": "Can the optional AI features run locally?",
-          "a": "On the Mac, yes. Related sessions always matches locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. Session titles stay local when you choose Ollama under Settings, Session AI, and so does the short summary above the Related list when you choose On this Mac under Settings, Related. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, and the Related summary instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network."
+          "a": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. Session titles stay local when you choose Ollama under Settings, Session AI, and so do the short summary above the Related list and a Chat answer when you choose On this Mac under Settings, Related. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network."
         },
         {
           "q": "Where are my recordings and documents stored?",
@@ -606,8 +639,8 @@
           "subtitle": "Transcribe files you already have, with timed SRT and plain text"
         },
         "relatedSessions": {
-          "feature": "Related sessions",
-          "subtitle": "Earlier sessions on the same subject, matched on your Mac"
+          "feature": "Related sessions and Chat",
+          "subtitle": "Earlier sessions on the same subject, and questions asked of them, matched on your Mac"
         },
         "translate": {
           "feature": "Translate a take",
@@ -925,9 +958,9 @@
       "intro": "Short explanations of what SpeakWith shows you on screen. Each guide covers one part of the app and stays close to what you see.",
       "cards": [
         {
-          "title": "Reading the recorder badge",
-          "body": "The two lines at the left of the record bar show the build you are running and a tally of your dictation: your correction rate, your special terms, and your speaking pace.",
-          "path": "guides/recorder-badge",
+          "title": "Draft by voice, arrange afterwards",
+          "body": "Talk in whatever order the ideas come. Then drag the recordings into the order the document needs, nested where they belong, and keep the result as plain markdown.",
+          "path": "guides/outline",
           "cta": "Read the guide"
         },
         {
@@ -937,21 +970,15 @@
           "cta": "Read the guide"
         },
         {
+          "title": "Reading the recorder badge",
+          "body": "The two lines at the left of the record bar show the build you are running and a tally of your dictation: your correction rate, your special terms, and your speaking pace.",
+          "path": "guides/recorder-badge",
+          "cta": "Read the guide"
+        },
+        {
           "title": "The floating status monitor",
           "body": "The small pill that stays on top while you dictate: your mode in a color and a word, an optional waveform showing the mic is still hearing you, and no menu bar or Dock to keep on screen.",
           "path": "guides/status-monitor",
-          "cta": "Read the guide"
-        },
-        {
-          "title": "Send to agent",
-          "body": "Tick topics in the Outline, pick an agent, project, and model on the Agent tab, then send them as one message to a coding agent on your Mac.",
-          "path": "guides/send-to-agent",
-          "cta": "Read the guide"
-        },
-        {
-          "title": "Draft by voice, arrange afterwards",
-          "body": "Talk in whatever order the ideas come. Then drag the recordings into the order the document needs, nested where they belong, and keep the result as plain markdown.",
-          "path": "guides/outline",
           "cta": "Read the guide"
         },
         {
@@ -961,16 +988,16 @@
           "cta": "Read the guide"
         },
         {
+          "title": "Ask your own sessions a question",
+          "body": "Chat answers from what you dictated, in one project or across a union of projects. Under every answer it lists the sessions it used, and a click opens that day.",
+          "path": "guides/chat",
+          "cta": "Read the guide"
+        },
+        {
           "title": "Practise a language aloud",
           "body": "Dictate in the language you are learning and read the translation under your own words. How the input and output languages pair up, and what the feature cannot do yet.",
           "path": "guides/language-learning",
           "cta": "Read the guide"
-        },
-        {
-          "title": "Project and model lists",
-          "body": "For people who write programs: how a program on your Mac fills the Project and Model menus on the Agent tab.",
-          "path": "technical/agent-lists",
-          "cta": "Read the page"
         },
         {
           "title": "Viewing your AI usage",
@@ -979,10 +1006,22 @@
           "cta": "Read the guide"
         },
         {
+          "title": "Send to agent",
+          "body": "Tick topics in the Outline, pick an agent, project, and model on the Agent tab, then send them as one message to a coding agent on your Mac.",
+          "path": "guides/send-to-agent",
+          "cta": "Read the guide"
+        },
+        {
           "title": "Set up Ollama on your Mac",
           "body": "Install the local app, pull a chat model, and type that same tag into Settings, Session AI. SpeakWith does not list the models on your machine for you.",
           "path": "guides/ollama-setup",
           "cta": "Read the guide"
+        },
+        {
+          "title": "Project and model lists",
+          "body": "For people who write programs: how a program on your Mac fills the Project and Model menus on the Agent tab.",
+          "path": "technical/agent-lists",
+          "cta": "Read the page"
         }
       ]
     },
@@ -2007,6 +2046,78 @@
           "label": "See also: privacy, what is sent when you choose a hosted model instead."
         }
       ]
+    },
+    "chat": {
+      "eyebrow": "Guides",
+      "heading": "Ask your own sessions a question",
+      "intro": "The Chat tab in the AI sidebar answers a question from what you have dictated. It looks through the sessions of the project you are in, or of several projects at once, writes a short answer, and lists the sessions that answer came from. The words it works with are yours, and every answer shows where they were said.",
+      "figures": [
+        {
+          "figureDark": "assets/guides/chat-ask.png?v=20261222c",
+          "figureLight": "assets/guides/chat-ask.png?v=20261222c",
+          "figureAlt": "The Chat tab of SpeakWith for Mac. A caption reads Union: Autumn launch over three colored project squares. The question asks what the workshop should promise and whether the study backs that up. The answer says the workshop promises a draft and that the study points the same way. Under it are three source rows, each with a project square, a project name, a day, and a session heading with its time: Workshop on 10 December at 08:10, Onboarding Study on 14 December at 14:05, and Newsletter on 12 December at 20:15. A field at the bottom reads Ask this union.",
+          "figureWidth": 700,
+          "figureHeight": 1194,
+          "label": "Figure 1. Ask.",
+          "text": "One question across a union of three projects. The answer is followed by the three sessions it used, one from each project."
+        },
+        {
+          "figureDark": "assets/guides/chat-followup.png?v=20261222c",
+          "figureLight": "assets/guides/chat-followup.png?v=20261222c",
+          "figureAlt": "The same Chat tab after a second question. The first answer and its three source rows have moved up. The new question asks how many seats there are and what they cost. The answer gives twenty-four seats and two prices, and one source row sits under it: Workshop on 10 December, the session headed Pricing the seats at 08:40.",
+          "figureWidth": 700,
+          "figureHeight": 1532,
+          "label": "Figure 2. Follow up.",
+          "text": "A second question in the same thread. This answer came from a single session, so it carries a single row."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Ask one project or a union",
+          "paragraphs": [
+            {
+              "text": "The caption at the top of the tab names what a question will search. In a single project it is that project, and the field reads Ask this project. In a union, a named group of projects, it is all of them together: the figures show Union: Autumn launch with the colored squares of its three projects, and the field reads Ask this union."
+            },
+            {
+              "text": "A thread stays open, so a second question can lean on the first. Figure 2 asks about seats and price without naming the workshop again. Clear starts a new thread."
+            }
+          ]
+        },
+        {
+          "heading": "The sessions under each answer",
+          "paragraphs": [
+            {
+              "text": "Every answer ends with the sessions it was written from. Each row carries the day and the session's heading with its time, so you can see when you said it. In a union the row also shows the project's colored square and name, because the sources can come from different projects. Figure 1 draws on one session from each of three."
+            },
+            {
+              "text": "Click a row and SpeakWith opens the day it came from. The answer is a summary. The row takes you back to your own words, which is where to check it."
+            }
+          ]
+        },
+        {
+          "heading": "What Chat reads",
+          "paragraphs": [
+            {
+              "text": "Chat searches your dictated sessions. A day document is plain markdown, and each recording in it is a section that starts with its own time marker. Those sections are what Chat can find and cite."
+            },
+            {
+              "text": "Text that sits above the first recording of a day, such as notes you pasted in before you started talking, belongs to no session and is left out. Text you type or paste inside a session is part of that session, and Chat reads it along with the words you spoke there."
+            }
+          ]
+        },
+        {
+          "heading": "When nothing matches",
+          "paragraphs": [
+            {
+              "text": "If none of your sessions is close enough to the question, Chat says so and gives no answer. It does not fill the gap with a guess. Chat finds sessions through the same index as Related sessions, so that feature has to be switched on."
+            }
+          ]
+        }
+      ],
+      "seeAlso": {
+        "label": "See also: Draft by voice, arrange afterwards, how recordings become the sections Chat reads.",
+        "path": "guides/outline"
+      }
     }
   },
   "technical": {
@@ -2121,7 +2232,7 @@
   "privacy": {
     "heading": "Privacy Policy",
     "meta": "Last updated: December 2026",
-    "intro": "SpeakWith is built around a simple principle: your words are yours. This policy explains what SpeakWith does and does not do with the recordings, transcripts, and documents you create. November 2026 changes: a new section describes the AI service included with a monthly membership, which sends transcript text to IKI Systems and then to OpenAI. That section now says IKI Systems never reads the text the included service carries, and that training is disabled on the OpenAI account that receives it. The policy also now covers Related sessions on the Mac, which matches on your device and can send excerpts from earlier days to a language model for a short summary. It now also lists the records the service keeps when a licence key is used on a Mac, says what happens to IP addresses, names the companies involved, and explains how to ask for your records to be deleted. The membership section now states what the service keeps and why, and leaves out the internal layout of those records. The policy also now states the legal grounds we rely on, the rights you have over your records, and that the records are handled in the United States. It now also describes the record the service keeps when you press Community in the app.",
+    "intro": "SpeakWith is built around a simple principle: your words are yours. This policy explains what SpeakWith does and does not do with the recordings, transcripts, and documents you create. November 2026 changes: a new section describes the AI service included with a monthly membership, which sends transcript text to IKI Systems and then to OpenAI. That section now says IKI Systems never reads the text the included service carries, and that training is disabled on the OpenAI account that receives it. The policy also now covers Related sessions on the Mac, which matches on your device and can send excerpts from earlier days to a language model for a short summary. It now also lists the records the service keeps when a licence key is used on a Mac, says what happens to IP addresses, names the companies involved, and explains how to ask for your records to be deleted. The membership section now states what the service keeps and why, and leaves out the internal layout of those records. The policy also now states the legal grounds we rely on, the rights you have over your records, and that the records are handled in the United States. It now also describes the record the service keeps when you press Community in the app. December 2026 changes: the policy now covers Chat on the Mac, which finds sessions on your device and sends your question, with passages from earlier days, to a language model for an answer.",
     "sections": [
       {
         "heading": "Your recordings are processed on your device",
@@ -2131,11 +2242,11 @@
             "isHtml": false
           },
           {
-            "text": "On the Mac, Related sessions is processed on your device too. When you turn it on, SpeakWith builds an index of your day documents and, while you dictate, compares what you have just said with that index to list earlier sessions on the same subject. The model that does the comparing is downloaded once and then runs on your Mac, and the index is a file on your Mac. Neither your words nor the index is sent anywhere for matching. Related sessions is off until you turn it on in Settings, and it is not part of the iPhone and iPad app.",
+            "text": "On the Mac, Related sessions is processed on your device too. When you turn it on, SpeakWith builds an index of your day documents and, while you dictate, compares what you have just said with that index to list earlier sessions on the same subject. The model that does the comparing is downloaded once and then runs on your Mac, and the index is a file on your Mac. Neither your words nor the index is sent anywhere for matching. Chat, also on the Mac, finds the sessions for a question through that same index, on your device. Related sessions is off until you turn it on in Settings, and it is not part of the iPhone and iPad app.",
             "isHtml": false
           },
           {
-            "text": "Three optional features can send transcript text, never audio, to a language model: generating a session title, polishing a take, and, on the Mac, writing the short summary above the Related list. Titles and polish are off until you turn them on, and the summary comes with Related sessions, which is also off until you turn it on. All three can run through the AI service included with a monthly membership, described in the next section, or through your own OpenAI API key. On the Mac they can also use a local Ollama model, so nothing leaves your machine when you choose Ollama. On iPhone and iPad, session titles and polish use the AI service included with SpeakWith Pro. An OpenAI API key you provide is an alternative. Without Pro and without a key, nothing leaves the device.",
+            "text": "Four optional features can send transcript text, never audio, to a language model: generating a session title, polishing a take, and, on the Mac, writing the short summary above the Related list and answering a question in Chat. Titles and polish are off until you turn them on, and the summary comes with Related sessions, which is also off until you turn it on. Chat sends text only when you ask it a question. All four can run through the AI service included with a monthly membership, described in the next section, or through your own OpenAI API key. On the Mac they can also use a local Ollama model, so nothing leaves your machine when you choose Ollama. On iPhone and iPad, session titles and polish use the AI service included with SpeakWith Pro. An OpenAI API key you provide is an alternative. Without Pro and without a key, nothing leaves the device.",
             "isHtml": false
           },
           {
@@ -2148,7 +2259,7 @@
         "heading": "The AI service included with a monthly membership",
         "paragraphs": [
           {
-            "text": "A monthly membership includes an AI service for session titles, polish, and, on the Mac, the Related summary, so you do not need to supply your own API key. When you use it, SpeakWith sends the transcript text for that step to a service run by IKI Systems, which forwards it to OpenAI to produce the title, the polished text, or the summary. Audio never leaves your device, and transcription still happens locally. If you turn on automatic polish, text is sent each time a take settles, not only when you press a button.",
+            "text": "A monthly membership includes an AI service for session titles, polish, and, on the Mac, the Related summary and Chat answers, so you do not need to supply your own API key. When you use it, SpeakWith sends the transcript text for that step to a service run by IKI Systems, which forwards it to OpenAI to produce the title, the polished text, the summary, or the answer. Audio never leaves your device, and transcription still happens locally. If you turn on automatic polish, text is sent each time a take settles, not only when you press a button.",
             "isHtml": false
           },
           {
@@ -2169,6 +2280,10 @@
           },
           {
             "text": "The Related summary on the Mac sends more than the take in front of you. To write it, SpeakWith sends the lines you have just dictated together with, for each earlier session in the list, its date, its title, and an excerpt of its text clipped to 320 characters. Those excerpts come from earlier day documents, so text you dictated on other days is included. The summary is requested automatically once the list has stayed unchanged for a short wait that you can set, and each request counts against the same monthly allowance as titles and polish. It follows the same three paths as the other features. Choose On this Mac under Settings, Related, and a local Ollama model writes it with nothing leaving your Mac. With an OpenAI API key you provide, the text goes straight to OpenAI. With the included service, it passes through us in transit only. With no membership, no key, and no local model chosen, no summary is written and nothing is sent. The Mac App Store build does not write a summary at all.",
+            "isHtml": false
+          },
+          {
+            "text": "A Chat answer on the Mac also draws on earlier days. When you ask a question, SpeakWith finds the passages on your Mac and then sends the question, up to three earlier questions and answers from the same thread, and up to twelve passages from your day documents, each with its date and its title. A passage is at most 1,500 characters, and it can be text SpeakWith read from a screenshot in that day. Nothing is sent until you send a question, and nothing is sent when no passage is found. Chat uses the model chosen for the Related summary and follows the same three paths: a local Ollama model with nothing leaving your Mac, an OpenAI API key you provide, or the included service, where each answer counts against the monthly allowance.",
             "isHtml": false
           },
           {
@@ -2325,7 +2440,7 @@
         "heading": "The included AI service",
         "paragraphs": [
           {
-            "text": "A monthly membership includes access to an AI service for session titles, polish, and, on the Mac, the Related summary. Using it is optional. The service sends the transcript text for that step to IKI Systems and then to OpenAI, as described in the Privacy Policy. A one-time purchase and the free trial do not include it.",
+            "text": "A monthly membership includes access to an AI service for session titles, polish, and, on the Mac, the Related summary and Chat answers. Using it is optional. The service sends the transcript text for that step to IKI Systems and then to OpenAI, as described in the Privacy Policy. A one-time purchase and the free trial do not include it.",
             "isHtml": false
           },
           {
@@ -2333,7 +2448,7 @@
             "isHtml": false
           },
           {
-            "text": "Titles, polished text, and Related summaries are produced by an automated language model. They are suggestions, not a certified record, and the accuracy disclaimer above applies to them. Review what the service returns before you rely on it.",
+            "text": "Titles, polished text, Related summaries, and Chat answers are produced by an automated language model. They are suggestions, not a certified record, and the accuracy disclaimer above applies to them. Review what the service returns before you rely on it.",
             "isHtml": false
           },
           {

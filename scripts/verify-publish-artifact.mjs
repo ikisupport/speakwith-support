@@ -98,6 +98,12 @@ function disabledLocalePrefixes() {
     .filter(Boolean);
 }
 
+/** Paths of routes flagged `enabled: false` in locales.json: drafts that must not publish. */
+function draftRoutePaths() {
+  const matrix = JSON.parse(readFileSync(resolve(ROOT, 'src/app/content/locales.json'), 'utf8'));
+  return matrix.routes.filter(r => r.enabled === false).map(r => r.path);
+}
+
 if (!existsSync(siteDir)) {
   fail(`site folder not found: ${siteDir}`);
 }
@@ -139,6 +145,15 @@ for (const path of files) {
   }
 }
 
+// A draft route (locales.json `enabled: false`) switched on locally through
+// SPEAKWITH_ROUTES prerenders like any other page. This is the gate that keeps
+// such a build from being published by accident.
+for (const draft of draftRoutePaths()) {
+  if (existsSync(join(siteDir, draft, 'index.html'))) {
+    errors.push(`draft route is in the artifact: /${draft}/ (build without SPEAKWITH_ROUTES)`);
+  }
+}
+
 const sitemapPath = join(siteDir, 'sitemap.xml');
 if (existsSync(sitemapPath)) {
   const sitemap = readFileSync(sitemapPath, 'utf8');
@@ -146,6 +161,11 @@ if (existsSync(sitemapPath)) {
     const pattern = new RegExp(`/${prefix}/`);
     if (pattern.test(sitemap)) {
       errors.push(`sitemap lists disabled locale prefix /${prefix}/`);
+    }
+  }
+  for (const draft of draftRoutePaths()) {
+    if (sitemap.includes(`/${draft}/`)) {
+      errors.push(`sitemap lists draft route /${draft}/`);
     }
   }
 }

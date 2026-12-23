@@ -39,6 +39,7 @@ declare module 'react' {
       'app-send-to-agent-guide': Host;
       'app-ollama-setup-guide': Host;
       'app-outline-guide': Host;
+      'app-chat-guide': Host;
       'app-context-aware-insertion-guide': Host;
       'app-agent-lists': Host;
       'app-privacy': Host;
