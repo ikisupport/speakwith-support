@@ -21,6 +21,7 @@
     { "path": "guides/ai-usage", "seoKey": "guidesAiUsage", "localized": true, "priority": "0.5" },
     { "path": "guides/ollama-setup", "seoKey": "guidesOllamaSetup", "localized": true, "priority": "0.5" },
     { "path": "guides/chat", "seoKey": "guidesChat", "localized": true, "priority": "0.5" },
+    { "path": "guides/story", "seoKey": "guidesStory", "localized": true, "priority": "0.5" },
     { "path": "technical/agent-lists", "seoKey": "technicalAgentLists", "localized": true, "priority": "0.4" },
     { "path": "privacy", "seoKey": "privacy", "localized": false, "priority": "0.3" },
     { "path": "terms", "seoKey": "terms", "localized": false, "priority": "0.3" },

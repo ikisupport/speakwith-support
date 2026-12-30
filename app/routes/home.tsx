@@ -12,6 +12,7 @@ import { useLocaleApi } from '../lib/locale';
 import { signal } from '../lib/telemetry';
 import { withGumroadUtm } from '../lib/gumroad-utm';
 import { cx } from '../lib/cx';
+import { onDeviceLive } from '../lib/release-flags';
 import { ROUTE_DEFS } from '../../src/content/copy';
 import { FlowLoop } from '../components/FlowLoop';
 import { SoundLoop } from '../components/SoundLoop';
@@ -55,7 +56,7 @@ export default function Home() {
       <p className={css.heroshot__lead}>{copy.home.moments.heroCaption}</p>
       <div className={css.heroshot__plan}>
         <p className="eyebrow eyebrow--accent">{copy.home.moments.heroPointsHeading}</p>
-        <p className={css['heroshot__plan-lead']}>{copy.home.moments.heroPointsLead}</p>
+        <p className={css['heroshot__plan-lead']}>{onDeviceLive ? copy.home.moments.heroPointsLeadOneSwitch : copy.home.moments.heroPointsLead}</p>
         <ul className={css.heroshot__points}>
           {copy.home.moments.heroPoints.map((point) => (
             <li key={point.label} className={css.heroshot__point}>
@@ -199,7 +200,7 @@ export default function Home() {
               <p className="eyebrow eyebrow--accent">{copy.home.typeIntoApp.eyebrow}</p>
               <h2 className={css.heroshot__title}>{copy.home.typeIntoApp.heading}</h2>
               <p className={css.typedemo__lead}>{copy.home.typeIntoApp.lead}</p>
-              {/* The same player as the hero, so the same behaviour: a short silent
+              {/* The same player as the hero, so the same behaviour: a silent
                   loop on arrival, and one button that plays the full take from the top
                   with sound and leaves it looping (components/SoundLoop). */}
               <SoundLoop
@@ -259,6 +260,43 @@ export default function Home() {
                 </figure>
                 <p className={css.chatband__more}>
                   <Link to={locale.path(copy.home.chat.morePath)}>{copy.home.chat.moreLabel}</Link>
+                </p>
+              </div>
+            </section>
+          )}
+
+          {/* On device: the toolbar switch that moves Session AI between the cloud
+              and a model on this Mac. After Chat, because a Chat answer is one of
+              the things it moves. Gated on the app release: see `onDeviceLive`. */}
+          {onDeviceLive && (
+            <section id={copy.home.onDevice.id} className={css.typedemo}>
+              <div className={cx('container', 'home-band', css.chatband, css['chatband--diagram'])}>
+                <div className={css.chatband__head}>
+                  <p className="eyebrow eyebrow--accent">{copy.home.onDevice.eyebrow}</p>
+                  <h2 className={css.chatband__title}>{copy.home.onDevice.heading}</h2>
+                  <p className={css.chatband__lead}>{copy.home.onDevice.lead}</p>
+                  <ul className={css.chatband__points}>
+                    {copy.home.onDevice.points.map((point) => (
+                      <li key={point.title} className={css.chatband__point}>
+                        <h3 className={css['chatband__point-title']}>{point.title}</h3>
+                        <p className={css['chatband__point-body']}>{point.body}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <figure className={css.chatshot}>
+                  <img
+                    className={css.chatshot__image}
+                    src={asset(siteIsLight ? copy.home.onDevice.figureLight : copy.home.onDevice.figureDark)}
+                    alt={copy.home.onDevice.figureAlt}
+                    width={copy.home.onDevice.figureWidth}
+                    height={copy.home.onDevice.figureHeight}
+                    loading="lazy"
+                    decoding="async" />
+                  <figcaption className={css.chatshot__caption}>{copy.home.onDevice.caption}</figcaption>
+                </figure>
+                <p className={css.chatband__more}>
+                  <Link to={locale.path(copy.home.onDevice.morePath)}>{copy.home.onDevice.moreLabel}</Link>
                 </p>
               </div>
             </section>
@@ -379,7 +417,7 @@ export default function Home() {
                     {item.isHtml ? (<>
                       <p className={css.moat__copy} dangerouslySetInnerHTML={{ __html: item.body }}></p>
                     </>) : (<>
-                      <p className={css.moat__copy}>{item.body}</p>
+                      <p className={css.moat__copy}>{onDeviceLive && 'bodyOneSwitch' in item ? item.bodyOneSwitch : item.body}</p>
                     </>)}
                   </div>
                 </Fragment>
@@ -482,7 +520,7 @@ export default function Home() {
       <Fragment key={item.q}>
                 <details>
                   <summary>{item.q}</summary>
-                  <p>{item.a}</p>
+                  <p>{onDeviceLive && 'aOneSwitch' in item ? item.aOneSwitch : item.a}</p>
                   {item.morePath && (<>
                     <p><Link to={locale.path(item.morePath)}>{item.moreLabel}</Link></p>
                   </>)}

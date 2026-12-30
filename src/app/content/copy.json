@@ -81,7 +81,7 @@
     },
     "guidesSendToAgent": {
       "title": "Send to agent | SpeakWith",
-      "description": "Where your checked Outline topics go when you press Send to agent: the Agent tab, from Destination through Send to agent, plus the Agent program, Arguments, and Project folder rows in Settings under Agent."
+      "description": "Where your checked Outline topics go when you press Send to agent: the Agent tab, from Destination through Send to agent, plus the optional rows in Settings under Agent for a program the Agent menu does not list."
     },
     "guidesOutline": {
       "title": "Draft by voice, arrange afterwards | SpeakWith",
@@ -97,7 +97,7 @@
     },
     "guidesAiUsage": {
       "title": "Viewing your AI usage | SpeakWith",
-      "description": "How to read AI Usage on Mac and iPhone: the percentage covers every device, the counts and bars are this Mac, and the diagram uses example figures."
+      "description": "How to read AI Usage on Mac and iPhone: the percentage covers every device, the counts and bars are what your own devices itemised, and the diagram uses example figures."
     },
     "guidesOllamaSetup": {
       "title": "Set up Ollama on your Mac | SpeakWith",
@@ -106,6 +106,10 @@
     "guidesChat": {
       "title": "Ask your own sessions a question | SpeakWith",
       "description": "Chat answers a question from what you dictated, in one project or across a union of projects, and lists the sessions it used under every answer. What it reads, and what it leaves out."
+    },
+    "guidesStory": {
+      "title": "The six parts of a spoken story | SpeakWith",
+      "description": "Six parts a listener can find in a story told aloud, with one question for each. How Story mode on the Mac shows which ones you have told so far, and what it sends."
     },
     "technicalAgentLists": {
       "title": "Project and model lists | SpeakWith",
@@ -149,8 +153,8 @@
       "heroImageDark": "canonical_screenshots/hero.png?v=20261113a",
       "heroImageLight": "canonical_screenshots/hero-light.png?v=20261113a",
       "videoSrc": "assets/demo/hero-speech.mp4?v=20261123c",
-      "loopSrc": "assets/demo/hero-speech-loop.mp4?v=20261123c",
-      "loopWebmSrc": "assets/demo/hero-speech-loop.webm?v=20261123c",
+      "loopSrc": "assets/demo/hero-speech-loop.mp4?v=20261226b",
+      "loopWebmSrc": "assets/demo/hero-speech-loop.webm?v=20261226b",
       "posterSrc": "canonical_screenshots/hero.png?v=20261113a",
       "soundLabel": "Play with sound",
       "soundOffLabel": "Play without sound",
@@ -159,6 +163,7 @@
       "heroCaption": "A workshop invitation, talked through in SpeakWith. Each line appears as it is spoken, Related sessions lists earlier takes on the same subject, and Polish tidies the result and shows what it touched.",
       "heroPointsHeading": "Included with a monthly membership",
       "heroPointsLead": "The AI service is built in and ready to use. If you would rather, connect your own OpenAI API key, or run a local Ollama model on your Mac.",
+      "heroPointsLeadOneSwitch": "The AI service is built in and ready to use. If you would rather, connect your own OpenAI API key, or run a local Ollama model on your Mac. On the Mac, one button in the toolbar moves all of Session AI between the cloud and that local model.",
       "heroPoints": [
         {
           "label": "Session titles",
@@ -223,8 +228,8 @@
       "lead": "On the direct Mac build, turn on the recorder switch or a hotkey. SpeakWith types finished phrases into whichever app has focus.",
       "videoSrc": "assets/demo/type-into-app.mp4?v=20260726d",
       "posterSrc": "assets/demo/type-into-app-poster.jpg?v=20260726d",
-      "loopSrc": "assets/demo/type-into-app-loop.mp4?v=20261121a",
-      "loopWebmSrc": "assets/demo/type-into-app-loop.webm?v=20261121a",
+      "loopSrc": "assets/demo/type-into-app-loop.mp4?v=20261226a",
+      "loopWebmSrc": "assets/demo/type-into-app-loop.webm?v=20261226a",
       "soundLabel": "Play with sound",
       "soundOffLabel": "Play without sound",
       "caption": "A real take: SpeakWith typing into Messages as each utterance settles.",
@@ -321,6 +326,7 @@
         {
           "label": "Local",
           "body": "Your recordings never leave your Mac. Neither does matching: Related sessions and Chat find your earlier sessions using a model and an index that both live on your Mac. Optional session titles, polish, the short summary above the Related list, and a Chat answer send transcript text, never audio. The first three do so only when you switch them on, and Chat only when you ask a question. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
+          "bodyOneSwitch": "Your recordings never leave your Mac. Neither does matching: Related sessions and Chat find your earlier sessions using a model and an index that both live on your Mac. Optional session titles, polish, the short summary above the Related list, and a Chat answer send transcript text, never audio. The first three do so only when you switch them on, and Chat only when you ask a question. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On the Mac, one button in the toolbar moves all of it between the cloud and Ollama on your Mac. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
           "isHtml": false
         },
         {
@@ -375,6 +381,34 @@
       "caption": "One question put to a union of three projects: Workshop, Onboarding Study, and Newsletter. Under the answer sit the three sessions it used, one from each.",
       "moreLabel": "How Chat works",
       "morePath": "guides/chat"
+    },
+    "onDevice": {
+      "id": "on-device",
+      "eyebrow": "Privacy",
+      "heading": "One switch, and the AI is on device.",
+      "lead": "In SpeakWith for Mac, Session AI can run in the cloud or on your Mac. A button in the toolbar moves all of it at once: titles, polish, feedback, the Related summary, and Chat answers. On device, that text goes to a model running on your Mac and nowhere else. Press again to go back.",
+      "points": [
+        {
+          "title": "You can see which side you are on",
+          "body": "A green house in the toolbar means on device. A cloud means the cloud service."
+        },
+        {
+          "title": "Your recordings were never in question",
+          "body": "Audio and transcription stay on your Mac in either position. The switch decides where the optional AI reads your text."
+        },
+        {
+          "title": "It runs on Ollama",
+          "body": "On device needs Ollama on your Mac, with a model pulled. Set that up once. After that the switch is one press."
+        }
+      ],
+      "figureDark": "assets/guides/on-device-switch.svg?v=20261227a",
+      "figureLight": "assets/guides/on-device-switch-light.svg?v=20261227a",
+      "figureWidth": 720,
+      "figureHeight": 800,
+      "figureAlt": "A diagram in two halves. On the left, under the word Cloud, the toolbar button shows a cloud with two sparkles, and an arrow carries your text out of the Mac to the cloud service. On the right, under the words On device, the same button shows a green house, and the arrow ends at a local model inside the Mac. A two-way arrow between the buttons reads one press. Underneath, a list of what moves together: titles, polish, feedback, Related summary, Chat answers.",
+      "caption": "A drawing of where the text goes. The two marks are the ones the toolbar button shows in the app.",
+      "moreLabel": "Set up Ollama",
+      "morePath": "guides/ollama-setup"
     },
     "inclusive": {
       "eyebrow": "For the AI-skeptical, too",
@@ -492,7 +526,8 @@
         },
         {
           "q": "Can the optional AI features run locally?",
-          "a": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. Session titles stay local when you choose Ollama under Settings, Session AI, and so do the short summary above the Related list and a Chat answer when you choose On this Mac under Settings, Related. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network."
+          "a": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. Session titles stay local when you choose Ollama under Settings, Session AI, and so do the short summary above the Related list and a Chat answer when you choose On this Mac under Settings, Related. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network.",
+          "aOneSwitch": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. For the rest, one button in the toolbar moves all of Session AI at once: titles, polish, feedback, the short summary above the Related list, and Chat answers. On device, they run in Ollama on your Mac, which needs Ollama installed and a model pulled. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network."
         },
         {
           "q": "Where are my recordings and documents stored?",
@@ -994,6 +1029,12 @@
           "cta": "Read the guide"
         },
         {
+          "title": "The six parts of a spoken story",
+          "body": "What a listener can find in a story told aloud, and why a description is not one yet. Story mode shows which parts you have told so far.",
+          "path": "guides/story",
+          "cta": "Read the guide"
+        },
+        {
           "title": "Practise a language aloud",
           "body": "Dictate in the language you are learning and read the translation under your own words. How the input and output languages pair up, and what the feature cannot do yet.",
           "path": "guides/language-learning",
@@ -1001,7 +1042,7 @@
         },
         {
           "title": "Viewing your AI usage",
-          "body": "The AI Usage window shows a percentage for the whole membership, and the counts and daily bars for this Mac. The figures in the guide are an example.",
+          "body": "The AI Usage window shows a percentage for the whole membership, and the counts and daily bars your own devices itemised. The figures in the guide are an example.",
           "path": "guides/ai-usage",
           "cta": "Read the guide"
         },
@@ -1286,7 +1327,7 @@
           "heading": "Before you start",
           "paragraphs": [
             {
-              "text": "You need one coding agent installed on this Mac, such as Claude Code, Cursor, Codex, or Gemini. If you use a session manager that publishes its projects to SpeakWith, have it running. That is all. If the agent you want is not one SpeakWith finds on its own, see Point SpeakWith at a program of your own, near the end of this page."
+              "text": "You need one coding agent installed on this Mac, such as Claude Code, Cursor, Codex, or Gemini. If you use a session manager that publishes its projects to SpeakWith, have it running. That is all. When the Agent menu already lists the agent you will send to, Settings needs nothing from you. If that agent is missing from the menu, see Point SpeakWith at a program of your own, near the end of this page."
             }
           ],
           "steps": []
@@ -1463,10 +1504,16 @@
           "heading": "Point SpeakWith at a program of your own",
           "paragraphs": [
             {
-              "text": "Skip this section when Claude Code is already in the Agent menu. When the agent that should write the chapter is missing from that menu, Settings, under Agent, holds the three rows for a program of your own: Agent program, Arguments, and Project folder. How such a program fills the Project menu and the Model menu is on its own page."
+              "text": "Skip this section when the Agent menu already lists the agent you will send to. That is the usual case. The menu shows your session manager when one is running, and Claude Code, Cursor, Codex, or Gemini when SpeakWith finds them on this Mac. None of those rows come from Settings, so the rows in Settings under Agent can stay empty, and that is normal."
+            },
+            {
+              "text": "When the agent you want is missing from the menu, open Settings and choose Agent. Set Agent program to the program, and Project folder to the folder it should work in. Both are required. Fill Arguments only if the program needs them, because Arguments on its own does nothing. With both set, the program appears in the Agent menu under its file name."
+            },
+            {
+              "text": "Send to agent uses the Agent and the Project you chose in Destination. The program and folder in Settings are the fallback, used when Destination has nowhere to send. A program can also publish its own folders and models to SpeakWith. That setup is for whoever writes such a program, and it is on its own page."
             }
           ],
-          "linkLabel": "Read how a program fills the Project and Model lists.",
+          "linkLabel": "Read how a program publishes its folders and models.",
           "linkPath": "technical/agent-lists",
           "steps": []
         },
@@ -1726,10 +1773,10 @@
     "aiUsage": {
       "eyebrow": "Guides",
       "heading": "Viewing your AI usage",
-      "intro": "AI Usage is the window that shows how much of the included AI a monthly membership has used, and what this Mac spent it on. The figures in the diagram were invented for this guide. On the Mac, open the app menu and choose AI Usage…. On iPhone and iPad that reading sits under Settings, Session AI. You can also press and hold the meter row on the live panel.",
-      "diagramDark": "assets/guides/ai-usage-annotated.svg?v=20261220a",
-      "diagramLight": "assets/guides/ai-usage-annotated-light.svg?v=20261220a",
-      "diagramAlt": "Annotated example of the AI Usage window. The chrome reads Example. A gauge shows 38 percent beside the words this month, over the line resets 3 Dec, checked 2 hours ago. A box lists 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests, plus 17 calls on your own key, and a note that the counts are this Mac's. A bar chart for 4 to 13 November has an axis in percent and a grey earlier column, with By feature selected beside By model, and a legend for Polish, Regenerate, Titles, Related sessions, Related feedback, and Feedback. A footnote explains the grey column, and a closing box is headed Included with every membership. Eight callouts name the period, the all-device gauge, the counts, this Mac, the feature or model switch, the grey column that adds up to the bar with the days, the colour families, and the note every membership carries.",
+      "intro": "AI Usage is the window that shows how much of the included AI a monthly membership has used, and what your devices spent it on. The figures in the diagram were invented for this guide. On the Mac, open the app menu and choose AI Usage…. On iPhone and iPad that reading sits under Settings, Session AI. You can also press and hold the meter row on the live panel.",
+      "diagramDark": "assets/guides/ai-usage-annotated.svg?v=20261227a",
+      "diagramLight": "assets/guides/ai-usage-annotated-light.svg?v=20261227a",
+      "diagramAlt": "Annotated example of the AI Usage window. The chrome reads Example. A gauge shows 42 percent beside the words this month, over the line resets 9 Feb, checked 3 hours ago. A box lists 187 polishes, 126 related-sessions passes, 84 titles, 58 related-feedback passes, 41 chat answers, 23 translations, 23 translation clean-ups, and 11 regenerates, with a note that they were counted on this Mac and your iPhone or iPad. A bar chart for 9 to 20 January has an axis in percent and one stacked column for each day, with By feature selected beside By model, and a legend for Chat, Polish, Regenerate, Related feedback, Related sessions, Titles, Translate, and Translate (clean-up). A footnote reads Everything counted for this period is itemised above, and a closing box is headed Included with every membership. Eight callouts name the period, the all-device gauge, the counts, the devices they were counted on, the feature or model switch, the colour families, the columns that add up to the bar, and the note every membership carries.",
       "sections": [
         {
           "heading": "The gauge is every device",
@@ -1749,33 +1796,33 @@
           "heading": "What you did with it",
           "paragraphs": [
             {
-              "text": "Under the gauge, a box names the work the allowance paid for on this Mac. The line counts calls, and in the diagram it reads 214 polishes, 143 related-sessions passes, 96 titles, 61 related-feedback passes, 9 regenerates, and 3 feedback requests. These are counts. The chart below uses the gauge's unit, a share of the allowance."
+              "text": "Under the gauge, a box names the work the allowance paid for. The lines count calls, and in the diagram they read 187 polishes, 126 related-sessions passes, 84 titles, 58 related-feedback passes, 41 chat answers, 23 translations, 23 translation clean-ups, and 11 regenerates. A translation is two calls, the clean-up of what you said and the translation itself, so the two are counted apart. These are counts. The chart below uses the gauge's unit, a share of the allowance."
             },
             {
               "text": "Related work is counted in passes. One pass reads however many earlier sessions were retrieved, so the number says how many times the pass ran. It is not a number of sessions found."
             },
             {
-              "text": "Calls on an OpenAI key you supply are a second line. The plan is not charged for them, and they stay outside the gauge. That line reads 17."
+              "text": "Calls on an OpenAI key you supply get a line of their own under the counts. The plan is not charged for them, and they stay outside the gauge. The example has no such calls, so the diagram has no such line."
             },
             {
-              "text": "The box ends with a scope note: Counted on this Mac, since this feature arrived. The list can therefore be short of what the service has recorded. Calls from the phone sit inside the percentage. They do not appear in this list."
+              "text": "The box ends with a scope note. In the diagram it reads: Counted on this Mac and your iPhone or iPad, since this feature arrived. That is the wording once the other device's record has arrived through iCloud. Until then the note names this Mac alone, and calls from the phone sit inside the percentage without appearing in the list. Either way, the list can be short of what the service has recorded."
             }
           ]
         },
         {
-          "heading": "Each day, on this Mac",
+          "heading": "Each day, on your devices",
           "paragraphs": [
             {
-              "text": "The columns use the same scope as those counts, and the chart says so under its heading: Measured on this Mac. Each column is one day in the period, stacked by the kind of work. By feature colours them Polish, Regenerate, Titles, Related sessions, Related feedback, and Feedback. By model recolours those days by which model answered. That pair is the only picker."
+              "text": "The columns use the same scope as those counts, and the chart says so under its heading: Measured on this Mac and your iPhone or iPad in the diagram, Measured on this Mac before the other device has synced. Each column is one day in the period, stacked by the kind of work. By feature colours them Chat, Polish, Regenerate, Related feedback, Related sessions, Titles, Translate, and Translate (clean-up). By model recolours those days by which model answered. That pair is the only picker."
             },
             {
               "text": "A column's height is a share of the included allowance, and the axis is labelled in percent, the same unit as the gauge. The share follows what the work cost the service to run. A stronger model draws a taller column on the same kind of work."
             },
             {
-              "text": "Colours come in families. Regenerate is a darker blue beside Polish, and Related feedback is a darker green beside Related sessions, because each pair is one kind of work. A thin border in the window's own colour separates the slices. A slice too short to hold a border is drawn without one."
+              "text": "Colours come in families. Regenerate is a darker blue beside Polish, Related feedback is a darker green beside Related sessions, and Translate (clean-up) is a darker orange beside Translate, because each pair is one kind of work. A thin border in the window's own colour separates the slices. A slice too short to hold a border is drawn without one."
             },
             {
-              "text": "The grey column, marked earlier, is the part of the service's figure that this Mac cannot split into a day, a feature, or a model. It is usage from before this view existed, or from another device, and a footnote under the legend says so. The grey column and the dated columns together add up to the percentage on the bar. When this Mac has itemised all of it, there is no grey column, and the footnote reads: Everything counted for this period is itemised above."
+              "text": "In the diagram the dated columns add up to the percentage on the bar, and the footnote under the legend reads: Everything counted for this period is itemised above. Your own window may instead begin with a grey column, marked earlier. That column is the part of the service's figure that your devices have not split into a day, a feature, or a model. It is usage from before this view existed, or from a device that has not synced yet, and the footnote says so in place of the sentence above. The grey column and the dated columns together still add up to the percentage on the bar."
             }
           ]
         },
@@ -1794,7 +1841,7 @@
           "heading": "The names on the chart",
           "paragraphs": [
             {
-              "text": "Feature names are the app's own list: Polish, Regenerate, Translate, Feedback, Titles, Sends, Related sessions, Related feedback, and Other. The figure draws six of them. A real window lists only the kinds of work that have actually run on this Mac."
+              "text": "Feature names are the app's own list: Chat, Feedback, Polish, Regenerate, Related feedback, Related sessions, Sends, Story, Titles, Translate, and Translate (clean-up). The figure draws eight of them. A real window lists only the kinds of work that have actually run, and adds a grey series named your own key when a key you supplied answered. Other appears only if the service reports a kind of work this version of the app has no name for."
             }
           ]
         },
@@ -1805,7 +1852,7 @@
               "text": "On the Mac, the command is AI Usage… in the app menu. Holding the live panel's meter row for half a second opens the same window. On iPhone and iPad, the page is under Settings, then Session AI."
             },
             {
-              "text": "Opened from either device, the percentage stays the membership total, and the counts and bars stay the Mac's itemised record. The callouts keep that split visible."
+              "text": "Opened from either device, the percentage stays the membership total. The counts and bars are what your own devices itemised: the device in your hand, and the other one once its record has come through iCloud. The callouts keep that split visible."
             }
           ]
         },
@@ -1813,7 +1860,7 @@
           "heading": "These figures are an example",
           "paragraphs": [
             {
-              "text": "The gauge at 38 percent, the reset on 3 December, the counts 214, 143, 96, 61, 9, 3, and 17, the days from 4 November through 13 November, and the height of every column, the grey one included, were drawn for this page. They are a sample. They record no real membership, and they state no size for the allowance."
+              "text": "The gauge at 42 percent, the reset on 9 February, the counts 187, 126, 84, 58, 41, 23, 23, and 11, the days from 9 January through 20 January, and the height of every column were drawn for this page. So was the tidy outcome in which every column is dated and nothing is left for a grey one. They are a sample. They record no real membership, and they state no size for the allowance."
             }
           ]
         }
@@ -2006,6 +2053,25 @@
           "steps": []
         },
         {
+          "releaseGate": "onDevice",
+          "heading": "Switch with one press",
+          "paragraphs": [
+            {
+              "text": "Once Ollama is running and a model is pulled, the toolbar has one button for the whole choice. It sits to the left of the Settings gear. A cloud with two sparkles means Session AI is on the cloud service. A green house means it runs in Ollama on this Mac."
+            },
+            {
+              "text": "One press moves titles, polish, feedback, the Related summary, and Chat answers together. Another press moves them back. A half-filled circle means the set is mixed: some of those jobs run on the cloud service and some in Ollama."
+            },
+            {
+              "text": "If SpeakWith has been pointed at an Ollama address that is not this Mac, the button shows an orange warning triangle where the house would be. Text sent to that address leaves this Mac, so the app will not call it on device."
+            }
+          ],
+          "linkLabel": "See the switch on the home page",
+          "linkPath": "",
+          "linkHash": "on-device",
+          "steps": []
+        },
+        {
           "heading": "Two lines you may see in red",
           "paragraphs": [
             {
@@ -2117,6 +2183,62 @@
       "seeAlso": {
         "label": "See also: Draft by voice, arrange afterwards, how recordings become the sections Chat reads.",
         "path": "guides/outline"
+      }
+    },
+    "story": {
+      "eyebrow": "Guides",
+      "heading": "The six parts of a spoken story",
+      "intro": "When you tell somebody what happened, the telling tends to have parts: who was there, what went wrong, how it ended. Story mode in SpeakWith for Mac looks for six of them in what you dictate and shows which ones you have told so far. The poster is about the parts themselves. The notes under it say what the feature does and what it sends.",
+      "diagramDark": "assets/guides/story-guide-annotated.svg?v=20261229a",
+      "diagramLight": "assets/guides/story-guide-annotated-light.svg?v=20261229a",
+      "diagramAlt": "A poster in three figures. Figure 1 shows six blocks in the order a story is usually told, each with one question: What it's about, Who, when, where, What happened, Why it matters, How it ended, and What it means now. A line under the row says that why it matters is rarely one moment and can run through the whole telling. Figure 2 tells the same subject, a spare lamp, two ways. The first describes the lamp, and nothing happens in it, so it is not a story yet. The second tells one stormy night, and four of the six parts are marked in it. An arrow between them reads: Tell one time this happened. Figure 3 is an invented story of seven spoken lines, each marked with the part it plays. A note credits William Labov and Joshua Waletzky for the six parts.",
+      "sections": [
+        {
+          "heading": "What Story mode does",
+          "paragraphs": [
+            {
+              "text": "Open the Story tab in the AI sidebar and turn on Story mode. The same switch is on the Control tab, in a group called Story. When you pause, SpeakWith checks the session and ticks each part it found, with the words of yours that show it."
+            },
+            {
+              "text": "Once the session reads as a story, each part still missing has a question under it, the kind a curious listener would ask. Answer it aloud and the next check can find it. You do not need all six."
+            },
+            {
+              "text": "If nothing has happened yet in what you said, the tab reads: This doesn't read as a story yet. Some parts can be ticked all the same, because a description can say who is involved or why something matters. What it lacks is an event. To get there, tell one time it happened."
+            },
+            {
+              "text": "The ticks are a prompt, not a score. A language model does the reading, so it can miss a part, and two checks of the same words can differ."
+            }
+          ]
+        },
+        {
+          "heading": "What it sends, and when",
+          "paragraphs": [
+            {
+              "text": "Story mode sends text, never audio. Turning it on checks what you have already said in the session. While it is on, it checks again each time you have been quiet for eight seconds. You can change that wait on the Story tab, and 0 turns the automatic check off."
+            },
+            {
+              "text": "A check sends the session from its first line, up to 24,000 characters. It sends no other session and no other day. A session is checked at most 40 times, and one with fewer than three lines or forty words is not sent at all."
+            },
+            {
+              "text": "The text goes to the provider you chose for session titles and polish: the AI service included with a monthly membership, your own OpenAI API key, or a local Ollama model, where nothing leaves your Mac. With the included service, each check counts against the monthly allowance."
+            },
+            {
+              "text": "The switch is off each time the app starts, and a new session turns it off again. While it is off, nothing is sent."
+            }
+          ]
+        },
+        {
+          "heading": "Which builds have it",
+          "paragraphs": [
+            {
+              "text": "Story mode is in the direct download of the Mac app, the free trial included. The Mac App Store build does not have it, and neither does the iPhone and iPad app."
+            }
+          ]
+        }
+      ],
+      "seeAlso": {
+        "label": "See also: privacy, what each optional feature sends.",
+        "path": "privacy"
       }
     }
   },
@@ -2232,7 +2354,7 @@
   "privacy": {
     "heading": "Privacy Policy",
     "meta": "Last updated: December 2026",
-    "intro": "SpeakWith is built around a simple principle: your words are yours. This policy explains what SpeakWith does and does not do with the recordings, transcripts, and documents you create. November 2026 changes: a new section describes the AI service included with a monthly membership, which sends transcript text to IKI Systems and then to OpenAI. That section now says IKI Systems never reads the text the included service carries, and that training is disabled on the OpenAI account that receives it. The policy also now covers Related sessions on the Mac, which matches on your device and can send excerpts from earlier days to a language model for a short summary. It now also lists the records the service keeps when a licence key is used on a Mac, says what happens to IP addresses, names the companies involved, and explains how to ask for your records to be deleted. The membership section now states what the service keeps and why, and leaves out the internal layout of those records. The policy also now states the legal grounds we rely on, the rights you have over your records, and that the records are handled in the United States. It now also describes the record the service keeps when you press Community in the app. December 2026 changes: the policy now covers Chat on the Mac, which finds sessions on your device and sends your question, with passages from earlier days, to a language model for an answer.",
+    "intro": "SpeakWith is built around a simple principle: your words are yours. This policy explains what SpeakWith does and does not do with the recordings, transcripts, and documents you create. November 2026 changes: a new section describes the AI service included with a monthly membership, which sends transcript text to IKI Systems and then to OpenAI. That section now says IKI Systems never reads the text the included service carries, and that training is disabled on the OpenAI account that receives it. The policy also now covers Related sessions on the Mac, which matches on your device and can send excerpts from earlier days to a language model for a short summary. It now also lists the records the service keeps when a licence key is used on a Mac, says what happens to IP addresses, names the companies involved, and explains how to ask for your records to be deleted. The membership section now states what the service keeps and why, and leaves out the internal layout of those records. The policy also now states the legal grounds we rely on, the rights you have over your records, and that the records are handled in the United States. It now also describes the record the service keeps when you press Community in the app. December 2026 changes: the policy now covers Chat on the Mac, which finds sessions on your device and sends your question, with passages from earlier days, to a language model for an answer. It also covers Story mode on the Mac, which sends the session you are dictating to a language model while it is switched on.",
     "sections": [
       {
         "heading": "Your recordings are processed on your device",
@@ -2246,7 +2368,7 @@
             "isHtml": false
           },
           {
-            "text": "Four optional features can send transcript text, never audio, to a language model: generating a session title, polishing a take, and, on the Mac, writing the short summary above the Related list and answering a question in Chat. Titles and polish are off until you turn them on, and the summary comes with Related sessions, which is also off until you turn it on. Chat sends text only when you ask it a question. All four can run through the AI service included with a monthly membership, described in the next section, or through your own OpenAI API key. On the Mac they can also use a local Ollama model, so nothing leaves your machine when you choose Ollama. On iPhone and iPad, session titles and polish use the AI service included with SpeakWith Pro. An OpenAI API key you provide is an alternative. Without Pro and without a key, nothing leaves the device.",
+            "text": "Five optional features can send transcript text, never audio, to a language model: generating a session title, polishing a take, and, on the Mac, writing the short summary above the Related list, answering a question in Chat, and checking a session for the parts of a story. Titles and polish are off until you turn them on, and the summary comes with Related sessions, which is also off until you turn it on. Chat sends text only when you ask it a question. Story mode is off each time the app starts, and a new session turns it off again. While it is on, it sends the session by itself each time you pause. All five can run through the AI service included with a monthly membership, described in the next section, or through your own OpenAI API key. On the Mac they can also use a local Ollama model, so nothing leaves your machine when you choose Ollama. On iPhone and iPad, session titles and polish use the AI service included with SpeakWith Pro. An OpenAI API key you provide is an alternative. Without Pro and without a key, nothing leaves the device.",
             "isHtml": false
           },
           {
@@ -2259,7 +2381,7 @@
         "heading": "The AI service included with a monthly membership",
         "paragraphs": [
           {
-            "text": "A monthly membership includes an AI service for session titles, polish, and, on the Mac, the Related summary and Chat answers, so you do not need to supply your own API key. When you use it, SpeakWith sends the transcript text for that step to a service run by IKI Systems, which forwards it to OpenAI to produce the title, the polished text, the summary, or the answer. Audio never leaves your device, and transcription still happens locally. If you turn on automatic polish, text is sent each time a take settles, not only when you press a button.",
+            "text": "A monthly membership includes an AI service for session titles, polish, and, on the Mac, the Related summary, Chat answers, and Story checks, so you do not need to supply your own API key. When you use it, SpeakWith sends the transcript text for that step to a service run by IKI Systems, which forwards it to OpenAI to produce the title, the polished text, the summary, the answer, or the result of the check. Audio never leaves your device, and transcription still happens locally. If you turn on automatic polish, text is sent each time a take settles, not only when you press a button. The same is true of Story mode while its switch is on.",
             "isHtml": false
           },
           {
@@ -2287,11 +2409,15 @@
             "isHtml": false
           },
           {
+            "text": "Story mode on the Mac sends the session you are in. Turning it on checks what you have already said in that session. While it is on, SpeakWith checks again each time you have been quiet for a while, eight seconds unless you change it. A check sends the lines you have dictated in that session, from the first line, up to 24,000 characters. It does not send other sessions or other days. A session is checked at most 40 times, and a very short one is not sent. What comes back is which parts of a story were found, a short quote from your own words for each, and a question for each part that is missing. The switch is off when the app starts, and a new session turns it off again. Story mode uses the provider chosen for session titles and polish and follows the same three paths: a local Ollama model with nothing leaving your Mac, an OpenAI API key you provide, or the included service, where each check counts against the monthly allowance. The Mac App Store build does not have Story mode.",
+            "isHtml": false
+          },
+          {
             "text": "The allowance is a monthly limit on how much the service will do for one membership, measured by what its calls cost to run. If it runs out, or the service is unavailable, the app offers to use an OpenAI API key you provide instead, and nothing is sent until you choose. A one-time purchase and the 14-day free trial do not include the service; they use your own key or, on the Mac, a local Ollama model.",
             "isHtml": false
           },
           {
-            "text": "The app shows that reading in AI Usage. <a href=\"/guides/ai-usage/\">The guide to viewing your AI usage</a> walks through the window: which figures cover every device, and which ones are this Mac.",
+            "text": "The app shows that reading in AI Usage. <a href=\"/guides/ai-usage/\">The guide to viewing your AI usage</a> walks through the window: which figure is the service's, and which ones your own devices counted.",
             "isHtml": true
           }
         ]

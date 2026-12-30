@@ -9,6 +9,7 @@ import { headFor } from '../head';
 import { asset } from '../lib/asset';
 import { useTheme } from '../lib/theme';
 import { useLocaleApi } from '../lib/locale';
+import { onDeviceLive } from '../lib/release-flags';
 import css from './guides.ollama-setup.module.css';
 
 /**
@@ -25,12 +26,22 @@ import css from './guides.ollama-setup.module.css';
 export const meta = ({ location }: MetaArgs) => headFor(location.pathname);
 
 /** In-article link for a section, or null when that section has none. */
-function sectionLink(sec: object): { label: string; path: string } | null {
-  const row = sec as { linkLabel?: string; linkPath?: string };
-  if (!row.linkLabel || !row.linkPath) {
+function sectionLink(sec: object): { label: string; path: string; hash?: string } | null {
+  const row = sec as { linkLabel?: string; linkPath?: string; linkHash?: string };
+  // An empty `linkPath` is the home page, which is a link only with a `linkHash`.
+  if (!row.linkLabel || row.linkPath === undefined || (!row.linkPath && !row.linkHash)) {
     return null;
   }
-  return { label: row.linkLabel, path: row.linkPath };
+  return { label: row.linkLabel, path: row.linkPath, hash: row.linkHash };
+}
+
+/**
+ * False for a section about an app change that is not in a release yet. Such a
+ * section carries `releaseGate`, and `lib/release-flags` says when it shows.
+ */
+function sectionIsLive(sec: object): boolean {
+  const gate = (sec as { releaseGate?: string }).releaseGate;
+  return gate === undefined || (gate === 'onDevice' && onDeviceLive);
 }
 
 /** In-article figure for a section, or null when that section has none. */
@@ -80,7 +91,7 @@ export default function GuidesOllamaSetup() {
             loading="lazy"
             decoding="async" />
         </figure>
-        {guide.sections.map(sec => {
+        {guide.sections.filter(sectionIsLive).map(sec => {
           const link = sectionLink(sec);
           const fig = sectionFigure(sec, siteIsLight);
           return (
@@ -93,7 +104,7 @@ export default function GuidesOllamaSetup() {
               ))}
               {link && (
                 <p className={css['section-link']}>
-                  <Link to={locale.path(link.path)}>{link.label}</Link>
+                  <Link to={locale.path(link.path) + (link.hash ? '#' + link.hash : '')}>{link.label}</Link>
                 </p>
               )}
               {fig && (

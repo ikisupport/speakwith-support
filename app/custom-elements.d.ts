@@ -40,6 +40,7 @@ declare module 'react' {
       'app-ollama-setup-guide': Host;
       'app-outline-guide': Host;
       'app-chat-guide': Host;
+      'app-story-guide': Host;
       'app-context-aware-insertion-guide': Host;
       'app-agent-lists': Host;
       'app-privacy': Host;

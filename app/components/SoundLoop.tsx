@@ -7,11 +7,11 @@ import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { asset } from '../lib/asset';
 import css from './SoundLoop.module.css';
 
-/** A take with sound, plus the short silent loop cut from its opening. */
+/** A take with sound, plus the silent loop cut from it. */
 export type SoundLoopCopy = {
   /** The full take, with its audio track. */
   videoSrc: string;
-  /** The loop: the take's first seconds, no audio, faded at both ends. */
+  /** The loop: silent, faded at both ends, cut from 0:00 of the take. */
   loopSrc: string;
   loopWebmSrc: string;
   posterSrc: string;
@@ -30,10 +30,10 @@ export type SoundLoopCopy = {
  *
  * Why two videos. A browser only starts a clip unasked when it is muted, so the
  * thing that plays on arrival has to be silent, and it should be small: the loop
- * is a few hundred kilobytes where the take is several megabytes. The take is
- * therefore not requested at all (`preload="none"`) until the button is pressed.
+ * stays well under the take's several megabytes. The take is therefore not
+ * requested at all (`preload="none"`) until the button is pressed.
  *
- * Sound starts at the beginning. The loop is the take's own opening cut from
+ * Sound starts at the beginning. The loop is cut from the take starting at
  * 0:00, so the two do share a clock and the take could be picked up at the frame
  * the loop is showing -- it used to be. But what the button offers is the sound,
  * and the sound is speech: joining it wherever the loop happened to stand drops
@@ -68,8 +68,8 @@ export type SoundLoopCopy = {
  *   ffmpeg -i take.mp4 -t $END -an -vf "$F" -c:v libvpx-vp9 -pix_fmt yuv420p \
  *     -crf 38 -b:v 0 -row-mt 1 take-loop.webm
  *
- * The Type into app loop is the take's first 13.2 seconds, which ends just
- * after the fourth message lands.
+ * The Type into app loop is the whole take (37.5 s). The hero loop is the
+ * whole take as well (36.8 s), scaled to 1440×900 at the take's own 31.25 fps.
  *
  * The loop only runs while it is on screen. A visitor who asked for reduced
  * motion gets the poster and the same button, which is then the only way
@@ -171,8 +171,8 @@ export function SoundLoop({ clip, className, videoClassName, captionClassName, f
       to.load();
       return;
     }
-    // The loop is only the take's opening, so the two share a clock for the
-    // loop's own length and no further. Inside it the handover is exact, the
+    // The loop may be shorter than the take, so the two share a clock only for
+    // the loop's own length. Inside it the handover is exact, the
     // same way round as `playWithSound`. Past it there is no matching frame, so
     // the loop simply resumes where the handover paused it rather than snapping
     // to its frame 0, which is the black of its fade-in seam.

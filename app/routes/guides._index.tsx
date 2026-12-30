@@ -55,7 +55,7 @@ export default function GuidesIndex() {
       diagramDark: copy.guides.aiUsage.diagramDark,
       diagramLight: copy.guides.aiUsage.diagramLight,
       width: 1600,
-      height: 1321,
+      height: 1300,
     },
   };
 

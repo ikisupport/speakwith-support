@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1890" viewBox="0 0 1600 1890" font-family="SF Pro Text, Helvetica Neue, Helvetica, Arial, sans-serif">
+  <title>The six parts of a spoken story</title>
+  <desc>Three figures. Figure 1: six blocks in the order a story is usually told, each with a plain label, its academic name and one question: what it's about, who when where, what happened, why it matters, how it ended, what it means now. Figure 2: the same subject told two ways; a description, in which nothing happens, so it is not a story yet, and a story, in which four of the parts appear; the bridge between them is the request "Tell one time this happened." Figure 3: a short invented story of seven spoken lines, each tagged with its part.</desc>
+  <defs>
+    <style>
+      .eyebrow { font-size: 20px; font-weight: 600; fill: #C93400; }
+      .title { font-size: 40px; font-weight: 700; fill: #1D1D1F; }
+      .subtitle { font-size: 22px; fill: #515154; }
+      .col-letter { font-size: 26px; font-weight: 800; fill: #C93400; }
+      .col-head { font-size: 24px; font-weight: 700; fill: #1D1D1F; }
+      .head { font-size: 20px; font-weight: 650; fill: #1D1D1F; }
+      .part { font-size: 19px; font-weight: 700; fill: #1D1D1F; }
+      .academic { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; fill: #6E6E73; }
+      .question { font-size: 15px; font-style: italic; fill: #3A3A3C; }
+      .badge { font-size: 16px; font-weight: 700; text-anchor: middle; }
+      .pill { font-size: 13px; font-weight: 600; text-anchor: middle; }
+      .plain-tag { font-size: 13px; font-weight: 600; text-anchor: middle; fill: #6E6E73; }
+      .spoken { font-size: 17px; fill: #3A3A3C; }
+      .spoken-lg { font-size: 20px; fill: #3A3A3C; }
+      .strip-label { font-size: 14px; fill: #6E6E73; }
+      .bridge { font-size: 16px; font-weight: 700; fill: #C93400; text-anchor: middle; }
+      .leader-label { font-size: 17px; fill: #515154; text-anchor: middle; }
+      .caption { font-size: 20px; fill: #515154; }
+      .caption-n { font-weight: 700; fill: #1D1D1F; }
+      .caption-lead { font-weight: 700; fill: #1D1D1F; }
+      .note { font-size: 16px; fill: #6E6E73; font-style: italic; }
+      .ref { font-size: 13px; fill: #6E6E73; }
+      .brand { font-size: 22px; font-weight: 700; fill: #1D1D1F; text-anchor: end; letter-spacing: 0.01em; }
+    </style>
+  </defs>
+  <rect width="1600" height="1890" fill="#F5F5F7"/>
+  <rect x="1.5" y="1.5" width="1597" height="1887" rx="26.9" fill="none" stroke="#B0B0B8" stroke-width="3"/>
+
+  <text class="eyebrow" x="80" y="62">Sometimes we all need a little help.</text>
+  <text class="title" x="80" y="108">The six parts of a spoken story</text>
+  <text class="brand" x="1520" y="108">SpeakWith</text>
+  <text class="subtitle" x="80" y="144">Story Mode is there to help you notice them. This page is about the parts themselves.</text>
+  <text class="col-head" x="80" y="206">The six parts, in the order they are usually told</text>
+  <text class="brand" x="1520" y="206">SpeakWith</text>
+  <rect x="80.0" y="232" width="223.3" height="196" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <circle cx="112.0" cy="266" r="15" fill="#C93400"/>
+  <text class="badge" x="112.0" y="271.5" fill="#FFFFFF">1</text>
+  <text class="part" x="98.0" y="316">What it's about</text>
+  <text class="academic" x="98.0" y="338">ABSTRACT</text>
+  <line x1="98.0" y1="354" x2="285.3" y2="354" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="question" x="98.0" y="382">What is this story</text>
+  <text class="question" x="98.0" y="403">about?</text>
+  <path d="M 309.3 322.0 L 317.3 330.0 L 309.3 338.0" fill="none" stroke="#6E6E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="323.3" y="232" width="223.3" height="196" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <circle cx="355.3" cy="266" r="15" fill="#C93400"/>
+  <text class="badge" x="355.3" y="271.5" fill="#FFFFFF">2</text>
+  <text class="part" x="341.3" y="316">Who, when, where</text>
+  <text class="academic" x="341.3" y="338">ORIENTATION</text>
+  <line x1="341.3" y1="354" x2="528.7" y2="354" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="question" x="341.3" y="382">Who was there, and when</text>
+  <text class="question" x="341.3" y="403">or where was it?</text>
+  <path d="M 552.7 322.0 L 560.7 330.0 L 552.7 338.0" fill="none" stroke="#6E6E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="566.7" y="232" width="223.3" height="196" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <circle cx="598.7" cy="266" r="15" fill="#C93400"/>
+  <text class="badge" x="598.7" y="271.5" fill="#FFFFFF">3</text>
+  <text class="part" x="584.7" y="316">What happened</text>
+  <text class="academic" x="584.7" y="338">COMPLICATING ACTION</text>
+  <line x1="584.7" y1="354" x2="772.0" y2="354" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="question" x="584.7" y="382">What happened?</text>
+  <path d="M 796.0 322.0 L 804.0 330.0 L 796.0 338.0" fill="none" stroke="#6E6E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="810.0" y="232" width="223.3" height="196" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <circle cx="842.0" cy="266" r="15" fill="#C93400"/>
+  <text class="badge" x="842.0" y="271.5" fill="#FFFFFF">4</text>
+  <text class="part" x="828.0" y="316">Why it matters</text>
+  <text class="academic" x="828.0" y="338">EVALUATION</text>
+  <line x1="828.0" y1="354" x2="1015.3" y2="354" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="question" x="828.0" y="382">Why did this matter</text>
+  <text class="question" x="828.0" y="403">to you?</text>
+  <path d="M 1039.3 322.0 L 1047.3 330.0 L 1039.3 338.0" fill="none" stroke="#6E6E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1053.3" y="232" width="223.3" height="196" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <circle cx="1085.3" cy="266" r="15" fill="#C93400"/>
+  <text class="badge" x="1085.3" y="271.5" fill="#FFFFFF">5</text>
+  <text class="part" x="1071.3" y="316">How it ended</text>
+  <text class="academic" x="1071.3" y="338">RESOLUTION</text>
+  <line x1="1071.3" y1="354" x2="1258.7" y2="354" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="question" x="1071.3" y="382">How did it end?</text>
+  <text class="question" x="1071.3" y="403">What changed?</text>
+  <path d="M 1282.7 322.0 L 1290.7 330.0 L 1282.7 338.0" fill="none" stroke="#6E6E73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1296.7" y="232" width="223.3" height="196" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <circle cx="1328.7" cy="266" r="15" fill="#C93400"/>
+  <text class="badge" x="1328.7" y="271.5" fill="#FFFFFF">6</text>
+  <text class="part" x="1314.7" y="316">What it means now</text>
+  <text class="academic" x="1314.7" y="338">CODA</text>
+  <line x1="1314.7" y1="354" x2="1502.0" y2="354" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="question" x="1314.7" y="382">What do you take from it</text>
+  <text class="question" x="1314.7" y="403">today?</text>
+  <path d="M 86 436 Q 86 454 104 454 L 1496 454 Q 1514 454 1514 436" fill="none" stroke="#C93400" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <line x1="921.7" y1="432" x2="921.7" y2="454" stroke="#C93400" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <text class="leader-label" x="800.0" y="484">“Why it matters” is rarely one moment. It can run through the whole telling.</text>
+  <text class="caption" x="80" y="536"><tspan class="caption-n">Figure 1.</tspan> <tspan class="caption-lead">The six parts.</tspan> Each is something a listener can find in a spoken story, and each has one question that asks for it.</text>
+  <text class="caption" x="80" y="564">The order is the usual one, not a rule, and a good story does not need all six.</text>
+  <line x1="80" y1="608" x2="1520" y2="608" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="col-letter" x="80" y="682">A</text>
+  <text class="col-head" x="114" y="682">A description</text>
+  <rect x="80" y="704" width="640" height="256" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <text class="head" x="104" y="744">The spare lamp</text>
+  <text class="plain-tag" x="182.0" y="786.5">what it is</text>
+  <text class="spoken" x="284" y="788">The spare lamp hangs by the stairs.</text>
+  <text class="plain-tag" x="182.0" y="830.5">what it does</text>
+  <text class="spoken" x="284" y="832">It burns the same oil as the main light.</text>
+  <text class="plain-tag" x="182.0" y="874.5">how it's used</text>
+  <text class="spoken" x="284" y="876">You trim the wick and fill it once a month.</text>
+  <text class="plain-tag" x="182.0" y="918.5">why it's good</text>
+  <text class="spoken" x="284" y="920">It is good to have when the weather turns.</text>
+  <text class="strip-label" x="80" y="994">Parts of a story in this telling</text>
+  <rect x="80.0" y="1010" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="182.65" y="1028.5" fill="#6E6E73">What it's about</text>
+  <rect x="297.3" y="1010" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="399.95000000000005" y="1028.5" fill="#6E6E73">Who, when, where</text>
+  <rect x="514.7" y="1010" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="617.35" y="1028.5" fill="#6E6E73">What happened</text>
+  <rect x="80.0" y="1048" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="182.65" y="1066.5" fill="#6E6E73">Why it matters</text>
+  <rect x="297.3" y="1048" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="399.95000000000005" y="1066.5" fill="#6E6E73">How it ended</text>
+  <rect x="514.7" y="1048" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="617.35" y="1066.5" fill="#6E6E73">What it means now</text>
+  <text class="col-letter" x="880" y="682">B</text>
+  <text class="col-head" x="914" y="682">A story</text>
+  <text class="brand" x="1520" y="682">SpeakWith</text>
+  <rect x="880" y="704" width="640" height="256" rx="12" fill="#FFFFFF" stroke="#C93400" stroke-width="2.5"/>
+  <text class="head" x="904" y="744">The spare lamp</text>
+  <rect x="900" y="768" width="164" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="982.0" y="786.5" fill="#C93400">Who, when, where</text>
+  <text class="spoken" x="1084" y="788">The night of the storm, I was alone up top.</text>
+  <rect x="900" y="812" width="164" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="982.0" y="830.5" fill="#C93400">What happened</text>
+  <text class="spoken" x="1084" y="832">The glass cracked and the light went out.</text>
+  <rect x="900" y="856" width="164" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="982.0" y="874.5" fill="#C93400">Why it matters</text>
+  <text class="spoken" x="1084" y="876">The ferry was still out, and I was afraid.</text>
+  <rect x="900" y="900" width="164" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="982.0" y="918.5" fill="#C93400">How it ended</text>
+  <text class="spoken" x="1084" y="920">I held the spare lamp up until it docked.</text>
+  <text class="strip-label" x="880" y="994">Parts of a story in this telling</text>
+  <rect x="880.0" y="1010" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="982.65" y="1028.5" fill="#6E6E73">What it's about</text>
+  <rect x="1097.3" y="1010" width="205.3" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="1199.95" y="1028.5" fill="#C93400">Who, when, where</text>
+  <rect x="1314.7" y="1010" width="205.3" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="1417.3500000000001" y="1028.5" fill="#C93400">What happened</text>
+  <rect x="880.0" y="1048" width="205.3" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="982.65" y="1066.5" fill="#C93400">Why it matters</text>
+  <rect x="1097.3" y="1048" width="205.3" height="28" rx="14.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="1199.95" y="1066.5" fill="#C93400">How it ended</text>
+  <rect x="1314.7" y="1048" width="205.3" height="28" rx="14.0" fill="#F2F2F7" stroke="#C7C7CC" stroke-width="1.5"/>
+  <text class="pill" x="1417.3500000000001" y="1066.5" fill="#6E6E73">What it means now</text>
+  <text class="bridge" x="800.0" y="788.0">“Tell one time</text>
+  <text class="bridge" x="800.0" y="810.0">this happened.”</text>
+  <path d="M 730 832.0 L 870 832.0" fill="none" stroke="#C93400" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 856 822.0 L 870 832.0 L 856 842.0" fill="none" stroke="#C93400" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <text class="caption" x="80" y="1126"><tspan class="caption-n">Figure 2.</tspan> <tspan class="caption-lead">A description is not a story.</tspan> A says what the lamp is, and says it well. Nothing happens in it, so it is not a story yet.</text>
+  <text class="caption" x="80" y="1154">B is about the same lamp on one night. The way from A to B is one request: “Tell one time this happened.”</text>
+  <line x1="80" y1="1198" x2="1520" y2="1198" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="col-head" x="80" y="1248">One story, part by part</text>
+  <text class="brand" x="1520" y="1248">SpeakWith</text>
+  <rect x="80" y="1274" width="1440" height="360" rx="12" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.5"/>
+  <rect x="104" y="1296" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1316.5" fill="#C93400">What it's about</text>
+  <text class="spoken-lg" x="324" y="1319">I'll tell you about the day Eli's letter came.</text>
+  <rect x="104" y="1342" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1362.5" fill="#C93400">Who, when, where</text>
+  <text class="spoken-lg" x="324" y="1365">It was late autumn, on the last ferry before the winter stop.</text>
+  <rect x="104" y="1388" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1408.5" fill="#C93400">What happened</text>
+  <text class="spoken-lg" x="324" y="1411">He wrote that the mainland school had a place for him in spring.</text>
+  <rect x="104" y="1434" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1454.5" fill="#C93400">What happened</text>
+  <text class="spoken-lg" x="324" y="1457">I read it twice on the landing, and I did not answer.</text>
+  <rect x="104" y="1480" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1500.5" fill="#C93400">Why it matters</text>
+  <text class="spoken-lg" x="324" y="1503">I had always thought he would keep the light after me.</text>
+  <rect x="104" y="1526" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1546.5" fill="#C93400">How it ended</text>
+  <text class="spoken-lg" x="324" y="1549">By morning I had written back and told him to go.</text>
+  <rect x="104" y="1572" width="190" height="32" rx="16.0" fill="#C93400" fill-opacity="0.07" stroke="#C93400" stroke-width="1.5"/>
+  <text class="pill" x="199.0" y="1592.5" fill="#C93400">What it means now</text>
+  <text class="spoken-lg" x="324" y="1595">The letter is still in the lamp room, and I am glad of what I wrote.</text>
+  <text class="caption" x="80" y="1680"><tspan class="caption-n">Figure 3.</tspan> <tspan class="caption-lead">Marked up.</tspan> An invented telling of seven spoken lines. Each line does one job, and the margin names it.</text>
+  <line x1="80" y1="1724" x2="1520" y2="1724" stroke="#E5E5EA" stroke-width="1.5"/>
+  <text class="note" x="80" y="1768">The six parts were described by William Labov and Joshua Waletzky, from everyday spoken stories of personal experience.</text>
+  <text class="note" x="80" y="1792">They are offered here as an aid to noticing how you tell a story. They are not a score, and nothing here promises a better one.</text>
+  <text class="ref" x="80" y="1826">Labov, W. &amp; Waletzky, J. (1967). Narrative analysis: Oral versions of personal experience. In J. Helm (ed.), Essays on the Verbal and Visual Arts, 12–44. University of Washington Press.</text>
+  <text class="ref" x="80" y="1846">Labov, W. (1972). The transformation of experience in narrative syntax. In Language in the Inner City, 354–396. University of Pennsylvania Press.</text>
+</svg>
