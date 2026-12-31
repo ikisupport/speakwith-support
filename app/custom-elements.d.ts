@@ -43,6 +43,7 @@ declare module 'react' {
       'app-story-guide': Host;
       'app-context-aware-insertion-guide': Host;
       'app-agent-lists': Host;
+      'app-release-history': Host;
       'app-privacy': Host;
       'app-terms': Host;
       'app-contact': Host;

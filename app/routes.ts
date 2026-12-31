@@ -39,6 +39,7 @@ const MODULES: Record<string, string> = {
   'guides/chat': 'routes/guides.chat.tsx',
   'guides/story': 'routes/guides.story.tsx',
   'technical/agent-lists': 'routes/technical.agent-lists.tsx',
+  'release-history': 'routes/release-history.tsx',
   privacy: 'routes/privacy.tsx',
   terms: 'routes/terms.tsx',
   contact: 'routes/contact.tsx',

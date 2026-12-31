@@ -36,7 +36,7 @@
 <text class="example" x="874" y="54" text-anchor="end">EXAMPLE</text>
 <line x1="46" y1="70" x2="878" y2="70" stroke="#D2D2D7" stroke-width="1"/>
 <text class="section" x="60" y="106">OLLAMA</text>
-<text class="caption" x="60" y="136">Local, no key. Any tag from ollama list. The daemon must be running on this Mac.</text>
+<text class="caption" x="60" y="136">Local, no key. Any tag from ollama list. The daemon must be running.</text>
 <text class="row" x="60" y="196">Title model</text>
 <rect x="282" y="172" width="460" height="32" rx="7" fill="#FFFFFF" stroke="#C7C7CC" stroke-width="1.25"/>
 <text class="field" x="294" y="193">llama3.1:8b</text>

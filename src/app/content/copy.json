@@ -21,6 +21,7 @@
         "home": "Home",
         "automation": "Automation",
         "guides": "Guides",
+        "releaseHistory": "Release history",
         "privacy": "Privacy",
         "terms": "Terms",
         "contact": "Contact support"
@@ -100,8 +101,8 @@
       "description": "How to read AI Usage on Mac and iPhone: the percentage covers every device, the counts and bars are what your own devices itemised, and the diagram uses example figures."
     },
     "guidesOllamaSetup": {
-      "title": "Set up Ollama on your Mac | SpeakWith",
-      "description": "Install Ollama, pull a chat model, and type that exact tag into SpeakWith for session titles and polish. The name has to match ollama list, colon included. Mac only."
+      "title": "Set up Ollama | SpeakWith",
+      "description": "Install Ollama on your Mac or on another computer, pull a chat model, and give SpeakWith for Mac that exact tag for session titles and polish. The name has to match ollama list, colon included."
     },
     "guidesChat": {
       "title": "Ask your own sessions a question | SpeakWith",
@@ -114,6 +115,10 @@
     "technicalAgentLists": {
       "title": "Project and model lists | SpeakWith",
       "description": "How a program on your Mac fills the Project menu and the Model menu on the Agent tab of SpeakWith from Gumroad: one local call for the folders, and two ways to hand over the models."
+    },
+    "releaseHistory": {
+      "title": "Release history | SpeakWith",
+      "description": "What changed in releases of the SpeakWith Mac app offered on Gumroad, newest first: what each listed version added, improved and fixed."
     },
     "privacy": {
       "title": "Privacy Policy | SpeakWith",
@@ -162,8 +167,8 @@
       "heroAlt": "SpeakWith for Mac in live dictation: spoken words landing as transcribed lines under a live waveform, with a session title and a polished version of the take beside them, and a Related list on the right showing earlier sessions on the same subject under a short summary.",
       "heroCaption": "A workshop invitation, talked through in SpeakWith. Each line appears as it is spoken, Related sessions lists earlier takes on the same subject, and Polish tidies the result and shows what it touched.",
       "heroPointsHeading": "Included with a monthly membership",
-      "heroPointsLead": "The AI service is built in and ready to use. If you would rather, connect your own OpenAI API key, or run a local Ollama model on your Mac.",
-      "heroPointsLeadOneSwitch": "The AI service is built in and ready to use. If you would rather, connect your own OpenAI API key, or run a local Ollama model on your Mac. On the Mac, one button in the toolbar moves all of Session AI between the cloud and that local model.",
+      "heroPointsLead": "The AI service is built in and ready to use. If you would rather, connect your own OpenAI API key, or use an Ollama model on your Mac or on another computer you run.",
+      "heroPointsLeadOneSwitch": "The AI service is built in and ready to use. If you would rather, connect your own OpenAI API key, or use an Ollama model on your Mac or on another computer you run. On the Mac, one button in the toolbar moves all of Session AI between the cloud and Ollama.",
       "heroPoints": [
         {
           "label": "Session titles",
@@ -326,7 +331,7 @@
         {
           "label": "Local",
           "body": "Your recordings never leave your Mac. Neither does matching: Related sessions and Chat find your earlier sessions using a model and an index that both live on your Mac. Optional session titles, polish, the short summary above the Related list, and a Chat answer send transcript text, never audio. The first three do so only when you switch them on, and Chat only when you ask a question. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
-          "bodyOneSwitch": "Your recordings never leave your Mac. Neither does matching: Related sessions and Chat find your earlier sessions using a model and an index that both live on your Mac. Optional session titles, polish, the short summary above the Related list, and a Chat answer send transcript text, never audio. The first three do so only when you switch them on, and Chat only when you ask a question. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On the Mac, one button in the toolbar moves all of it between the cloud and Ollama on your Mac. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
+          "bodyOneSwitch": "Your recordings never leave your Mac. Neither does matching: Related sessions and Chat find your earlier sessions using a model and an index that both live on your Mac. Optional session titles, polish, the short summary above the Related list, and a Chat answer send transcript text, never audio. The first three do so only when you switch them on, and Chat only when you ask a question. A monthly membership includes an AI service for that text; otherwise it can run on a local Ollama model or an OpenAI API key you provide. On the Mac, one button in the toolbar moves all of it between the cloud and Ollama. Ollama can be on your Mac, where that text stays, or on another computer you run. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish.",
           "isHtml": false
         },
         {
@@ -386,7 +391,7 @@
       "id": "on-device",
       "eyebrow": "Privacy",
       "heading": "One switch, and the AI is on device.",
-      "lead": "In SpeakWith for Mac, Session AI can run in the cloud or on your Mac. A button in the toolbar moves all of it at once: titles, polish, feedback, the Related summary, and Chat answers. On device, that text goes to a model running on your Mac and nowhere else. Press again to go back.",
+      "lead": "In SpeakWith for Mac, Session AI can use the cloud service or a model you run yourself. A button in the toolbar moves all of it at once: titles, polish, feedback, the Related summary, and Chat answers. With the model on your Mac, that text goes nowhere else. Press again to go back.",
       "points": [
         {
           "title": "You can see which side you are on",
@@ -398,7 +403,7 @@
         },
         {
           "title": "It runs on Ollama",
-          "body": "On device needs Ollama on your Mac, with a model pulled. Set that up once. After that the switch is one press."
+          "body": "Ollama is an app for Mac, Windows, and Linux that hosts AI models. Install it on your Mac and pull a model. Or use Ollama on another computer you run: add its address in Settings, and your text leaves this Mac to go there."
         }
       ],
       "figureDark": "assets/guides/on-device-switch.svg?v=20261227a",
@@ -406,7 +411,7 @@
       "figureWidth": 720,
       "figureHeight": 800,
       "figureAlt": "A diagram in two halves. On the left, under the word Cloud, the toolbar button shows a cloud with two sparkles, and an arrow carries your text out of the Mac to the cloud service. On the right, under the words On device, the same button shows a green house, and the arrow ends at a local model inside the Mac. A two-way arrow between the buttons reads one press. Underneath, a list of what moves together: titles, polish, feedback, Related summary, Chat answers.",
-      "caption": "A drawing of where the text goes. The two marks are the ones the toolbar button shows in the app.",
+      "caption": "A drawing of where the text goes when Ollama is on your Mac. The two marks are the ones the toolbar button shows in the app.",
       "moreLabel": "Set up Ollama",
       "morePath": "guides/ollama-setup"
     },
@@ -527,7 +532,7 @@
         {
           "q": "Can the optional AI features run locally?",
           "a": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. Session titles stay local when you choose Ollama under Settings, Session AI, and so do the short summary above the Related list and a Chat answer when you choose On this Mac under Settings, Related. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network.",
-          "aOneSwitch": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. For the rest, one button in the toolbar moves all of Session AI at once: titles, polish, feedback, the short summary above the Related list, and Chat answers. On device, they run in Ollama on your Mac, which needs Ollama installed and a model pulled. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network."
+          "aOneSwitch": "On the Mac, yes. Related sessions and Chat always match locally: the model and the index it searches both live on your Mac, and no setting sends that step anywhere. For the rest, one button in the toolbar moves all of Session AI at once: titles, polish, feedback, the short summary above the Related list, and Chat answers. On device, they run in Ollama, which you install once and give a model. Ollama can be on your Mac, where the text stays, or on another computer you run, where the text goes to that computer. That summary is in the direct (Gumroad) Mac build. A monthly membership includes a cloud AI service for titles, polish, the Related summary, and Chat answers instead, and you can also use an OpenAI API key you provide. On iPhone and iPad, SpeakWith Pro includes that service for titles and polish. They are optional, and they are not local. Core recording and transcription never need the network."
         },
         {
           "q": "Where are my recordings and documents stored?",
@@ -1053,8 +1058,8 @@
           "cta": "Read the guide"
         },
         {
-          "title": "Set up Ollama on your Mac",
-          "body": "Install the local app, pull a chat model, and type that same tag into Settings, Session AI. SpeakWith does not list the models on your machine for you.",
+          "title": "Set up Ollama",
+          "body": "Install Ollama on your Mac or on another computer, pull a chat model, and choose that tag in Settings, Session AI. For SpeakWith on the Mac.",
           "path": "guides/ollama-setup",
           "cta": "Read the guide"
         },
@@ -1878,11 +1883,11 @@
     },
     "ollamaSetup": {
       "eyebrow": "Guides",
-      "heading": "Set up Ollama on your Mac",
-      "intro": "Ollama is an app that runs a language model on your Mac. SpeakWith can ask it for a session title and a polish, and, on the direct download, for the short summary above Related. There is no API key, and the transcript stays on the machine. You give up the hosted model's punctuation and the way it phrases a title. The names in the drawings are examples.",
+      "heading": "Set up Ollama",
+      "intro": "Ollama is an app for Mac, Windows, and Linux that runs a language model on the computer it is installed on. That can be your Mac or another computer you run. SpeakWith for Mac can ask it for a session title and a polish, and, on the direct download, for the short summary above Related. There is no API key, and the transcript goes no further than the computer Ollama is on. You give up the hosted model's punctuation and the way it phrases a title. The names in the drawings are examples.",
       "examplesLabel": "For example",
-      "diagramDark": "assets/guides/ollama-setup-annotated.svg?v=20261113a",
-      "diagramLight": "assets/guides/ollama-setup-annotated-light.svg?v=20261113a",
+      "diagramDark": "assets/guides/ollama-setup-annotated.svg?v=20261230a",
+      "diagramLight": "assets/guides/ollama-setup-annotated-light.svg?v=20261230a",
       "diagramAlt": "Annotated example of Ollama beside SpeakWith. A terminal lists llama3.1:8b, qwen3:8b, and nomic-embed-text. Settings, Session AI, has Provider set to Ollama, Title model llama3.1:8b, an empty Polish model, Context 16k, and Keep warm 15 minutes. The AI sidebar shows Warm now, Unload, and a red line reading Ollama HTTP 404 model 'llama3.1' not found. Seven callouts name the list, the embedding model, the provider switch, the colon in the tag, context memory, keep warm, and that red line.",
       "sections": [
         {
@@ -1895,7 +1900,7 @@
               "text": "Open Settings, Session AI, and set Provider to Ollama. Titles and polish follow that one choice together. Feedback has no model row of its own. It uses the Title model tag."
             },
             {
-              "text": "The rest of this page is the Mac. iPhone and iPad have no Ollama provider, and they cannot reach a model running on your computer."
+              "text": "Most of this page assumes Ollama is on the Mac that has SpeakWith. A section further down covers Ollama on another computer. iPhone and iPad have no Ollama provider, so only the Mac app can use it."
             }
           ],
           "steps": []
@@ -1938,7 +1943,7 @@
           "heading": "Pull a tag, then read the list",
           "paragraphs": [
             {
-              "text": "The NAME column of ollama list is the only menu there is. SpeakWith never asks the daemon which tags are installed, so the field in Settings is plain text."
+              "text": "The NAME column of ollama list is the list of tags you can use. Settings has a menu of the same names beside each model field, read from the server, and you can still type one."
             }
           ],
           "figureDark": "assets/guides/ollama-setup-pull.svg?v=20261113a",
@@ -1957,7 +1962,7 @@
             },
             {
               "title": "Read ollama list.",
-              "text": "Copy from the NAME column. Size is only there so you can see what the download cost in disk. SpeakWith does not show this table.",
+              "text": "Copy from the NAME column. Size is only there so you can see what the download cost in disk. The menu in Settings lists these same names.",
               "examples": []
             },
             {
@@ -1974,11 +1979,11 @@
           "heading": "Type that tag into SpeakWith",
           "paragraphs": [
             {
-              "text": "The Ollama section is in Settings, Session AI, and only after Provider is set to Ollama. Its first sentence says the daemon must be running, and it prints the address on this Mac. There is no field for that address, and nothing in Settings changes it."
+              "text": "The Ollama section is in Settings, Session AI. The server list in that pane shows which address SpeakWith asks. Until you change it, that is this Mac, and Add server… is how you point it at another computer."
             }
           ],
-          "figureDark": "assets/guides/ollama-setup-settings.svg?v=20261113a",
-          "figureLight": "assets/guides/ollama-setup-settings-light.svg?v=20261113a",
+          "figureDark": "assets/guides/ollama-setup-settings.svg?v=20261230a",
+          "figureLight": "assets/guides/ollama-setup-settings-light.svg?v=20261230a",
           "figureAlt": "The Ollama section of Settings, Session AI. Title model reads llama3.1:8b. Polish model shows the blank placeholder. Context shows 16k and Keep warm shows 15 minutes, as an example. Callouts name the typed tag, a different polish tag, context memory, and how long the model stays loaded. A split at the bottom shows title and polish sharing one provider.",
           "figureWidth": 1480,
           "figureHeight": 720,
@@ -1998,6 +2003,39 @@
             {
               "title": "One provider for both jobs.",
               "text": "Polish cannot stay on OpenAI once titles are local. The Provider row is the only switch, and it covers both.",
+              "examples": []
+            }
+          ]
+        },
+        {
+          "heading": "Run Ollama on another computer",
+          "paragraphs": [
+            {
+              "text": "Ollama also runs on Windows and Linux, so the model can live on a different machine, such as a desktop with a large graphics card. The SpeakWith app that uses it is still the one on your Mac."
+            },
+            {
+              "text": "Text sent to that computer leaves this Mac. SpeakWith says so under the server list and when you hold the pointer over the toolbar button."
+            }
+          ],
+          "steps": [
+            {
+              "title": "Install Ollama there and pull a model.",
+              "text": "The model has to be on that computer. Your Mac does not need a copy.",
+              "examples": []
+            },
+            {
+              "title": "Let it accept connections.",
+              "text": "Ollama answers only its own computer until you set OLLAMA_HOST. The FAQ in Ollama's documentation has the steps for each system. Do this only on a network you trust.",
+              "examples": []
+            },
+            {
+              "title": "Add it in SpeakWith.",
+              "text": "In Settings, Session AI, press Add server…, enter the address and port, and press Check. SpeakWith shows how many models it found. Save, then press the round button beside the server to make it the active one.",
+              "examples": []
+            },
+            {
+              "title": "Allow the connection.",
+              "text": "If macOS asks whether SpeakWith may find devices on your local network, allow it.",
               "examples": []
             }
           ]
@@ -2042,11 +2080,11 @@
               "text": "In Settings, Related, under Summary model, choose On this Mac. Local summary model is another free-text tag. Leave it blank and the summary follows Title model. A different tag starts cold, and a different context size reloads the model even when the name matches."
             },
             {
-              "text": "With On this Mac selected, that paragraph is written locally and the allowance is untouched. OpenAI, the other item in the menu, sends titles and short excerpts off the machine and meters the call."
+              "text": "With On this Mac selected, Ollama writes that paragraph and the allowance is untouched. OpenAI, the other item in the menu, sends titles and short excerpts off the machine and meters the call."
             }
           ],
-          "figureDark": "assets/guides/ollama-setup-related.svg?v=20261113a",
-          "figureLight": "assets/guides/ollama-setup-related-light.svg?v=20261113a",
+          "figureDark": "assets/guides/ollama-setup-related.svg?v=20261230a",
+          "figureLight": "assets/guides/ollama-setup-related-light.svg?v=20261230a",
           "figureAlt": "Settings, Related, Summary model, with On this Mac selected and Local summary model left blank. A banner across the bottom reads Not in the Mac App Store build. Callouts name the local choice, the separate tag, and the banner.",
           "figureWidth": 1280,
           "figureHeight": 640,
@@ -2063,7 +2101,7 @@
               "text": "One press moves titles, polish, feedback, the Related summary, and Chat answers together. Another press moves them back. A half-filled circle means the set is mixed: some of those jobs run on the cloud service and some in Ollama."
             },
             {
-              "text": "If SpeakWith has been pointed at an Ollama address that is not this Mac, the button shows an orange warning triangle where the house would be. Text sent to that address leaves this Mac, so the app will not call it on device."
+              "text": "When the active server is another computer, the button's hover text names its address. Text sent there leaves this Mac."
             }
           ],
           "linkLabel": "See the switch on the home page",
@@ -2078,7 +2116,7 @@
               "text": "A missing tag. The sidebar shows Ollama HTTP 404, then the daemon's note that the model was not found, in the shape model 'llama3.1' not found. The usual cause is the shipped default: the field still says llama3.1, you pulled llama3.1:8b, and the daemon looks for llama3.1:latest. Paste the NAME column in full."
             },
             {
-              "text": "The daemon is stopped. The line reads cannot connect to 127.0.0.1. No heading is written. Open the menu-bar item again. There is no Settings row that starts Ollama."
+              "text": "The daemon is stopped. The line reads cannot connect to 127.0.0.1. No heading is written. Open the menu-bar item again. There is no Settings row that starts Ollama. With Ollama on another computer, the line names that address instead. Check that the computer is awake and that Ollama there accepts connections."
             },
             {
               "text": "A name that cannot chat fails too. If Title model is the embedding tag from the pull section, switch it to a chat model."
@@ -2220,7 +2258,7 @@
               "text": "A check sends the session from its first line, up to 24,000 characters. It sends no other session and no other day. A session is checked at most 40 times, and one with fewer than three lines or forty words is not sent at all."
             },
             {
-              "text": "The text goes to the provider you chose for session titles and polish: the AI service included with a monthly membership, your own OpenAI API key, or a local Ollama model, where nothing leaves your Mac. With the included service, each check counts against the monthly allowance."
+              "text": "The text goes to the provider you chose for session titles and polish: the AI service included with a monthly membership, your own OpenAI API key, or a local Ollama model (nothing leaves your Mac when Ollama runs on it). With the included service, each check counts against the monthly allowance."
             },
             {
               "text": "The switch is off each time the app starts, and a new session turns it off again. While it is off, nothing is sent."
@@ -2351,6 +2389,13 @@
       }
     }
   },
+  "releaseHistory": {
+    "heading": "Release history",
+    "newer": "Newer releases",
+    "older": "Older releases",
+    "pageOf": "Page {{page}} of {{total}}",
+    "pagerLabel": "Release history pages"
+  },
   "privacy": {
     "heading": "Privacy Policy",
     "meta": "Last updated: December 2026",
@@ -2368,7 +2413,7 @@
             "isHtml": false
           },
           {
-            "text": "Five optional features can send transcript text, never audio, to a language model: generating a session title, polishing a take, and, on the Mac, writing the short summary above the Related list, answering a question in Chat, and checking a session for the parts of a story. Titles and polish are off until you turn them on, and the summary comes with Related sessions, which is also off until you turn it on. Chat sends text only when you ask it a question. Story mode is off each time the app starts, and a new session turns it off again. While it is on, it sends the session by itself each time you pause. All five can run through the AI service included with a monthly membership, described in the next section, or through your own OpenAI API key. On the Mac they can also use a local Ollama model, so nothing leaves your machine when you choose Ollama. On iPhone and iPad, session titles and polish use the AI service included with SpeakWith Pro. An OpenAI API key you provide is an alternative. Without Pro and without a key, nothing leaves the device.",
+            "text": "Five optional features can send transcript text, never audio, to a language model: generating a session title, polishing a take, and, on the Mac, writing the short summary above the Related list, answering a question in Chat, and checking a session for the parts of a story. Titles and polish are off until you turn them on, and the summary comes with Related sessions, which is also off until you turn it on. Chat sends text only when you ask it a question. Story mode is off each time the app starts, and a new session turns it off again. While it is on, it sends the session by itself each time you pause. All five can run through the AI service included with a monthly membership, described in the next section, or through your own OpenAI API key. On the Mac they can also use an Ollama model. When Ollama runs on your Mac, nothing leaves it. If you point SpeakWith at Ollama on another computer, the text goes to that computer. On iPhone and iPad, session titles and polish use the AI service included with SpeakWith Pro. An OpenAI API key you provide is an alternative. Without Pro and without a key, nothing leaves the device.",
             "isHtml": false
           },
           {
@@ -2397,19 +2442,19 @@
             "isHtml": false
           },
           {
-            "text": "SpeakWith can reach a language model three ways, and your text only passes through us on one of them: a local Ollama model on the Mac, where nothing leaves your device; an OpenAI API key you provide, where the text goes from the app straight to OpenAI and never through us; and the included service. For that third path our role is transit and nothing else. The text is encrypted in transit, to our service and from there to OpenAI, and held only in memory for the length of the request. Our AI service never writes the text you send, or the text that comes back, to a log or to a database, not when a request succeeds and not when it fails. Whatever we record about a failure describes the failure, never the text that was in flight. A failure record can name the membership it belongs to, by the identifier described above, and the service's logs are deleted after 30 days. IKI Systems never reads that text, so it cannot train on it. Training is disabled on the OpenAI account this service uses, so OpenAI does not train on that text either. Purchase and usage records are counts and identifiers, not your words. OpenAI may still hold the text briefly to check for abuse; that holding is covered by <a href=\"https://openai.com/policies/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI's policies</a> and is separate from training. A key you provide belongs to your own account, so this statement stops at the included service.",
+            "text": "SpeakWith can reach a language model three ways, and your text only passes through us on one of them: a local Ollama model, where the text goes from the app to the computer Ollama runs on, your Mac unless you chose another; an OpenAI API key you provide, where the text goes from the app straight to OpenAI and never through us; and the included service. For that third path our role is transit and nothing else. The text is encrypted in transit, to our service and from there to OpenAI, and held only in memory for the length of the request. Our AI service never writes the text you send, or the text that comes back, to a log or to a database, not when a request succeeds and not when it fails. Whatever we record about a failure describes the failure, never the text that was in flight. A failure record can name the membership it belongs to, by the identifier described above, and the service's logs are deleted after 30 days. IKI Systems never reads that text, so it cannot train on it. Training is disabled on the OpenAI account this service uses, so OpenAI does not train on that text either. Purchase and usage records are counts and identifiers, not your words. OpenAI may still hold the text briefly to check for abuse; that holding is covered by <a href=\"https://openai.com/policies/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI's policies</a> and is separate from training. A key you provide belongs to your own account, so this statement stops at the included service.",
             "isHtml": true
           },
           {
-            "text": "The Related summary on the Mac sends more than the take in front of you. To write it, SpeakWith sends the lines you have just dictated together with, for each earlier session in the list, its date, its title, and an excerpt of its text clipped to 320 characters. Those excerpts come from earlier day documents, so text you dictated on other days is included. The summary is requested automatically once the list has stayed unchanged for a short wait that you can set, and each request counts against the same monthly allowance as titles and polish. It follows the same three paths as the other features. Choose On this Mac under Settings, Related, and a local Ollama model writes it with nothing leaving your Mac. With an OpenAI API key you provide, the text goes straight to OpenAI. With the included service, it passes through us in transit only. With no membership, no key, and no local model chosen, no summary is written and nothing is sent. The Mac App Store build does not write a summary at all.",
+            "text": "The Related summary on the Mac sends more than the take in front of you. To write it, SpeakWith sends the lines you have just dictated together with, for each earlier session in the list, its date, its title, and an excerpt of its text clipped to 320 characters. Those excerpts come from earlier day documents, so text you dictated on other days is included. The summary is requested automatically once the list has stayed unchanged for a short wait that you can set, and each request counts against the same monthly allowance as titles and polish. It follows the same three paths as the other features. Choose On this Mac under Settings, Related, and a local Ollama model writes it (nothing leaves your Mac when Ollama runs on it). With an OpenAI API key you provide, the text goes straight to OpenAI. With the included service, it passes through us in transit only. With no membership, no key, and no local model chosen, no summary is written and nothing is sent. The Mac App Store build does not write a summary at all.",
             "isHtml": false
           },
           {
-            "text": "A Chat answer on the Mac also draws on earlier days. When you ask a question, SpeakWith finds the passages on your Mac and then sends the question, up to three earlier questions and answers from the same thread, and up to twelve passages from your day documents, each with its date and its title. A passage is at most 1,500 characters, and it can be text SpeakWith read from a screenshot in that day. Nothing is sent until you send a question, and nothing is sent when no passage is found. Chat uses the model chosen for the Related summary and follows the same three paths: a local Ollama model with nothing leaving your Mac, an OpenAI API key you provide, or the included service, where each answer counts against the monthly allowance.",
+            "text": "A Chat answer on the Mac also draws on earlier days. When you ask a question, SpeakWith finds the passages on your Mac and then sends the question, up to three earlier questions and answers from the same thread, and up to twelve passages from your day documents, each with its date and its title. A passage is at most 1,500 characters, and it can be text SpeakWith read from a screenshot in that day. Nothing is sent until you send a question, and nothing is sent when no passage is found. Chat uses the model chosen for the Related summary and follows the same three paths: a local Ollama model (nothing leaves your Mac when Ollama runs on it), an OpenAI API key you provide, or the included service, where each answer counts against the monthly allowance.",
             "isHtml": false
           },
           {
-            "text": "Story mode on the Mac sends the session you are in. Turning it on checks what you have already said in that session. While it is on, SpeakWith checks again each time you have been quiet for a while, eight seconds unless you change it. A check sends the lines you have dictated in that session, from the first line, up to 24,000 characters. It does not send other sessions or other days. A session is checked at most 40 times, and a very short one is not sent. What comes back is which parts of a story were found, a short quote from your own words for each, and a question for each part that is missing. The switch is off when the app starts, and a new session turns it off again. Story mode uses the provider chosen for session titles and polish and follows the same three paths: a local Ollama model with nothing leaving your Mac, an OpenAI API key you provide, or the included service, where each check counts against the monthly allowance. The Mac App Store build does not have Story mode.",
+            "text": "Story mode on the Mac sends the session you are in. Turning it on checks what you have already said in that session. While it is on, SpeakWith checks again each time you have been quiet for a while, eight seconds unless you change it. A check sends the lines you have dictated in that session, from the first line, up to 24,000 characters. It does not send other sessions or other days. A session is checked at most 40 times, and a very short one is not sent. What comes back is which parts of a story were found, a short quote from your own words for each, and a question for each part that is missing. The switch is off when the app starts, and a new session turns it off again. Story mode uses the provider chosen for session titles and polish and follows the same three paths: a local Ollama model (nothing leaves your Mac when Ollama runs on it), an OpenAI API key you provide, or the included service, where each check counts against the monthly allowance. The Mac App Store build does not have Story mode.",
             "isHtml": false
           },
           {

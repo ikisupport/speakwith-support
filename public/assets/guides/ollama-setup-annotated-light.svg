@@ -29,7 +29,7 @@
   <rect width="1600" height="980" fill="#F5F5F7"/>
   <rect x="1.5" y="1.5" width="1597" height="977" rx="26" fill="none" stroke="#B0B0B8" stroke-width="3"/>
 <text class="title" x="48" y="64">Ollama on this Mac</text>
-<text class="subtitle" x="48" y="98">Example tags, drawn for this guide. SpeakWith never reads the list itself.</text>
+<text class="subtitle" x="48" y="98">Example tags, drawn for this guide.</text>
 <rect x="40" y="124" width="980" height="214" rx="14" fill="#FFFFFF" stroke="#C7C7CC" stroke-width="1.5"/>
 <circle cx="62" cy="146" r="5.5" fill="#D2D2D7"/>
 <circle cx="80" cy="146" r="5.5" fill="#D2D2D7"/>
@@ -56,7 +56,7 @@
 <rect x="370" y="408" width="66" height="28" rx="14" fill="#007AFF" stroke="#007AFF" stroke-width="1.25"/>
 <text class="pill" x="403" y="427" text-anchor="middle" fill="#FFFFFF">Ollama</text>
 <text class="section" x="64" y="464">OLLAMA</text>
-<text class="caption" x="64" y="488">Local, no key. Any tag from ollama list. The daemon must be running on this Mac.</text>
+<text class="caption" x="64" y="488">Local, no key. Any tag from ollama list. The daemon must be running.</text>
 <text class="row" x="64" y="528">Title model</text>
 <rect x="260" y="506" width="420" height="32" rx="7" fill="#FFFFFF" stroke="#C7C7CC" stroke-width="1.25"/>
 <text class="field" x="272" y="527">llama3.1:8b</text>
@@ -88,9 +88,9 @@
     <path class="leader" d="M 1088 238 L 1028 238"/>
     <circle cx="1028" cy="238" r="5" fill="#D70015"/>
     <rect class="box-call" x="1088" y="199" width="472" height="78" rx="10"/>
-    <text class="call-head" x="1128" y="223">This list is the menu</text>
-    <text class="call-body" x="1128" y="245">You type a NAME from it.</text>
-    <text class="call-body" x="1128" y="263">The app never fetches the list.</text>
+    <text class="call-head" x="1128" y="223">The tags you can use</text>
+    <text class="call-body" x="1128" y="245">Type a NAME from it, or pick it</text>
+    <text class="call-body" x="1128" y="263">from the menu in Settings.</text>
     <circle cx="1108" cy="238" r="13" fill="#D70015"/>
     <text class="pin-num" x="1108" y="243">1</text>
   </g>

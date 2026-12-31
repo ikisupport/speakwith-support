@@ -46,7 +46,7 @@
 <text class="placeholder" x="72" y="229">blank = same as the title model</text>
 <text class="caption" x="60" y="280">Blank uses the title tag. A different tag loads cold the first time.</text>
 <text class="caption" x="60" y="308">A different context size reloads the model even when the tag matches.</text>
-<text class="caption" x="60" y="356">On this Mac, the summary stays on the machine. No allowance is spent.</text>
+<text class="caption" x="60" y="356">On this Mac, Ollama writes the summary. No allowance is spent.</text>
 <text class="dim" x="60" y="400">Matching earlier sessions still runs inside SpeakWith, either way.</text>
 <rect x="32" y="512" width="760" height="100" rx="14" fill="#FFF4D6"/>
 <text class="banner" x="56" y="552">Not in the Mac App Store build.</text>

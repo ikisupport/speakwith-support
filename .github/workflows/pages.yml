@@ -19,6 +19,11 @@ on:
     branches:
       - main
   workflow_dispatch:
+  schedule:
+    # The prerendered footer carries the build's year. The browser corrects it,
+    # but crawlers read the HTML, so rebuild it. Monthly, so a run that
+    # GitHub drops in January is retried in February.
+    - cron: '17 10 1 * *'
 
 permissions:
   contents: write

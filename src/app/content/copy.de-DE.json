@@ -22,6 +22,7 @@
         "home": "Start",
         "automation": "Automatisierung",
         "guides": "Anleitungen",
+        "releaseHistory": "Versionsverlauf",
         "privacy": "Datenschutz",
         "terms": "Nutzungsbedingungen",
         "contact": "Support kontaktieren"
@@ -91,8 +92,8 @@
       "description": "So liest du die KI-Nutzung auf dem Mac und dem iPhone: Der Prozentsatz umfasst alle Geräte, die Zahlen und Balken gelten für diesen Mac, und das Diagramm verwendet Beispielzahlen."
     },
     "guidesOllamaSetup": {
-      "title": "Ollama auf deinem Mac einrichten | SpeakWith",
-      "description": "Installiere Ollama, lade ein Chat-Modell herunter und tippe genau dieses Tag für Sitzungstitel und Feinschliff in SpeakWith ein. Der Name muss mit ollama list übereinstimmen, Doppelpunkt inklusive. Nur auf dem Mac."
+      "title": "Ollama einrichten | SpeakWith",
+      "description": "Installiere Ollama auf deinem Mac oder auf einem anderen Computer, lade ein Chat-Modell herunter und gib SpeakWith für Mac genau diesen Tag für Sitzungstitel und Feinschliff. Der Name muss mit ollama list übereinstimmen, Doppelpunkt inklusive."
     },
     "guidesChat": {
       "title": "Stelle deinen eigenen Sitzungen eine Frage | SpeakWith",
@@ -105,6 +106,10 @@
     "technicalAgentLists": {
       "title": "Projekt- und Modelllisten | SpeakWith",
       "description": "Wie ein Programm auf deinem Mac das Projektmenü und das Modellmenü im Agent-Tab von SpeakWith von Gumroad füllt: ein lokaler Aufruf für die Ordner und zwei Wege, die Modelle zu übergeben."
+    },
+    "releaseHistory": {
+      "title": "Release history | SpeakWith",
+      "description": "What changed in releases of the SpeakWith Mac app offered on Gumroad, newest first: what each listed version added, improved and fixed."
     },
     "privacy": {
       "title": "Privacy Policy | SpeakWith",
@@ -153,8 +158,8 @@
       "heroAlt": "SpeakWith für den Mac beim Live-Diktieren: gesprochene Worte landen als transkribierte Zeilen unter einer Live-Wellenform, daneben ein Sitzungstitel und eine Fassung der Aufnahme mit Feinschliff, und rechts eine Liste verwandter Sitzungen, die unter einer kurzen Zusammenfassung steht und frühere Sitzungen zum selben Thema zeigt.",
       "heroCaption": "Eine Workshop-Einladung, in SpeakWith durchgesprochen. Jede Zeile erscheint so, wie sie gesprochen wird, Verwandte Sitzungen listen frühere Fassungen desselben Themas auf, und Feinschliff räumt das Ergebnis auf und zeigt, was es verändert hat.",
       "heroPointsHeading": "In der monatlichen Mitgliedschaft enthalten",
-      "heroPointsLead": "Der KI-Dienst ist integriert und einsatzbereit. Wenn du es vorziehst, verbinde deinen eigenen OpenAI-API-Schlüssel oder lass ein lokales Ollama-Modell auf deinem Mac laufen.",
-      "heroPointsLeadOneSwitch": "Der KI-Dienst ist eingebaut und sofort einsatzbereit. Wenn du lieber möchtest, hinterlege deinen eigenen OpenAI-API-Schlüssel oder betreibe ein lokales Ollama-Modell auf deinem Mac. Auf dem Mac verschiebt eine Schaltfläche in der Symbolleiste die gesamte Session AI zwischen der Cloud und diesem lokalen Modell.",
+      "heroPointsLead": "Der KI-Dienst ist eingebaut und sofort einsatzbereit. Wenn du möchtest, verbindest du stattdessen deinen eigenen OpenAI-API-Schlüssel oder nutzt ein Ollama-Modell auf deinem Mac oder auf einem anderen Computer, den du betreibst.",
+      "heroPointsLeadOneSwitch": "Der KI-Dienst ist eingebaut und sofort einsatzbereit. Wenn du möchtest, verbindest du stattdessen deinen eigenen OpenAI-API-Schlüssel oder nutzt ein Ollama-Modell auf deinem Mac oder auf einem anderen Computer, den du betreibst. Auf dem Mac verschiebt eine Schaltfläche in der Symbolleiste die gesamte Session AI zwischen der Cloud und Ollama.",
       "heroPoints": [
         {
           "label": "Sitzungstitel",
@@ -317,7 +322,7 @@
         {
           "label": "Lokal.",
           "body": "Deine Aufnahmen verlassen deinen Mac nie. Der Abgleich auch nicht: Verwandte Sitzungen und Chat finden deine früheren Sitzungen mit einem Modell und einem Index, die beide auf deinem Mac liegen. Optionale Sitzungstitel, Feinschliff, die kurze Zusammenfassung über der Liste Verwandte Sitzungen und eine Chat-Antwort senden Transkripttext, niemals Audio. Die ersten drei tun das nur, wenn du sie einschaltest, und Chat nur, wenn du eine Frage stellst. Eine monatliche Mitgliedschaft enthält einen KI-Dienst für diesen Text; sonst kann er auf einem lokalen Ollama-Modell oder einem OpenAI-API-Schlüssel laufen, den du bereitstellst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff.",
-          "bodyOneSwitch": "Deine Aufnahmen verlassen deinen Mac nie. Der Abgleich auch nicht: Verwandte Sitzungen und Chat finden deine früheren Sitzungen mit einem Modell und einem Index, die beide auf deinem Mac liegen. Optionale Sitzungstitel, Feinschliff, die kurze Zusammenfassung über der Liste Verwandte Sitzungen und eine Chat-Antwort senden Transkripttext, nie Audio. Die ersten drei tun das nur, wenn du sie einschaltest, und Chat nur, wenn du eine Frage stellst. Eine monatliche Mitgliedschaft enthält einen KI-Dienst für diesen Text; sonst kann das auf einem lokalen Ollama-Modell oder mit einem OpenAI-API-Schlüssel laufen, den du bereitstellst. Auf dem Mac verschiebt eine Schaltfläche in der Symbolleiste alles zwischen der Cloud und Ollama auf deinem Mac. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff.",
+          "bodyOneSwitch": "Deine Aufnahmen verlassen deinen Mac nie. Der Abgleich auch nicht: Verwandte Sitzungen und Chat finden deine früheren Sitzungen mit einem Modell und einem Index, die beide auf deinem Mac liegen. Optionale Sitzungstitel, Feinschliff, die kurze Zusammenfassung über der Liste Verwandte Sitzungen und eine Chat-Antwort senden Transkripttext, nie Audio. Die ersten drei tun das nur, wenn du sie einschaltest, und Chat nur, wenn du eine Frage stellst. Eine monatliche Mitgliedschaft enthält einen KI-Dienst für diesen Text; sonst kann das auf einem lokalen Ollama-Modell oder mit einem OpenAI-API-Schlüssel laufen, den du bereitstellst. Auf dem Mac verschiebt eine Schaltfläche in der Symbolleiste alles zwischen der Cloud und Ollama. Ollama kann auf deinem Mac laufen, wo dieser Text bleibt, oder auf einem anderen Computer, den du betreibst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff.",
           "isHtml": false
         },
         {
@@ -377,7 +382,7 @@
       "id": "on-device",
       "eyebrow": "Datenschutz",
       "heading": "Ein Schalter, und die KI läuft auf dem Gerät.",
-      "lead": "In SpeakWith für Mac kann Session AI in der Cloud oder auf deinem Mac laufen. Eine Schaltfläche in der Symbolleiste verschiebt alles auf einmal: Titel, Feinschliff, Feedback, die Zusammenfassung zu Verwandte Sitzungen und Chat-Antworten. Auf dem Gerät geht dieser Text an ein Modell, das auf deinem Mac läuft, und nirgendwo sonst. Drück erneut, um zurückzugehen.",
+      "lead": "In SpeakWith für Mac kann Session AI den Cloud-Dienst nutzen oder ein Modell, das du selbst betreibst. Eine Schaltfläche in der Symbolleiste stellt alles auf einmal um: Titel, Feinschliff, Feedback, die Zusammenfassung zu Verwandte Sitzungen und Chat-Antworten. Mit dem Modell auf deinem Mac geht dieser Text nirgendwo sonst hin. Drücke erneut, um zurückzugehen.",
       "points": [
         {
           "title": "Du siehst, auf welcher Seite du bist",
@@ -389,7 +394,7 @@
         },
         {
           "title": "Es läuft auf Ollama",
-          "body": "Für den Betrieb auf dem Gerät brauchst du Ollama auf deinem Mac, mit einem heruntergeladenen Modell. Richte das einmal ein. Danach ist der Schalter ein Druck."
+          "body": "Ollama ist eine App für Mac, Windows und Linux, die KI-Modelle bereitstellt. Installiere sie auf deinem Mac und lade ein Modell herunter. Oder nutze Ollama auf einem anderen Computer, den du betreibst: Trage seine Adresse in den Einstellungen ein, und dein Text verlässt diesen Mac, um dorthin zu gelangen."
         }
       ],
       "figureDark": "assets/guides/on-device-switch.svg?v=20261227a",
@@ -397,7 +402,7 @@
       "figureWidth": 720,
       "figureHeight": 800,
       "figureAlt": "Ein Diagramm in zwei Hälften. Links, unter dem Wort Cloud, zeigt die Schaltfläche in der Symbolleiste eine Wolke mit zwei Funken, und ein Pfeil trägt deinen Text aus dem Mac zum Cloud-Dienst. Rechts, unter den Worten On device, zeigt dieselbe Schaltfläche ein grünes Haus, und der Pfeil endet bei einem lokalen Modell im Mac. Ein Doppelpfeil zwischen den Schaltflächen trägt die Aufschrift ein Druck. Darunter eine Liste dessen, was gemeinsam verschoben wird: Titel, Feinschliff, Feedback, Zusammenfassung zu Verwandte Sitzungen, Chat-Antworten.",
-      "caption": "Eine Zeichnung, wohin der Text geht. Die beiden Zeichen sind die, die die Schaltfläche in der Symbolleiste in der App zeigt.",
+      "caption": "Eine Zeichnung davon, wohin der Text geht, wenn Ollama auf deinem Mac läuft. Die beiden Markierungen sind dieselben, die die Schaltfläche in der Symbolleiste in der App zeigt.",
       "moreLabel": "Ollama einrichten",
       "morePath": "guides/ollama-setup"
     },
@@ -518,7 +523,7 @@
         {
           "q": "Können die optionalen KI-Funktionen lokal laufen?",
           "a": "Auf dem Mac, ja. Verwandte Sitzungen und Chat gleichen immer lokal ab: das Modell und der Index, den sie durchsuchen, liegen beide auf deinem Mac, und keine Einstellung sendet diesen Schritt irgendwohin. Sitzungstitel bleiben lokal, wenn du Ollama unter Settings, Session AI wählst, und ebenso die kurze Zusammenfassung über der Liste Verwandte Sitzungen und eine Chat-Antwort, wenn du On this Mac unter Settings, Related wählst. Diese Zusammenfassung gibt es im direkten (Gumroad-)Mac-Build. Eine monatliche Mitgliedschaft enthält stattdessen einen Cloud-KI-Dienst für Titel, Feinschliff, die Zusammenfassung zu Verwandte Sitzungen und Chat-Antworten, und du kannst auch einen OpenAI-API-Schlüssel verwenden, den du bereitstellst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff. Sie sind optional, und sie sind nicht lokal. Kernaufnahme und Transkription brauchen das Netz nie.",
-          "aOneSwitch": "Auf dem Mac, ja. Verwandte Sitzungen und Chat gleichen immer lokal ab: das Modell und der Index, den es durchsucht, liegen beide auf deinem Mac, und keine Einstellung schickt diesen Schritt irgendwohin. Für den Rest verschiebt eine Schaltfläche in der Symbolleiste die gesamte Session AI auf einmal: Titel, Feinschliff, Feedback, die kurze Zusammenfassung über der Liste Verwandte Sitzungen und Chat-Antworten. Auf dem Gerät laufen sie in Ollama auf deinem Mac, dafür müssen Ollama installiert und ein Modell geladen sein. Diese Zusammenfassung ist im direkten Mac-Build (Gumroad). Eine monatliche Mitgliedschaft enthält stattdessen einen Cloud-KI-Dienst für Titel, Feinschliff, die Zusammenfassung zu Verwandte Sitzungen und Chat-Antworten, und du kannst auch einen OpenAI-API-Schlüssel nutzen, den du bereitstellst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff. Sie sind optional und sie sind nicht lokal. Die Kernfunktionen Aufnahme und Transkription brauchen das Netzwerk nie."
+          "aOneSwitch": "Auf dem Mac, ja. Verwandte Sitzungen und Chat gleichen immer lokal ab: das Modell und der Index, den es durchsucht, liegen beide auf deinem Mac, und keine Einstellung schickt diesen Schritt irgendwohin. Für den Rest verschiebt eine Schaltfläche in der Symbolleiste die gesamte Session AI auf einmal: Titel, Feinschliff, Feedback, die kurze Zusammenfassung über der Liste Verwandte Sitzungen und Chat-Antworten. Auf dem Gerät laufen sie in Ollama, das du einmal installierst und dem du ein Modell gibst. Ollama kann auf deinem Mac sein, wo der Text bleibt, oder auf einem anderen Computer, den du betreibst, wo der Text zu diesem Computer geht. Diese Zusammenfassung ist im direkten Mac-Build (Gumroad). Eine monatliche Mitgliedschaft enthält stattdessen einen Cloud-KI-Dienst für Titel, Feinschliff, die Zusammenfassung zu Verwandte Sitzungen und Chat-Antworten, und du kannst auch einen OpenAI-API-Schlüssel nutzen, den du bereitstellst. Auf iPhone und iPad enthält SpeakWith Pro diesen Dienst für Titel und Feinschliff. Sie sind optional und sie sind nicht lokal. Die Kernfunktionen Aufnahme und Transkription brauchen das Netzwerk nie."
         },
         {
           "q": "Wo werden meine Aufnahmen und Dokumente gespeichert?",
