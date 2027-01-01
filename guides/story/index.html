@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="/brand-icon.svg"/><meta name="theme-color" content="#131418" id="meta-theme-color"/><title>The six parts of a spoken story | SpeakWith</title><meta name="description" content="Six parts a listener can find in a story told aloud, with one question for each. How Story mode on the Mac shows which ones you have told so far, and what it sends."/><link rel="canonical" href="https://speakwith.ikisystems.com/guides/story/"/><meta property="og:type" content="website"/><meta property="og:site_name" content="SpeakWith"/><meta property="og:title" content="The six parts of a spoken story | SpeakWith"/><meta property="og:description" content="Six parts a listener can find in a story told aloud, with one question for each. How Story mode on the Mac shows which ones you have told so far, and what it sends."/><meta property="og:url" content="https://speakwith.ikisystems.com/guides/story/"/><meta property="og:image" content="https://speakwith.ikisystems.com/og-image.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="The six parts of a spoken story | SpeakWith"/><meta property="og:locale" content="en_US"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="The six parts of a spoken story | SpeakWith"/><meta name="twitter:description" content="Six parts a listener can find in a story told aloud, with one question for each. How Story mode on the Mac shows which ones you have told so far, and what it sends."/><meta name="twitter:image:alt" content="The six parts of a spoken story | SpeakWith"/><meta name="twitter:image" content="https://speakwith.ikisystems.com/og-image.png"/><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260925b"/><link rel="icon" type="image/png" href="/favicon-32.png?v=20260925b" sizes="32x32"/><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260925b"/><link rel="modulepreload" href="/assets/manifest-fd6eb772.js"/><link rel="modulepreload" href="/assets/entry.client-CXCBEhj1.js"/><link rel="modulepreload" href="/assets/jsx-runtime-F7w9VrsA.js"/><link rel="modulepreload" href="/assets/root-DK3mfSpR.js"/><link rel="modulepreload" href="/assets/locale-DIpn9hYC.js"/><link rel="modulepreload" href="/assets/theme-DrWVvHAC.js"/><link rel="modulepreload" href="/assets/telemetry-D4uyJKwX.js"/><link rel="modulepreload" href="/assets/cx-2dOUpm6k.js"/><link rel="modulepreload" href="/assets/guides.story-DfkUX3jG.js"/><link rel="modulepreload" href="/assets/head-rUvbwPGJ.js"/><link rel="modulepreload" href="/assets/asset-C-rVqAQZ.js"/><style id="theme-tokens">/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
+/* The palette. Inlined into every page's <head> before the deferred
+   stylesheet loads, which is what stops a light flash on dark systems.
+   styles.css only consumes these via var(--*); this file is the one place
+   a colour is defined. Build step: scripts/extract-theme-prelude.mjs. */
+:root,
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #faf7f0;
+  --surface: #fffefb;
+  --surface-2: #f2ece0;
+  --text: #2b2620;
+  --text-dim: #6b6056;
+  --accent: #9a5b34;
+  --accent-strong: #7f4622;
+  --on-accent: #fdf8ee;
+  --rule: rgba(43, 38, 32, 0.12);
+  --shadow: 0 2px 20px rgba(43, 38, 32, 0.07);
+  --shot-edge: rgba(43, 38, 32, 0.28);
+  --hero-grad: linear-gradient(160deg, #f2ece0 0%, #faf7f0 60%);
+  --max-width: 760px;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #131418;
+  --surface: #1c2025;
+  --surface-2: #252a30;
+  --text: #f1efe9;
+  --text-dim: #a8a399;
+  --accent: #f3b54a;
+  --accent-strong: #f6c163;
+  --on-accent: #15171a;
+  --rule: rgba(241, 239, 233, 0.15);
+  --shadow: 0 4px 22px rgba(0, 0, 0, 0.30);
+  --shot-edge: rgba(255, 255, 255, 0.18);
+  --hero-grad: linear-gradient(160deg, #1c2025 0%, #131418 65%);
+}
+</style><script>/*
+ * SPDX-FileCopyrightText: © 2026-Present IKI Systems
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ */
+
+// Resolve and apply the saved theme before first paint, so the page never
+// flashes the wrong palette. Inlined into every page's <head> verbatim by
+// scripts/extract-theme-prelude.mjs, ahead of any React code: it must run
+// synchronously and cannot be a module.
+(function () {
+  var choice = "system";
+  try {
+    var key = "speakwith-theme";
+    var raw = localStorage.getItem(key);
+    if (raw == null) {
+      var legacy = localStorage.getItem("lifebond-theme");
+      if (legacy != null) {
+        localStorage.setItem(key, legacy);
+        localStorage.removeItem("lifebond-theme");
+        raw = legacy;
+      }
+    }
+    if (raw === "system" || raw === "light" || raw === "dark") {
+      choice = raw;
+    }
+  } catch (e) {}
+  var resolved = choice === "system"
+    ? (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+    : choice;
+  document.documentElement.setAttribute("data-theme", resolved);
+})();
+</script><link rel="stylesheet" href="/assets/root-BWsgO65c.css"/><link rel="stylesheet" href="/assets/guides-CAxqDABn.css"/></head><body><app-root class="_shell_detsc_13"><header class="_nav_dbj9s_9"><div class="container _nav__inner_dbj9s_18"><a class="_wordmark_dbj9s_27" aria-label="SpeakWith home" href="/" data-discover="true"><img class="_wordmark__icon_dbj9s_39" src="/brand-icon.svg" alt="" aria-hidden="true" width="44" height="44"/>SpeakWith</a><nav class="_nav__links_dbj9s_55" aria-label="Primary"><a href="/" data-discover="true">Home</a><a class="_active_dbj9s_73" aria-current="page" href="/guides/" data-discover="true">Guides</a><a href="/privacy/" data-discover="true">Privacy</a><a href="/terms/" data-discover="true">Terms</a><a href="/pricing/" data-discover="true">Pricing</a></nav><div class="_nav__controls_dbj9s_87"><label class="_theme_dbj9s_94"><span class="visually-hidden">Appearance</span><select aria-label="Appearance"><option value="system" selected="">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div></div></header><main><app-story-guide><article class="container prose"><p class="_eyebrow_nd41x_7">Guides</p><h1>The six parts of a spoken story</h1><p>When you tell somebody what happened, the telling tends to have parts: who was there, what went wrong, how it ended. Story mode in SpeakWith for Mac looks for six of them in what you dictate and shows which ones you have told so far. The poster is about the parts themselves. The notes under it say what the feature does and what it sends.</p><figure class="_diagram_nd41x_16"><img src="/assets/guides/story-guide-annotated.svg?v=20261229a" alt="A poster in three figures. Figure 1 shows six blocks in the order a story is usually told, each with one question: What it&#x27;s about, Who, when, where, What happened, Why it matters, How it ended, and What it means now. A line under the row says that why it matters is rarely one moment and can run through the whole telling. Figure 2 tells the same subject, a spare lamp, two ways. The first describes the lamp, and nothing happens in it, so it is not a story yet. The second tells one stormy night, and four of the six parts are marked in it. An arrow between them reads: Tell one time this happened. Figure 3 is an invented story of seven spoken lines, each marked with the part it plays. A note credits William Labov and Joshua Waletzky for the six parts." width="1600" height="1890" loading="lazy" decoding="async"/></figure><h2>What Story mode does</h2><p>Open the Story tab in the AI sidebar and turn on Story mode. The same switch is on the Control tab, in a group called Story. When you pause, SpeakWith checks the session and ticks each part it found, with the words of yours that show it.</p><p>Once the session reads as a story, each part still missing has a question under it, the kind a curious listener would ask. Answer it aloud and the next check can find it. You do not need all six.</p><p>If nothing has happened yet in what you said, the tab reads: This doesn&#x27;t read as a story yet. Some parts can be ticked all the same, because a description can say who is involved or why something matters. What it lacks is an event. To get there, tell one time it happened.</p><p>The ticks are a prompt, not a score. A language model does the reading, so it can miss a part, and two checks of the same words can differ.</p><h2>What it sends, and when</h2><p>Story mode sends text, never audio. Turning it on checks what you have already said in the session. While it is on, it checks again each time you have been quiet for eight seconds. You can change that wait on the Story tab, and 0 turns the automatic check off.</p><p>A check sends the session from its first line, up to 24,000 characters. It sends no other session and no other day. A session is checked at most 40 times, and one with fewer than three lines or forty words is not sent at all.</p><p>The text goes to the provider you chose for session titles and polish: the AI service included with a monthly membership, your own OpenAI API key, or a local Ollama model (nothing leaves your Mac when Ollama runs on it). With the included service, each check counts against the monthly allowance.</p><p>The switch is off each time the app starts, and a new session turns it off again. While it is off, nothing is sent.</p><h2>Which builds have it</h2><p>Story mode is in the direct download of the Mac app, the free trial included. The Mac App Store build does not have it, and neither does the iPhone and iPad app.</p><p class="_see-also_nd41x_20"><a href="/privacy/" data-discover="true">See also: privacy, what each optional feature sends.</a></p></article></app-story-guide></main><footer class="_footer_87fj0_7"><div class="container _footer__inner_87fj0_14"><nav class="_footer__links_87fj0_19" aria-label="Footer"><a href="/" data-discover="true">Home</a><a href="/automation/" data-discover="true">Automation</a><a href="/guides/" data-discover="true">Guides</a><a href="/release-history/" data-discover="true">Release history</a><a href="/privacy/" data-discover="true">Privacy</a><a href="/terms/" data-discover="true">Terms</a><a href="/contact/" data-discover="true">Contact support</a></nav><p>SpeakWith: your spoken ideas, captured as a daily document.</p><p class="_footer__credits_87fj0_42"><span class="_footer__credits-label_87fj0_47">Built on</span>Apple Speech · Whisper · Parakeet · Nemotron · wav2vec2 · Silero</p><p class="_footer__credits_87fj0_42"><span class="_footer__credits-label_87fj0_47">Research</span><a href="https://doi.org/10.1145/3161187" target="_blank" rel="noopener noreferrer">Ruan et al., ACM IMWUT (2017)</a></p><p class="_footer__fine_87fj0_61">© 2027 <a href="https://ikisystems.com/" target="_blank" rel="noopener noreferrer">IKI Systems</a>. All rights reserved.</p></div></footer></app-root><script>((storageKey2, restoreKey) => {
+    if (!window.history.state || !window.history.state.key) {
+      let key = Math.random().toString(32).slice(2);
+      window.history.replaceState({ key }, "");
+    }
+    try {
+      let positions = JSON.parse(sessionStorage.getItem(storageKey2) || "{}");
+      let storedY = positions[restoreKey || window.history.state.key];
+      if (typeof storedY === "number") {
+        window.scrollTo(0, storedY);
+      }
+    } catch (error) {
+      console.error(error);
+      sessionStorage.removeItem(storageKey2);
+    }
+  })("react-router-scroll-positions", null)</script><script>window.__reactRouterContext = {"basename":"/","future":{"unstable_optimizeDeps":false,"v8_passThroughRequests":false,"v8_trailingSlashAwareDataRequests":false,"unstable_previewServerPrerendering":false,"v8_middleware":false,"v8_splitRouteModules":false,"v8_viteEnvironmentApi":false},"routeDiscovery":{"mode":"initial"},"ssr":true,"isSpaMode":false};window.__reactRouterContext.stream = new ReadableStream({start(controller){window.__reactRouterContext.streamController = controller;}}).pipeThrough(new TextEncoderStream());</script><script type="module" async="">import "/assets/manifest-fd6eb772.js";
+import * as route0 from "/assets/root-DK3mfSpR.js";
+import * as route1 from "/assets/guides.story-DfkUX3jG.js";
+  
+  window.__reactRouterRouteModules = {"root":route0,"en/guides/story":route1};
+
+import("/assets/entry.client-CXCBEhj1.js");</script><!--$?--><template id="B:0"></template><!--/$--><script id="_R_">requestAnimationFrame(function(){$RT=performance.now()});</script><div hidden id="S:0"><script>window.__reactRouterContext.streamController.enqueue("[{\"_1\":2,\"_3\":-5,\"_4\":-5},\"loaderData\",{},\"actionData\",\"errors\"]\n");</script><!--$?--><template id="B:1"></template><!--/$--></div><script>$RB=[];$RV=function(a){$RT=performance.now();for(var b=0;b<a.length;b+=2){var c=a[b],e=a[b+1];null!==e.parentNode&&e.parentNode.removeChild(e);var f=c.parentNode;if(f){var g=c.previousSibling,h=0;do{if(c&&8===c.nodeType){var d=c.data;if("/$"===d||"/&"===d)if(0===h)break;else h--;else"$"!==d&&"$?"!==d&&"$~"!==d&&"$!"!==d&&"&"!==d||h++}d=c.nextSibling;f.removeChild(c);c=d}while(c);for(;e.firstChild;)f.insertBefore(e.firstChild,c);g.data="$";g._reactRetry&&requestAnimationFrame(g._reactRetry)}}a.length=0};
+$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentNode.removeChild(b)};$RC("B:0","S:0")</script><div hidden id="S:1"><script>window.__reactRouterContext.streamController.close();</script></div><script>$RC("B:1","S:1")</script></body></html>

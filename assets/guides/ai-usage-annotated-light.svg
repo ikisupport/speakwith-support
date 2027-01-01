@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300" font-family="SF Pro Text, Helvetica Neue, Helvetica, Arial, sans-serif">
+  <title>SpeakWith AI Usage, an example</title>
+  <desc>Constructed diagram of the AI Usage window with example figures: a 42 percent gauge over a line giving the reset date and when the figure was checked, call counts, daily bars by feature on a percent axis that add up to the gauge with nothing left over, and the note on what every membership includes. The numbers are invented for the guide.</desc>
+  <defs>
+    <style>
+      .title { font-size: 40px; font-weight: 700; fill: #1D1D1F; }
+      .subtitle { font-size: 22px; fill: #515154; }
+      .win-title { font-size: 18px; font-weight: 650; fill: #1D1D1F; }
+      .example { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; fill: #C93400; }
+      .row-label { font-size: 20px; font-weight: 650; fill: #1D1D1F; }
+      .period { font-size: 18px; font-weight: 650; fill: #515154; }
+      .pct { font-size: 22px; font-weight: 700; fill: #1D1D1F; }
+      .caption { font-size: 17px; fill: #515154; }
+      .box-head { font-size: 18px; font-weight: 700; fill: #1D1D1F; }
+      .counts { font-size: 22px; font-weight: 650; fill: #1D1D1F; }
+      .box-body { font-size: 17px; fill: #3A3A3C; }
+      .box-note { font-size: 17px; fill: #515154; }
+      .mac { font-size: 16px; font-weight: 650; fill: #6E6E73; }
+      .foot { font-size: 16px; fill: #515154; }
+      .chart-title { font-size: 20px; font-weight: 700; fill: #1D1D1F; }
+      .seg { font-size: 15px; font-weight: 650; }
+      .axis { font-size: 14px; fill: #6E6E73; }
+      .legend { font-size: 15px; fill: #3A3A3C; }
+      .box-call { fill: #F2F2F7; stroke: #D2D2D7; stroke-width: 1.5; }
+      .call-head { font-size: 18px; font-weight: 700; fill: #1D1D1F; }
+      .call-body { font-size: 16px; fill: #3A3A3C; }
+      .leader { stroke: #D70015; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
+      .pin-num { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="1597" height="1297" rx="26" fill="#F5F5F7"/>
+  <rect x="1.5" y="1.5" width="1597" height="1297" rx="26" fill="none" stroke="#B0B0B8" stroke-width="3"/>
+  <text class="title" x="56" y="78">Viewing your AI usage</text>
+  <text class="subtitle" x="56" y="116">Example figures, drawn for this guide. Not a reading from a real membership.</text>
+  <g id="window">
+    <rect x="48" y="148" width="1000" height="1100" rx="16" fill="#FFFFFF" stroke="#C7C7CC" stroke-width="2"/>
+    <circle cx="76" cy="174" r="6" fill="#D2D2D7"/>
+    <circle cx="96" cy="174" r="6" fill="#D2D2D7"/>
+    <circle cx="116" cy="174" r="6" fill="#D2D2D7"/>
+    <text class="win-title" x="548.0" y="180" text-anchor="middle">AI Usage</text>
+    <text class="example" x="1016" y="179" text-anchor="end">EXAMPLE</text>
+    <line x1="64" y1="200" x2="1032" y2="200" stroke="#D2D2D7" stroke-width="1"/>
+    <text class="row-label" x="80" y="240">Included with your plan</text>
+    <text class="period" x="1016" y="240" text-anchor="end">this month</text>
+    <rect x="80" y="258" width="760" height="26" rx="13" fill="#E5E5EA"/>
+    <rect x="80" y="258" width="319.2" height="26" rx="13" fill="#007AFF"/>
+    <text class="pct" x="858" y="278">42%</text>
+    <text class="caption" x="80" y="316">resets 9 Feb · checked 3 hours ago</text>
+    <rect x="80" y="334" width="936" height="204" rx="12" fill="#F2F2F7" stroke="#D2D2D7" stroke-width="1.5"/>
+    <text class="box-head" x="102" y="366">What you did with it</text>
+    <text class="counts" x="102" y="402">187 polishes  ·  126 related-sessions passes  ·  84 titles</text>
+    <text class="counts" x="102" y="432">58 related-feedback passes  ·  41 chat answers  ·  23 translations</text>
+    <text class="counts" x="102" y="462">23 translation clean-ups  ·  11 regenerates</text>
+    <text class="mac" x="102" y="496">Counted on this Mac and your iPhone or iPad, since this feature arrived — so it can be short</text>
+    <text class="mac" x="102" y="517">of what the service has recorded for you.</text>
+    <text class="chart-title" x="80" y="578">Your usage per day</text>
+    <rect x="748" y="554" width="268" height="36" rx="9" fill="#FFFFFF" stroke="#C7C7CC" stroke-width="1.5"/>
+    <rect x="751" y="557" width="130.0" height="30" rx="7" fill="#007AFF"/>
+    <text class="seg" x="815.0" y="577" text-anchor="middle" fill="#FFFFFF">By feature</text>
+    <text class="seg" x="949.0" y="577" text-anchor="middle" fill="#515154">By model</text>
+    <text class="mac" x="80" y="604">Measured on this Mac and your iPhone or iPad</text>
+    <line x1="132" y1="624.0" x2="1016" y2="624.0" stroke="#D2D2D7" stroke-width="1"/>
+    <text class="axis" x="122" y="628.0" text-anchor="end">8%</text>
+    <line x1="132" y1="764.0" x2="1016" y2="764.0" stroke="#D2D2D7" stroke-width="1"/>
+    <text class="axis" x="122" y="768.0" text-anchor="end">4%</text>
+    <line x1="132" y1="904.0" x2="1016" y2="904.0" stroke="#D2D2D7" stroke-width="1"/>
+    <text class="axis" x="122" y="908.0" text-anchor="end">0%</text>
+    <rect x="146.8" y="874.8" width="44" height="29.2" fill="#007AFF"/>
+    <rect x="147.3" y="875.3" width="43" height="28.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="146.8" y="869.4" width="44" height="5.3" fill="#30B0C7"/>
+    <rect x="147.3" y="869.9" width="43" height="4.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="146.8" y="834.9" width="44" height="34.6" fill="#34C759"/>
+    <rect x="147.3" y="835.4" width="43" height="33.6" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="146.8" y="824.4" width="44" height="10.5" fill="#248A3D"/>
+    <rect x="147.3" y="824.9" width="43" height="9.5" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="168.8" y="926" text-anchor="middle">Jan 9</text>
+    <rect x="220.5" y="863.7" width="44" height="40.3" fill="#007AFF"/>
+    <rect x="221.0" y="864.2" width="43" height="39.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="220.5" y="860.2" width="44" height="3.5" fill="#0054B3"/>
+    <rect x="220.5" y="853.2" width="44" height="7.0" fill="#30B0C7"/>
+    <rect x="221.0" y="853.7" width="43" height="6.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="220.5" y="842.5" width="44" height="10.7" fill="#FF9500"/>
+    <rect x="221.0" y="843.0" width="43" height="9.7" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="220.5" y="837.7" width="44" height="4.7" fill="#B06700"/>
+    <rect x="221.0" y="838.2" width="43" height="3.7" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="220.5" y="787.5" width="44" height="50.2" fill="#34C759"/>
+    <rect x="221.0" y="788.0" width="43" height="49.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="220.5" y="771.9" width="44" height="15.6" fill="#248A3D"/>
+    <rect x="221.0" y="772.4" width="43" height="14.6" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="220.5" y="757.7" width="44" height="14.2" fill="#803050"/>
+    <rect x="221.0" y="758.2" width="43" height="13.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="242.5" y="926" text-anchor="middle">Jan 10</text>
+    <rect x="294.2" y="883.8" width="44" height="20.2" fill="#007AFF"/>
+    <rect x="294.7" y="884.3" width="43" height="19.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="294.2" y="879.9" width="44" height="3.9" fill="#30B0C7"/>
+    <rect x="294.2" y="836.1" width="44" height="43.8" fill="#34C759"/>
+    <rect x="294.7" y="836.6" width="43" height="42.8" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="294.2" y="822.9" width="44" height="13.2" fill="#248A3D"/>
+    <rect x="294.7" y="823.4" width="43" height="12.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="316.2" y="926" text-anchor="middle">Jan 11</text>
+    <rect x="367.8" y="855.2" width="44" height="48.8" fill="#007AFF"/>
+    <rect x="368.3" y="855.7" width="43" height="47.8" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="849.9" width="44" height="5.3" fill="#0054B3"/>
+    <rect x="368.3" y="850.4" width="43" height="4.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="841.4" width="44" height="8.4" fill="#30B0C7"/>
+    <rect x="368.3" y="841.9" width="43" height="7.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="825.4" width="44" height="16.0" fill="#FF9500"/>
+    <rect x="368.3" y="825.9" width="43" height="15.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="818.2" width="44" height="7.2" fill="#B06700"/>
+    <rect x="368.3" y="818.7" width="43" height="6.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="755.2" width="44" height="63.0" fill="#34C759"/>
+    <rect x="368.3" y="755.7" width="43" height="62.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="734.9" width="44" height="20.4" fill="#248A3D"/>
+    <rect x="368.3" y="735.4" width="43" height="19.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="367.8" y="711.8" width="44" height="23.0" fill="#803050"/>
+    <rect x="368.3" y="712.3" width="43" height="22.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="389.8" y="926" text-anchor="middle">Jan 12</text>
+    <rect x="441.5" y="868.4" width="44" height="35.6" fill="#007AFF"/>
+    <rect x="442.0" y="868.9" width="43" height="34.6" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="441.5" y="862.4" width="44" height="6.0" fill="#30B0C7"/>
+    <rect x="442.0" y="862.9" width="43" height="5.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="441.5" y="782.4" width="44" height="80.0" fill="#34C759"/>
+    <rect x="442.0" y="782.9" width="43" height="79.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="441.5" y="757.1" width="44" height="25.3" fill="#248A3D"/>
+    <rect x="442.0" y="757.6" width="43" height="24.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="441.5" y="747.2" width="44" height="9.9" fill="#803050"/>
+    <rect x="442.0" y="747.7" width="43" height="8.9" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="463.5" y="926" text-anchor="middle">Jan 13</text>
+    <rect x="515.2" y="860.6" width="44" height="43.4" fill="#007AFF"/>
+    <rect x="515.7" y="861.1" width="43" height="42.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="856.1" width="44" height="4.5" fill="#0054B3"/>
+    <rect x="515.7" y="856.6" width="43" height="3.5" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="848.6" width="44" height="7.4" fill="#30B0C7"/>
+    <rect x="515.7" y="849.1" width="43" height="6.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="829.3" width="44" height="19.3" fill="#FF9500"/>
+    <rect x="515.7" y="829.8" width="43" height="18.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="820.9" width="44" height="8.4" fill="#B06700"/>
+    <rect x="515.7" y="821.4" width="43" height="7.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="730.9" width="44" height="89.9" fill="#34C759"/>
+    <rect x="515.7" y="731.4" width="43" height="88.9" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="701.7" width="44" height="29.2" fill="#248A3D"/>
+    <rect x="515.7" y="702.2" width="43" height="28.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="515.2" y="673.7" width="44" height="28.0" fill="#803050"/>
+    <rect x="515.7" y="674.2" width="43" height="27.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="537.2" y="926" text-anchor="middle">Jan 14</text>
+    <rect x="588.8" y="878.3" width="44" height="25.7" fill="#007AFF"/>
+    <rect x="589.3" y="878.8" width="43" height="24.7" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="588.8" y="873.5" width="44" height="4.7" fill="#30B0C7"/>
+    <rect x="589.3" y="874.0" width="43" height="3.7" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="588.8" y="867.2" width="44" height="6.4" fill="#FF9500"/>
+    <rect x="589.3" y="867.7" width="43" height="5.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="588.8" y="864.3" width="44" height="2.9" fill="#B06700"/>
+    <rect x="588.8" y="807.1" width="44" height="57.2" fill="#34C759"/>
+    <rect x="589.3" y="807.6" width="43" height="56.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="588.8" y="789.2" width="44" height="17.9" fill="#248A3D"/>
+    <rect x="589.3" y="789.7" width="43" height="16.9" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="610.8" y="926" text-anchor="middle">Jan 15</text>
+    <rect x="662.5" y="888.8" width="44" height="15.2" fill="#007AFF"/>
+    <rect x="663.0" y="889.3" width="43" height="14.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="662.5" y="885.9" width="44" height="2.9" fill="#30B0C7"/>
+    <rect x="662.5" y="855.2" width="44" height="30.7" fill="#34C759"/>
+    <rect x="663.0" y="855.7" width="43" height="29.7" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="662.5" y="845.8" width="44" height="9.5" fill="#248A3D"/>
+    <rect x="663.0" y="846.3" width="43" height="8.5" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="662.5" y="840.2" width="44" height="5.6" fill="#803050"/>
+    <rect x="663.0" y="840.7" width="43" height="4.6" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="684.5" y="926" text-anchor="middle">Jan 16</text>
+    <rect x="736.2" y="869.4" width="44" height="34.6" fill="#007AFF"/>
+    <rect x="736.7" y="869.9" width="43" height="33.6" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="736.2" y="866.3" width="44" height="3.1" fill="#0054B3"/>
+    <rect x="736.2" y="860.6" width="44" height="5.8" fill="#30B0C7"/>
+    <rect x="736.7" y="861.1" width="43" height="4.8" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="736.2" y="847.6" width="44" height="13.0" fill="#FF9500"/>
+    <rect x="736.7" y="848.1" width="43" height="12.0" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="736.2" y="841.9" width="44" height="5.8" fill="#B06700"/>
+    <rect x="736.7" y="842.4" width="43" height="4.8" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="736.2" y="801.7" width="44" height="40.1" fill="#34C759"/>
+    <rect x="736.7" y="802.2" width="43" height="39.1" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="736.2" y="789.4" width="44" height="12.3" fill="#248A3D"/>
+    <rect x="736.7" y="789.9" width="43" height="11.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="736.2" y="772.1" width="44" height="17.3" fill="#803050"/>
+    <rect x="736.7" y="772.6" width="43" height="16.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="758.2" y="926" text-anchor="middle">Jan 17</text>
+    <rect x="809.8" y="889.8" width="44" height="14.2" fill="#007AFF"/>
+    <rect x="810.3" y="890.3" width="43" height="13.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="809.8" y="887.3" width="44" height="2.5" fill="#30B0C7"/>
+    <rect x="809.8" y="867.2" width="44" height="20.2" fill="#34C759"/>
+    <rect x="810.3" y="867.7" width="43" height="19.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="809.8" y="861.0" width="44" height="6.2" fill="#248A3D"/>
+    <rect x="810.3" y="861.5" width="43" height="5.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="831.8" y="926" text-anchor="middle">Jan 18</text>
+    <rect x="883.5" y="866.1" width="44" height="37.9" fill="#007AFF"/>
+    <rect x="884.0" y="866.6" width="43" height="36.9" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="883.5" y="862.2" width="44" height="3.9" fill="#0054B3"/>
+    <rect x="883.5" y="855.9" width="44" height="6.4" fill="#30B0C7"/>
+    <rect x="884.0" y="856.4" width="43" height="5.4" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="883.5" y="846.4" width="44" height="9.5" fill="#FF9500"/>
+    <rect x="884.0" y="846.9" width="43" height="8.5" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="883.5" y="842.3" width="44" height="4.1" fill="#B06700"/>
+    <rect x="884.0" y="842.8" width="43" height="3.1" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="883.5" y="790.4" width="44" height="51.9" fill="#34C759"/>
+    <rect x="884.0" y="790.9" width="43" height="50.9" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="883.5" y="774.2" width="44" height="16.3" fill="#248A3D"/>
+    <rect x="884.0" y="774.7" width="43" height="15.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="883.5" y="755.0" width="44" height="19.1" fill="#803050"/>
+    <rect x="884.0" y="755.5" width="43" height="18.1" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="905.5" y="926" text-anchor="middle">Jan 19</text>
+    <rect x="957.2" y="880.7" width="44" height="23.3" fill="#007AFF"/>
+    <rect x="957.7" y="881.2" width="43" height="22.3" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="957.2" y="876.6" width="44" height="4.1" fill="#30B0C7"/>
+    <rect x="957.7" y="877.1" width="43" height="3.1" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="957.2" y="840.4" width="44" height="36.2" fill="#34C759"/>
+    <rect x="957.7" y="840.9" width="43" height="35.2" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="957.2" y="829.3" width="44" height="11.1" fill="#248A3D"/>
+    <rect x="957.7" y="829.8" width="43" height="10.1" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="957.2" y="822.7" width="44" height="6.6" fill="#803050"/>
+    <rect x="957.7" y="823.2" width="43" height="5.6" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <text class="axis" x="979.2" y="926" text-anchor="middle">Jan 20</text>
+    <rect x="80" y="946" width="16" height="16" rx="3" fill="#803050"/>
+    <text class="legend" x="104" y="960">Chat</text>
+    <rect x="166" y="946" width="16" height="16" rx="3" fill="#007AFF"/>
+    <text class="legend" x="190" y="960">Polish</text>
+    <rect x="268" y="946" width="16" height="16" rx="3" fill="#0054B3"/>
+    <text class="legend" x="292" y="960">Regenerate</text>
+    <rect x="402" y="946" width="16" height="16" rx="3" fill="#248A3D"/>
+    <text class="legend" x="426" y="960">Related feedback</text>
+    <rect x="80" y="974" width="16" height="16" rx="3" fill="#34C759"/>
+    <text class="legend" x="104" y="988">Related sessions</text>
+    <rect x="262" y="974" width="16" height="16" rx="3" fill="#30B0C7"/>
+    <text class="legend" x="286" y="988">Titles</text>
+    <rect x="364" y="974" width="16" height="16" rx="3" fill="#FF9500"/>
+    <text class="legend" x="388" y="988">Translate</text>
+    <rect x="490" y="974" width="16" height="16" rx="3" fill="#B06700"/>
+    <text class="legend" x="514" y="988">Translate (clean-up)</text>
+    <text class="foot" x="80" y="1026">Everything counted for this period is itemised above.</text>
+    <rect x="80" y="1052" width="936" height="164" rx="12" fill="#F7F7FA" stroke="#D2D2D7" stroke-width="1"/>
+    <text class="box-head" x="102" y="1084">Included with every membership</text>
+    <text class="box-body" x="102" y="1114">Live automatic polish, polish on demand, regenerating a polish you did not like, and session</text>
+    <text class="box-body" x="102" y="1136">titles — all of it runs on the AI included with your membership, with nothing to set up.</text>
+    <text class="box-note" x="102" y="1168">If you prefer your own API key, SpeakWith will use it instead, and that usage is never counted</text>
+    <text class="box-note" x="102" y="1190">against what your membership includes.</text>
+  </g>
+  <g id="callout-1">
+    <path class="leader" d="M 1088 234 L 1060 234 Q 1060 234 1024 234"/>
+    <circle cx="1024" cy="234" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="198" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="224">The period</text>
+    <text class="call-body" x="1132" y="246">This month on a paid month.</text>
+    <text class="call-body" x="1132" y="264">A trial reads this week.</text>
+    <circle cx="1110" cy="234" r="16" fill="#D70015"/><text x="1110" y="240" class="pin-num">1</text>
+  </g>
+  <g id="callout-2">
+    <path class="leader" d="M 1088 320 L 1060 320 Q 952 320 916 270"/>
+    <circle cx="916" cy="270" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="284" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="310">Every device</text>
+    <text class="call-body" x="1132" y="332">The percentage covers every device.</text>
+    <text class="call-body" x="1132" y="350">Under it: the reset, and when it was checked.</text>
+    <circle cx="1110" cy="320" r="16" fill="#D70015"/><text x="1110" y="326" class="pin-num">2</text>
+  </g>
+  <g id="callout-3">
+    <path class="leader" d="M 1088 410 L 1060 410 Q 1044 410 1008 410"/>
+    <circle cx="1008" cy="410" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="374" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="400">Counts</text>
+    <text class="call-body" x="1132" y="422">Polishes, titles, chat answers, passes.</text>
+    <text class="call-body" x="1132" y="440">How many times each one ran.</text>
+    <circle cx="1110" cy="410" r="16" fill="#D70015"/><text x="1110" y="416" class="pin-num">3</text>
+  </g>
+  <g id="callout-4">
+    <path class="leader" d="M 1088 502 L 1060 502 Q 1044 502 1008 502"/>
+    <circle cx="1008" cy="502" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="466" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="492">Your devices</text>
+    <text class="call-body" x="1132" y="514">The counts and the bars are this Mac</text>
+    <text class="call-body" x="1132" y="532">and your iPhone or iPad, once synced.</text>
+    <circle cx="1110" cy="502" r="16" fill="#D70015"/><text x="1110" y="508" class="pin-num">4</text>
+  </g>
+  <g id="callout-5">
+    <path class="leader" d="M 1088 588 L 1060 588 Q 1060 588 1024 572"/>
+    <circle cx="1024" cy="572" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="552" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="578">By feature or By model</text>
+    <text class="call-body" x="1132" y="600">The only switch on the page.</text>
+    <text class="call-body" x="1132" y="618">It recolours the same days.</text>
+    <circle cx="1110" cy="588" r="16" fill="#D70015"/><text x="1110" y="594" class="pin-num">5</text>
+  </g>
+  <g id="callout-6">
+    <path class="leader" d="M 1088 982 L 1060 982 Q 726 982 690 982"/>
+    <circle cx="690" cy="982" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="946" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="972">Colour families</text>
+    <text class="call-body" x="1132" y="994">A darker shade is a sibling of the hue</text>
+    <text class="call-body" x="1132" y="1012">beside it. Each pair is one kind of work.</text>
+    <circle cx="1110" cy="982" r="16" fill="#D70015"/><text x="1110" y="988" class="pin-num">6</text>
+  </g>
+  <g id="callout-7">
+    <path class="leader" d="M 1088 1068 L 1080 1068 Q 1064 1068 1064 1044 Q 1064 1021 1028 1021 L 504 1021"/>
+    <circle cx="504" cy="1021" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="1032" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="1058">Fully itemised</text>
+    <text class="call-body" x="1132" y="1080">Every column is a day your devices</text>
+    <text class="call-body" x="1132" y="1098">counted. Together they add up to the bar.</text>
+    <circle cx="1110" cy="1068" r="16" fill="#D70015"/><text x="1110" y="1074" class="pin-num">7</text>
+  </g>
+  <g id="callout-8">
+    <path class="leader" d="M 1088 1154 L 1060 1154 Q 1060 1154 1024 1080"/>
+    <circle cx="1024" cy="1080" r="5" fill="#D70015"/>
+    <rect class="box-call" x="1088" y="1118" width="468" height="72" rx="10"/>
+    <text class="call-head" x="1132" y="1144">Every membership</text>
+    <text class="call-body" x="1132" y="1166">This note stands before any usage</text>
+    <text class="call-body" x="1132" y="1184">and never changes with it.</text>
+    <circle cx="1110" cy="1154" r="16" fill="#D70015"/><text x="1110" y="1160" class="pin-num">8</text>
+  </g>
+</svg>
